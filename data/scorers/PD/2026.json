@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T17:34:39.852Z",
+  "fetchedUtc": "2026-11-28T23:43:18.577Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -17,10 +17,10 @@
       "playerId": 3374,
       "name": "Kylian Mbappé",
       "teamId": 86,
-      "goals": 13,
+      "goals": 14,
       "assists": 3,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 265516,
@@ -90,7 +90,7 @@
       "name": "Álex Baena",
       "teamId": 78,
       "goals": 6,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
       "playedMatches": 14
     },
@@ -110,7 +110,16 @@
       "goals": 6,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 16739,
+      "name": "Alejandro Grimaldo",
+      "teamId": 78,
+      "goals": 6,
+      "assists": 2,
+      "penalties": 4,
+      "playedMatches": 14
     },
     {
       "playerId": 7801,
@@ -126,9 +135,9 @@
       "name": "Jude Bellingham",
       "teamId": 86,
       "goals": 5,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 180282,
@@ -149,22 +158,13 @@
       "playedMatches": 14
     },
     {
-      "playerId": 16739,
-      "name": "Alejandro Grimaldo",
-      "teamId": 78,
-      "goals": 5,
-      "assists": 2,
-      "penalties": 3,
-      "playedMatches": 14
-    },
-    {
       "playerId": 8474,
       "name": "Mariano Díaz",
       "teamId": 263,
       "goals": 4,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 171964,
@@ -230,6 +230,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 213217,
+      "name": "Kang-in Lee",
+      "teamId": 78,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 128731,
       "name": "Rodrigo Riquelme",
       "teamId": 90,
@@ -254,7 +263,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 136646,
@@ -281,7 +290,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 157135,
@@ -353,7 +362,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 3259,
@@ -392,15 +401,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 213217,
-      "name": "Kang-in Lee",
-      "teamId": 78,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 151439,
       "name": "Aitor Paredes Casamichana",
       "teamId": 77,
@@ -435,6 +435,15 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 244544,
+      "name": "Buba",
+      "teamId": 285,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 98741,
@@ -540,7 +549,7 @@
       "name": "Germán Valera",
       "teamId": 285,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 14
     },
@@ -599,6 +608,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 98571,
+      "name": "Julián Álvarez",
+      "teamId": 78,
+      "goals": 2,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 178107,
       "name": "Kike Salas",
       "teamId": 559,
@@ -617,13 +635,22 @@
       "playedMatches": 11
     },
     {
+      "playerId": 226202,
+      "name": "Ángel Pérez",
+      "teamId": 263,
+      "goals": 2,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 46123,
       "name": "Nahuel Tenaglia",
       "teamId": 263,
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 290184,
@@ -740,7 +767,7 @@
       "goals": 1,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 3201,
@@ -755,15 +782,6 @@
       "playerId": 32004,
       "name": "Kike Barja",
       "teamId": 79,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 244544,
-      "name": "Buba",
-      "teamId": 285,
       "goals": 1,
       "assists": null,
       "penalties": null,
@@ -848,7 +866,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 188897,
@@ -885,24 +903,6 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 77734,
-      "name": "Yangel Herrera",
-      "teamId": 92,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 3369,
-      "name": "Thomas Lemar",
-      "teamId": 285,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 9
     }
   ]
 }

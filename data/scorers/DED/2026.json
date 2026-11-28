@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T17:35:16.211Z",
+  "fetchedUtc": "2026-11-28T23:44:02.167Z",
   "scorers": [
     {
       "playerId": 188914,
@@ -32,11 +32,20 @@
       "playedMatches": 14
     },
     {
+      "playerId": 243902,
+      "name": "Milan Zonneveld",
+      "teamId": 6806,
+      "goals": 9,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 115116,
       "name": "Sven Mijnans",
       "teamId": 674,
       "goals": 9,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
       "playedMatches": 13
     },
@@ -50,13 +59,22 @@
       "playedMatches": 13
     },
     {
-      "playerId": 243902,
-      "name": "Milan Zonneveld",
-      "teamId": 6806,
-      "goals": 8,
-      "assists": 2,
+      "playerId": 181984,
+      "name": "Ruben van Bommel",
+      "teamId": 674,
+      "goals": 7,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 178013,
+      "name": "Rafik el Arguioui",
+      "teamId": 1909,
+      "goals": 7,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 7688,
@@ -82,6 +100,15 @@
       "teamId": 678,
       "goals": 7,
       "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 177650,
+      "name": "Ilyes Hamache",
+      "teamId": 1909,
+      "goals": 7,
+      "assists": 4,
       "penalties": null,
       "playedMatches": 13
     },
@@ -122,15 +149,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 178013,
-      "name": "Rafik el Arguioui",
-      "teamId": 1909,
-      "goals": 6,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 210841,
       "name": "Jacob Trenskow",
       "teamId": 673,
@@ -149,22 +167,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 177650,
-      "name": "Ilyes Hamache",
-      "teamId": 1909,
-      "goals": 6,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
       "playerId": 150305,
       "name": "Nicolas Binder",
       "teamId": 1909,
       "goals": 6,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 189601,
@@ -182,15 +191,6 @@
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 181984,
-      "name": "Ruben van Bommel",
-      "teamId": 674,
-      "goals": 5,
-      "assists": 3,
-      "penalties": null,
       "playedMatches": 13
     },
     {
@@ -551,7 +551,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 117796,
@@ -749,7 +749,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 190468,
@@ -821,7 +821,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 217935,
@@ -848,7 +848,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 45647,
@@ -875,7 +875,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 80336,

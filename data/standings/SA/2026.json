@@ -2,22 +2,34 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T17:33:44.602Z",
+  "fetchedUtc": "2026-11-28T23:42:25.568Z",
   "rows": [
     {
       "position": 1,
       "teamId": 110,
-      "playedGames": 12,
-      "won": 10,
+      "playedGames": 13,
+      "won": 11,
       "draw": 2,
       "lost": 0,
-      "points": 32,
-      "goalsFor": 28,
-      "goalsAgainst": 9,
-      "goalDifference": 19
+      "points": 35,
+      "goalsFor": 30,
+      "goalsAgainst": 10,
+      "goalDifference": 20
     },
     {
       "position": 2,
+      "teamId": 108,
+      "playedGames": 13,
+      "won": 10,
+      "draw": 2,
+      "lost": 1,
+      "points": 32,
+      "goalsFor": 36,
+      "goalsAgainst": 17,
+      "goalDifference": 19
+    },
+    {
+      "position": 3,
       "teamId": 100,
       "playedGames": 12,
       "won": 9,
@@ -27,18 +39,6 @@
       "goalsFor": 36,
       "goalsAgainst": 11,
       "goalDifference": 25
-    },
-    {
-      "position": 3,
-      "teamId": 108,
-      "playedGames": 12,
-      "won": 9,
-      "draw": 2,
-      "lost": 1,
-      "points": 29,
-      "goalsFor": 32,
-      "goalsAgainst": 17,
-      "goalDifference": 15
     },
     {
       "position": 4,
@@ -115,14 +115,14 @@
     {
       "position": 10,
       "teamId": 107,
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 5,
       "draw": 1,
-      "lost": 6,
+      "lost": 7,
       "points": 16,
       "goalsFor": 13,
-      "goalsAgainst": 16,
-      "goalDifference": -3
+      "goalsAgainst": 20,
+      "goalDifference": -7
     },
     {
       "position": 11,
@@ -151,14 +151,14 @@
     {
       "position": 13,
       "teamId": 586,
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 4,
       "draw": 2,
-      "lost": 6,
+      "lost": 7,
       "points": 14,
-      "goalsFor": 15,
-      "goalsAgainst": 18,
-      "goalDifference": -3
+      "goalsFor": 16,
+      "goalsAgainst": 20,
+      "goalDifference": -4
     },
     {
       "position": 14,

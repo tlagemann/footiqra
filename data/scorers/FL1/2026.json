@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T17:35:01.166Z",
+  "fetchedUtc": "2026-11-28T23:43:45.425Z",
   "scorers": [
     {
       "playerId": 552,
@@ -12,6 +12,15 @@
       "assists": 5,
       "penalties": 3,
       "playedMatches": 12
+    },
+    {
+      "playerId": 156808,
+      "name": "Sepe Elye Wahi",
+      "teamId": 522,
+      "goals": 9,
+      "assists": 2,
+      "penalties": 2,
+      "playedMatches": 11
     },
     {
       "playerId": 8476,
@@ -32,6 +41,15 @@
       "playedMatches": 8
     },
     {
+      "playerId": 124178,
+      "name": "Louis Mafouta",
+      "teamId": 535,
+      "goals": 6,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
       "playerId": 128242,
       "name": "Cameron Archer",
       "teamId": 519,
@@ -41,13 +59,13 @@
       "playedMatches": 9
     },
     {
-      "playerId": 156808,
-      "name": "Sepe Elye Wahi",
-      "teamId": 522,
+      "playerId": 151264,
+      "name": "Abdallah Sima",
+      "teamId": 546,
       "goals": 6,
-      "assists": 2,
-      "penalties": 2,
-      "playedMatches": 10
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 7
     },
     {
       "playerId": 98299,
@@ -63,18 +81,9 @@
       "name": "Florian Thauvin",
       "teamId": 546,
       "goals": 5,
-      "assists": 8,
+      "assists": 9,
       "penalties": 3,
       "playedMatches": 12
-    },
-    {
-      "playerId": 124178,
-      "name": "Louis Mafouta",
-      "teamId": 535,
-      "goals": 5,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 11
     },
     {
       "playerId": 33154,
@@ -83,7 +92,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 723,
@@ -110,7 +119,7 @@
       "goals": 5,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 175942,
@@ -135,9 +144,9 @@
       "name": "Gessime Yassine",
       "teamId": 576,
       "goals": 4,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 137515,
@@ -167,6 +176,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 246066,
+      "name": "Senny Mayulu",
+      "teamId": 524,
+      "goals": 4,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 8
+    },
+    {
       "playerId": 4289,
       "name": "Daniel Namaso",
       "teamId": 519,
@@ -182,7 +200,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 3225,
@@ -191,7 +209,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 182406,
@@ -201,6 +219,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 11
+    },
+    {
+      "playerId": 119460,
+      "name": "Ayase Ueda",
+      "teamId": 521,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 6
     },
     {
       "playerId": 292172,
@@ -218,7 +245,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 136733,
@@ -227,6 +254,15 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
+      "playedMatches": 11
+    },
+    {
+      "playerId": 206744,
+      "name": "Conrad Harder",
+      "teamId": 576,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
       "playedMatches": 10
     },
     {
@@ -243,9 +279,9 @@
       "name": "Mohammed Amoura",
       "teamId": 522,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 204238,
@@ -261,9 +297,9 @@
       "name": "Jonathan Clauss",
       "teamId": 522,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 3714,
@@ -302,22 +338,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 246066,
-      "name": "Senny Mayulu",
-      "teamId": 524,
-      "goals": 3,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 7
-    },
-    {
       "playerId": 53,
       "name": "Achraf Hakimi",
       "teamId": 524,
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 212975,
@@ -362,7 +389,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 851,
@@ -371,7 +398,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8437,
@@ -380,7 +407,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 215579,
@@ -389,16 +416,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 119460,
-      "name": "Ayase Ueda",
-      "teamId": 521,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 12
     },
     {
       "playerId": 256424,
@@ -416,25 +434,16 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 206809,
       "name": "Samuel Amo-Ameyaw",
       "teamId": 576,
       "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 206744,
-      "name": "Conrad Harder",
-      "teamId": 576,
-      "goals": 2,
       "assists": 1,
-      "penalties": 1,
-      "playedMatches": 9
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 8706,
@@ -452,23 +461,14 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 151264,
-      "name": "Abdallah Sima",
-      "teamId": 546,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 11
     },
     {
       "playerId": 8717,
       "name": "Matthieu Udol",
       "teamId": 546,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 11
     },
@@ -533,7 +533,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
+    },
+    {
+      "playerId": 3373,
+      "name": "Ousmane Dembélé",
+      "teamId": 524,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 7
     },
     {
       "playerId": 177522,
@@ -560,7 +569,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 182267,
@@ -576,9 +585,18 @@
       "name": "Mika Godts",
       "teamId": 524,
       "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
+      "playerId": 187038,
+      "name": "Mouhamed Diop",
+      "teamId": 531,
+      "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 138969,
@@ -587,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 3
+      "playedMatches": 4
     },
     {
       "playerId": 8093,
@@ -603,7 +621,7 @@
       "name": "Saud Abdulhamid",
       "teamId": 546,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 8
     },
@@ -641,7 +659,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 215864,
@@ -677,7 +695,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 178722,
@@ -686,7 +704,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 178696,
@@ -695,7 +713,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 73215,
@@ -803,7 +821,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 295761,
@@ -812,7 +830,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 262361,
@@ -821,7 +839,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 134582,
@@ -830,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 3540,
@@ -857,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 157596,
@@ -866,7 +884,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 176335,
@@ -875,7 +893,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 108520,
@@ -885,24 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 456,
-      "name": "Habib Diallo",
-      "teamId": 535,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
-    },
-    {
-      "playerId": 153974,
-      "name": "Isak Jensen",
-      "teamId": 525,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 9
     }
   ]
 }

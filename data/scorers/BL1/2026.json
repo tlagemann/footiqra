@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T17:34:53.209Z",
+  "fetchedUtc": "2026-11-28T23:43:34.060Z",
   "scorers": [
     {
       "playerId": 304,
@@ -21,6 +21,15 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 10
+    },
+    {
+      "playerId": 192207,
+      "name": "Younes Ebnoutalib",
+      "teamId": 19,
+      "goals": 7,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 6661,
@@ -50,20 +59,11 @@
       "playedMatches": 10
     },
     {
-      "playerId": 192207,
-      "name": "Younes Ebnoutalib",
-      "teamId": 19,
-      "goals": 6,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 82404,
       "name": "Jonathan Burkardt",
       "teamId": 19,
       "goals": 6,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 11
     },
@@ -117,7 +117,7 @@
       "name": "Ermedin Demirovic",
       "teamId": 10,
       "goals": 5,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 11
     },
@@ -424,6 +424,15 @@
       "teamId": 10,
       "goals": 2,
       "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
+      "playerId": 6836,
+      "name": "Grischa Prömel",
+      "teamId": 10,
+      "goals": 2,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 11
     },
@@ -748,15 +757,6 @@
       "teamId": 12,
       "goals": 1,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 6836,
-      "name": "Grischa Prömel",
-      "teamId": 10,
-      "goals": 1,
-      "assists": 1,
       "penalties": null,
       "playedMatches": 11
     },
