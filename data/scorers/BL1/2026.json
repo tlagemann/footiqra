@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T13:39:26.424Z",
+  "fetchedUtc": "2026-11-28T17:34:53.209Z",
   "scorers": [
     {
       "playerId": 304,
@@ -32,6 +32,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 45593,
+      "name": "Phillip Tietz",
+      "teamId": 15,
+      "goals": 7,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 113765,
       "name": "Michael Olise",
       "teamId": 5,
@@ -47,15 +56,6 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 45593,
-      "name": "Phillip Tietz",
-      "teamId": 15,
-      "goals": 6,
-      "assists": null,
-      "penalties": null,
       "playedMatches": 11
     },
     {
@@ -65,7 +65,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 178783,
@@ -83,6 +83,15 @@
       "goals": 5,
       "assists": 7,
       "penalties": 2,
+      "playedMatches": 10
+    },
+    {
+      "playerId": 247659,
+      "name": "Said El Mala",
+      "teamId": 1,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
       "playedMatches": 10
     },
     {
@@ -110,7 +119,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 101074,
@@ -131,13 +140,22 @@
       "playedMatches": 9
     },
     {
+      "playerId": 176617,
+      "name": "Stefano Marino",
+      "teamId": 29,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 22396,
       "name": "Luis Díaz",
       "teamId": 5,
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 150733,
@@ -176,13 +194,22 @@
       "playedMatches": 10
     },
     {
+      "playerId": 8785,
+      "name": "Anthony Caci",
+      "teamId": 15,
+      "goals": 4,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 9541,
       "name": "Dayot Upamecano",
       "teamId": 5,
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 6634,
@@ -190,15 +217,6 @@
       "teamId": 721,
       "goals": 3,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 247659,
-      "name": "Said El Mala",
-      "teamId": 1,
-      "goals": 3,
-      "assists": 1,
       "penalties": null,
       "playedMatches": 10
     },
@@ -257,11 +275,11 @@
       "playedMatches": 10
     },
     {
-      "playerId": 8785,
-      "name": "Anthony Caci",
-      "teamId": 15,
+      "playerId": 10561,
+      "name": "Steffen Tigges",
+      "teamId": 29,
       "goals": 3,
-      "assists": 3,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 11
     },
@@ -275,13 +293,31 @@
       "playedMatches": 6
     },
     {
+      "playerId": 9489,
+      "name": "Janik Haberer",
+      "teamId": 28,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
+      "playerId": 65441,
+      "name": "Marius Bülter",
+      "teamId": 1,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 6523,
       "name": "Josha Vagnoman",
       "teamId": 10,
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 202665,
@@ -290,7 +326,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 150517,
@@ -389,7 +425,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 61630,
@@ -464,6 +500,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 128453,
+      "name": "Adil Aouchiche",
+      "teamId": 6,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 99042,
       "name": "Adam Hložek",
       "teamId": 2,
@@ -479,7 +524,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 193605,
@@ -506,7 +551,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 130173,
@@ -554,24 +599,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 176617,
-      "name": "Stefano Marino",
-      "teamId": 29,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 10561,
-      "name": "Steffen Tigges",
-      "teamId": 29,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 7532,
       "name": "Ludovit Reis",
       "teamId": 12,
@@ -605,7 +632,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 184533,
@@ -614,7 +641,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 175951,
@@ -651,15 +678,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 4
-    },
-    {
-      "playerId": 9489,
-      "name": "Janik Haberer",
-      "teamId": 28,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 204136,
@@ -740,7 +758,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 206319,
@@ -795,15 +813,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 128453,
-      "name": "Adil Aouchiche",
-      "teamId": 6,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 7562,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 67408,
-      "name": "Calvin Brackelmann",
-      "teamId": 16,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
     }
   ]
 }

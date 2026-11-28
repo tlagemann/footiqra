@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T13:39:12.074Z",
+  "fetchedUtc": "2026-11-28T17:34:39.852Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -77,13 +77,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 221308,
+      "name": "Adrián",
+      "teamId": 84,
+      "goals": 7,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 213278,
       "name": "Álex Baena",
       "teamId": 78,
       "goals": 6,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 214497,
@@ -92,7 +101,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 11113,
@@ -131,13 +140,13 @@
       "playedMatches": 13
     },
     {
-      "playerId": 221308,
-      "name": "Adrián",
-      "teamId": 84,
+      "playerId": 2294,
+      "name": "Álex Berenguer",
+      "teamId": 77,
       "goals": 5,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 9
+      "assists": 4,
+      "penalties": 2,
+      "playedMatches": 14
     },
     {
       "playerId": 16739,
@@ -146,7 +155,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 8474,
@@ -164,7 +173,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 274546,
@@ -192,15 +201,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 2294,
-      "name": "Álex Berenguer",
-      "teamId": 77,
-      "goals": 4,
-      "assists": 4,
-      "penalties": 2,
-      "playedMatches": 13
     },
     {
       "playerId": 156746,
@@ -284,6 +284,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 157135,
+      "name": "Nico Williams",
+      "teamId": 77,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 152458,
       "name": "Martin Satriano",
       "teamId": 82,
@@ -297,9 +306,9 @@
       "name": "Iñaki Williams",
       "teamId": 77,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 8924,
@@ -308,7 +317,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 3236,
@@ -365,6 +374,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 133276,
+      "name": "Jorge de Frutos",
+      "teamId": 87,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 8412,
       "name": "Nicolas Pépé",
       "teamId": 94,
@@ -380,7 +398,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 151439,
@@ -389,7 +407,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 32719,
@@ -461,16 +479,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
-      "playerId": 157135,
-      "name": "Nico Williams",
+      "playerId": 126878,
+      "name": "Oihan Sancet",
       "teamId": 77,
       "goals": 2,
-      "assists": 1,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 10
     },
     {
       "playerId": 25,
@@ -506,7 +524,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 150533,
@@ -524,7 +542,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7848,
@@ -579,15 +597,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 133276,
-      "name": "Jorge de Frutos",
-      "teamId": 87,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 178107,
@@ -677,7 +686,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 244751,
@@ -713,7 +722,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 264254,
@@ -722,7 +731,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 1556,
@@ -758,7 +767,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 177245,
@@ -795,15 +804,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 126878,
-      "name": "Oihan Sancet",
-      "teamId": 77,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 9
     },
     {
       "playerId": 114955,

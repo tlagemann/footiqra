@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T13:39:20.384Z",
+  "fetchedUtc": "2026-11-28T17:34:47.927Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -83,7 +83,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 43285,
@@ -110,7 +110,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 261273,
@@ -164,7 +164,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 157538,
@@ -209,7 +209,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 1754,
@@ -383,6 +383,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 120722,
+      "name": "Tomáš Bobček",
+      "teamId": 470,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 822,
       "name": "Hassane Kamara",
       "teamId": 115,
@@ -551,7 +560,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 102395,
@@ -569,7 +578,7 @@
       "goals": 2,
       "assists": 5,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 227048,
@@ -614,7 +623,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 8708,
@@ -677,7 +686,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 82020,
@@ -839,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 64243,
@@ -893,16 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 98549,
-      "name": "John Yeboah",
-      "teamId": 454,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 11
     }
   ]
 }

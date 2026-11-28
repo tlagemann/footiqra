@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T13:39:05.048Z",
+  "fetchedUtc": "2026-11-28T17:34:31.302Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -38,7 +38,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 131260,
@@ -86,13 +86,22 @@
       "playedMatches": 11
     },
     {
+      "playerId": 7839,
+      "name": "Dominic Calvert-Lewin",
+      "teamId": 341,
+      "goals": 5,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
       "playerId": 101910,
       "name": "Keane Lewis-Potter",
       "teamId": 402,
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8273,
@@ -104,13 +113,13 @@
       "playedMatches": 11
     },
     {
-      "playerId": 7839,
-      "name": "Dominic Calvert-Lewin",
-      "teamId": 341,
+      "playerId": 123286,
+      "name": "Kevin Schade",
+      "teamId": 402,
       "goals": 4,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 11
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 3257,
@@ -119,7 +128,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8626,
@@ -128,7 +137,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 16058,
@@ -137,7 +146,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 4359,
@@ -191,7 +200,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 190851,
@@ -237,15 +246,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 123286,
-      "name": "Kevin Schade",
-      "teamId": 402,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 8076,
@@ -317,7 +317,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 150599,
@@ -335,7 +335,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 4158,
@@ -344,7 +344,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 142075,
@@ -416,7 +416,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 4184,
@@ -425,7 +425,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 137068,
@@ -452,7 +452,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 260718,
@@ -461,7 +461,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 256339,
@@ -506,7 +506,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 212309,
@@ -515,7 +515,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 98566,
@@ -551,7 +551,16 @@
       "goals": 2,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 16068,
+      "name": "Kristoffer Ajer",
+      "teamId": 402,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 7878,
@@ -596,7 +605,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 113632,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 9218,
@@ -633,6 +642,24 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 11
+    },
+    {
+      "playerId": 4955,
+      "name": "Sean Longstaff",
+      "teamId": 341,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
+      "playerId": 8251,
+      "name": "Callum Wilson",
+      "teamId": 402,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 6451,
@@ -668,16 +695,16 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 204348,
       "name": "Michael Kayode",
       "teamId": 402,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 118489,
@@ -776,7 +803,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 111437,
@@ -875,34 +902,7 @@
       "goals": 1,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 31941,
-      "name": "Emiliano Buendía",
-      "teamId": 58,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 119265,
-      "name": "Conor Gallagher",
-      "teamId": 73,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 270273,
-      "name": "Chema Andrés",
-      "teamId": 397,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 12
     }
   ]
 }

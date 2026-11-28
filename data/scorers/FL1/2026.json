@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-28T13:39:34.357Z",
+  "fetchedUtc": "2026-11-28T17:35:01.166Z",
   "scorers": [
     {
       "playerId": 552,
@@ -65,7 +65,7 @@
       "goals": 5,
       "assists": 8,
       "penalties": 3,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 124178,
@@ -138,6 +138,15 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 11
+    },
+    {
+      "playerId": 137515,
+      "name": "Amine El Ouazzani",
+      "teamId": 532,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 10
     },
     {
       "playerId": 244696,
@@ -335,7 +344,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 188087,
@@ -381,15 +390,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 137515,
-      "name": "Amine El Ouazzani",
-      "teamId": 532,
-      "goals": 2,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 9
     },
     {
       "playerId": 119460,
@@ -455,13 +455,22 @@
       "playedMatches": 10
     },
     {
+      "playerId": 151264,
+      "name": "Abdallah Sima",
+      "teamId": 546,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 7
+    },
+    {
       "playerId": 8717,
       "name": "Matthieu Udol",
       "teamId": 546,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 177248,
@@ -479,7 +488,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 366,
@@ -596,7 +605,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 188468,
@@ -605,7 +614,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 177412,
@@ -702,9 +711,9 @@
       "name": "Branco van den Boomen",
       "teamId": 532,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 204240,
@@ -722,7 +731,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 299684,
@@ -839,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 170398,
@@ -867,15 +876,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 151264,
-      "name": "Abdallah Sima",
-      "teamId": 546,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 6
     },
     {
       "playerId": 108520,
