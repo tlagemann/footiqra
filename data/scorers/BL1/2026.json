@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T07:28:37.379Z",
+  "fetchedUtc": "2026-11-29T17:52:45.577Z",
   "scorers": [
     {
       "playerId": 304,
@@ -20,7 +20,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 192207,
@@ -38,7 +38,7 @@
       "goals": 7,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 45593,
@@ -59,6 +59,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 156629,
+      "name": "Igor Matanovic",
+      "teamId": 17,
+      "goals": 6,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 82404,
       "name": "Jonathan Burkardt",
       "teamId": 19,
@@ -68,13 +77,22 @@
       "playedMatches": 11
     },
     {
+      "playerId": 8484,
+      "name": "Christopher Nkunku",
+      "teamId": 721,
+      "goals": 6,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 10
+    },
+    {
       "playerId": 178783,
       "name": "Romulo Cruz",
       "teamId": 721,
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 169295,
@@ -83,7 +101,7 @@
       "goals": 5,
       "assists": 7,
       "penalties": 2,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 247659,
@@ -100,15 +118,6 @@
       "teamId": 17,
       "goals": 5,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 9
-    },
-    {
-      "playerId": 156629,
-      "name": "Igor Matanovic",
-      "teamId": 17,
-      "goals": 5,
-      "assists": 1,
       "penalties": null,
       "playedMatches": 10
     },
@@ -128,16 +137,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 8484,
-      "name": "Christopher Nkunku",
-      "teamId": 721,
-      "goals": 5,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 11
     },
     {
       "playerId": 176617,
@@ -185,6 +185,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 9452,
+      "name": "Maximilian Eggestein",
+      "teamId": 17,
+      "goals": 4,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 11
+    },
+    {
       "playerId": 8004,
       "name": "Harry Kane",
       "teamId": 5,
@@ -218,7 +227,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 211,
@@ -227,7 +236,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 125151,
@@ -236,7 +245,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 202532,
@@ -245,16 +254,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 9452,
-      "name": "Maximilian Eggestein",
-      "teamId": 17,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 65692,
@@ -263,16 +263,25 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
+    },
+    {
+      "playerId": 152692,
+      "name": "Fabian Rieder",
+      "teamId": 16,
+      "goals": 3,
+      "assists": 6,
+      "penalties": 1,
+      "playedMatches": 11
     },
     {
       "playerId": 211796,
       "name": "Tidiam Gomis",
       "teamId": 721,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 10561,
@@ -291,6 +300,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 6
+    },
+    {
+      "playerId": 56829,
+      "name": "Christoph Baumgartner",
+      "teamId": 721,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 5
     },
     {
       "playerId": 9489,
@@ -335,7 +353,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 7029,
@@ -380,7 +398,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "playerId": 182004,
@@ -389,7 +407,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 9848,
@@ -407,7 +425,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 178772,
@@ -416,7 +434,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 189873,
@@ -452,7 +470,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 154228,
@@ -461,7 +479,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 188201,
@@ -500,15 +518,6 @@
       "playedMatches": 11
     },
     {
-      "playerId": 152692,
-      "name": "Fabian Rieder",
-      "teamId": 16,
-      "goals": 2,
-      "assists": 5,
-      "penalties": 1,
-      "playedMatches": 10
-    },
-    {
       "playerId": 128453,
       "name": "Adil Aouchiche",
       "teamId": 6,
@@ -524,7 +533,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 6549,
@@ -551,7 +560,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 277592,
@@ -594,9 +603,9 @@
       "name": "Derry Scherhant",
       "teamId": 17,
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 133903,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 7532,
@@ -632,7 +641,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 113427,
@@ -659,7 +668,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 282450,
@@ -677,16 +686,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 5
-    },
-    {
-      "playerId": 56829,
-      "name": "Christoph Baumgartner",
-      "teamId": 721,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 4
+      "playedMatches": 6
     },
     {
       "playerId": 204136,
@@ -695,7 +695,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
+    },
+    {
+      "playerId": 246041,
+      "name": "Abdulay Bah",
+      "teamId": 16,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 8
     },
     {
       "playerId": 122949,
@@ -767,7 +776,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 46125,
@@ -776,7 +785,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 6576,
@@ -794,16 +803,16 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 608,
       "name": "Alexis Claude Maurice",
       "teamId": 16,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 1847,
@@ -839,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 144393,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 8
-    },
-    {
-      "playerId": 6707,
-      "name": "Danny da Costa",
-      "teamId": 15,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
     }
   ]
 }

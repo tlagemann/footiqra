@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T07:28:22.752Z",
+  "fetchedUtc": "2026-11-29T17:52:32.286Z",
   "scorers": [
     {
       "playerId": 37428,
       "name": "Raphinha",
       "teamId": 81,
-      "goals": 15,
+      "goals": 18,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 3374,
@@ -35,10 +35,10 @@
       "playerId": 202283,
       "name": "Lamine Yamal",
       "teamId": 81,
-      "goals": 10,
-      "assists": 9,
+      "goals": 11,
+      "assists": 11,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 2237,
@@ -47,7 +47,7 @@
       "goals": 9,
       "assists": null,
       "penalties": 4,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 214533,
@@ -86,6 +86,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 7801,
+      "name": "Pierre-Emerick Aubameyang",
+      "teamId": 560,
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 213278,
       "name": "Álex Baena",
       "teamId": 78,
@@ -122,15 +131,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 7801,
-      "name": "Pierre-Emerick Aubameyang",
-      "teamId": 560,
-      "goals": 5,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
       "playerId": 125010,
       "name": "Jude Bellingham",
       "teamId": 86,
@@ -164,6 +164,15 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 136646,
+      "name": "Georges Mikautadze",
+      "teamId": 94,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 2,
       "playedMatches": 14
     },
     {
@@ -227,7 +236,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 213217,
@@ -264,15 +273,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 136646,
-      "name": "Georges Mikautadze",
-      "teamId": 94,
-      "goals": 3,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 13
     },
     {
       "playerId": 33038,
@@ -335,7 +335,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 175941,
@@ -353,7 +353,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 277484,
@@ -398,7 +398,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 151439,
@@ -416,7 +416,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 33132,
@@ -434,7 +434,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 244544,
@@ -479,7 +479,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 101870,
@@ -515,7 +515,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 32415,
@@ -542,7 +542,7 @@
       "goals": 2,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 137485,
@@ -558,9 +558,9 @@
       "name": "Anthony Gordon",
       "teamId": 81,
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 69837,
@@ -569,7 +569,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 66,
@@ -596,7 +596,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 206721,
@@ -606,6 +606,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 23132,
+      "name": "Dani Olmo",
+      "teamId": 81,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 98571,
@@ -632,7 +641,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 226202,
@@ -776,7 +785,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 32004,
@@ -785,7 +794,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 177245,
@@ -839,7 +848,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 114100,
@@ -848,16 +857,16 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 133860,
       "name": "Pedri",
       "teamId": 81,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 173617,
@@ -893,16 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
-    },
-    {
-      "playerId": 279958,
-      "name": "Ochieng",
-      "teamId": 92,
-      "goals": 1,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 8
     }
   ]
 }

@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T07:28:14.874Z",
+  "fetchedUtc": "2026-11-29T17:52:24.298Z",
   "scorers": [
     {
       "playerId": 38101,
       "name": "Erling Haaland",
       "teamId": 65,
-      "goals": 9,
+      "goals": 10,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6486,
@@ -20,7 +20,7 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 171995,
@@ -29,7 +29,16 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 6396,
+      "name": "Marcus Tavernier",
+      "teamId": 1044,
+      "goals": 6,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 152515,
@@ -45,18 +54,9 @@
       "name": "Evanilson",
       "teamId": 1044,
       "goals": 6,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 6396,
-      "name": "Marcus Tavernier",
-      "teamId": 1044,
-      "goals": 5,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 103125,
@@ -95,6 +95,24 @@
       "playedMatches": 12
     },
     {
+      "playerId": 4359,
+      "name": "Oliver McBurnie",
+      "teamId": 322,
+      "goals": 5,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
+      "playerId": 171,
+      "name": "Kai Havertz",
+      "teamId": 57,
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 101910,
       "name": "Keane Lewis-Potter",
       "teamId": 402,
@@ -110,7 +128,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 123286,
@@ -140,29 +158,20 @@
       "playedMatches": 12
     },
     {
+      "playerId": 8076,
+      "name": "Harvey Barnes",
+      "teamId": 67,
+      "goals": 4,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
       "playerId": 16058,
       "name": "Noah Okafor",
       "teamId": 341,
       "goals": 4,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 4359,
-      "name": "Oliver McBurnie",
-      "teamId": 322,
-      "goals": 4,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 171,
-      "name": "Kai Havertz",
-      "teamId": 57,
-      "goals": 3,
-      "assists": 1,
       "penalties": null,
       "playedMatches": 11
     },
@@ -182,7 +191,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 176628,
@@ -200,7 +209,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 10000,
@@ -218,7 +227,16 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
+    },
+    {
+      "playerId": 16347,
+      "name": "Dominik Szoboszlai",
+      "teamId": 64,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 10
     },
     {
       "playerId": 144892,
@@ -245,7 +263,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 2074,
@@ -266,22 +284,22 @@
       "playedMatches": 12
     },
     {
-      "playerId": 8076,
-      "name": "Harvey Barnes",
-      "teamId": 67,
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 99664,
       "name": "Enzo Le Fée",
       "teamId": 71,
       "goals": 3,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 213269,
+      "name": "Jørgen Strand Larsen",
+      "teamId": 354,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 151095,
@@ -302,13 +320,22 @@
       "playedMatches": 11
     },
     {
+      "playerId": 7561,
+      "name": "Justin Kluivert",
+      "teamId": 1044,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 213072,
       "name": "Mohamed Belloumi",
       "teamId": 322,
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 264300,
@@ -317,7 +344,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 145613,
@@ -326,7 +353,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 97535,
@@ -343,6 +370,24 @@
       "teamId": 1076,
       "goals": 3,
       "assists": 2,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
+      "playerId": 3992,
+      "name": "James Maddison",
+      "teamId": 73,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
+      "playerId": 138036,
+      "name": "Rodrigo Muniz",
+      "teamId": 63,
+      "goals": 3,
+      "assists": null,
       "penalties": 1,
       "playedMatches": 12
     },
@@ -371,7 +416,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 166376,
@@ -380,7 +425,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 7798,
@@ -389,16 +434,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 16347,
-      "name": "Dominik Szoboszlai",
-      "teamId": 64,
-      "goals": 2,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 9
+      "playedMatches": 12
     },
     {
       "playerId": 246418,
@@ -407,7 +443,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 77641,
@@ -443,16 +479,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 213269,
-      "name": "Jørgen Strand Larsen",
-      "teamId": 354,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 12
     },
     {
       "playerId": 67893,
@@ -473,22 +500,13 @@
       "playedMatches": 8
     },
     {
-      "playerId": 7561,
-      "name": "Justin Kluivert",
-      "teamId": 1044,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 9
-    },
-    {
       "playerId": 1684,
       "name": "Bruno Guimarães",
       "teamId": 57,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 138230,
@@ -521,6 +539,15 @@
       "playerId": 98566,
       "name": "Jan Paul van Hecke",
       "teamId": 73,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
+      "playerId": 102603,
+      "name": "Enzo Fernández",
+      "teamId": 65,
       "goals": 2,
       "assists": null,
       "penalties": null,
@@ -569,7 +596,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 152505,
@@ -587,7 +614,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 167720,
@@ -596,7 +623,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 168949,
@@ -626,22 +653,13 @@
       "playedMatches": 9
     },
     {
-      "playerId": 138036,
-      "name": "Rodrigo Muniz",
-      "teamId": 63,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 19334,
       "name": "Florian Wirtz",
       "teamId": 64,
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 4955,
@@ -668,7 +686,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 190558,
@@ -677,7 +695,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 187375,
@@ -686,7 +704,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 65843,
@@ -713,16 +731,16 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 122266,
       "name": "Joško Gvardiol",
       "teamId": 65,
       "goals": 1,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7459,
@@ -740,16 +758,16 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 161088,
       "name": "Alex Scott",
       "teamId": 1044,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 3316,
@@ -776,7 +794,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 83599,
@@ -785,7 +803,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 172738,
@@ -812,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 216835,
@@ -821,7 +839,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 290848,
@@ -830,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8065,
@@ -839,7 +857,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 250436,
@@ -848,7 +866,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 124244,
@@ -866,7 +884,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 213425,
@@ -875,7 +893,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8259,
@@ -885,24 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 249312,
-      "name": "Bazoumana Touré",
-      "teamId": 67,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 150778,
-      "name": "Jaidon Anthony",
-      "teamId": 402,
-      "goals": 1,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }
