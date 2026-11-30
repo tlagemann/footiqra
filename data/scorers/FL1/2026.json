@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T17:52:53.501Z",
+  "fetchedUtc": "2026-11-30T00:16:18.295Z",
   "scorers": [
     {
       "playerId": 8476,
@@ -12,6 +12,15 @@
       "assists": 4,
       "penalties": 1,
       "playedMatches": 12
+    },
+    {
+      "playerId": 149850,
+      "name": "Esteban Lepaul",
+      "teamId": 529,
+      "goals": 9,
+      "assists": null,
+      "penalties": 5,
+      "playedMatches": 9
     },
     {
       "playerId": 552,
@@ -30,15 +39,6 @@
       "assists": 2,
       "penalties": 2,
       "playedMatches": 11
-    },
-    {
-      "playerId": 149850,
-      "name": "Esteban Lepaul",
-      "teamId": 529,
-      "goals": 7,
-      "assists": null,
-      "penalties": 4,
-      "playedMatches": 9
     },
     {
       "playerId": 124178,
@@ -173,7 +173,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 215679,
@@ -299,7 +299,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 1023,
@@ -425,7 +425,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 276430,
@@ -497,7 +497,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 218249,
@@ -512,6 +512,15 @@
       "playerId": 43707,
       "name": "Mama Baldé",
       "teamId": 512,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
+      "playerId": 170412,
+      "name": "Matthis Abline",
+      "teamId": 548,
       "goals": 2,
       "assists": 1,
       "penalties": null,
@@ -608,6 +617,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 131040,
+      "name": "Folarin Balogun",
+      "teamId": 548,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
+    },
+    {
       "playerId": 138969,
       "name": "Erwan Colas",
       "teamId": 535,
@@ -677,7 +695,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 187065,
@@ -695,7 +713,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 213221,
@@ -792,7 +810,7 @@
       "name": "Valentin Rongier",
       "teamId": 529,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 12
     },
@@ -803,16 +821,16 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 165315,
       "name": "Flávio Nazinho",
       "teamId": 548,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 221295,
@@ -885,24 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 9
-    },
-    {
-      "playerId": 157596,
-      "name": "Noah Mbamba",
-      "teamId": 525,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
-      "playerId": 176335,
-      "name": "Lucas Calodat",
-      "teamId": 535,
-      "goals": 1,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }

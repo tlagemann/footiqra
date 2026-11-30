@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T17:53:01.296Z",
+  "fetchedUtc": "2026-11-30T00:16:25.611Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -20,7 +20,7 @@
       "goals": 9,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 182123,
@@ -32,13 +32,22 @@
       "playedMatches": 11
     },
     {
+      "playerId": 150519,
+      "name": "Gabriel Veiga",
+      "teamId": 503,
+      "goals": 6,
+      "assists": 4,
+      "penalties": 1,
+      "playedMatches": 12
+    },
+    {
       "playerId": 127034,
       "name": "Borja Sainz",
       "teamId": 503,
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 146109,
@@ -66,15 +75,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 150519,
-      "name": "Gabriel Veiga",
-      "teamId": 503,
-      "goals": 5,
-      "assists": 4,
-      "penalties": 1,
-      "playedMatches": 11
     },
     {
       "playerId": 144579,
@@ -110,7 +110,16 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 32309,
+      "name": "Héctor Hernández",
+      "teamId": 5533,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 8
     },
     {
       "playerId": 151113,
@@ -140,6 +149,24 @@
       "playedMatches": 8
     },
     {
+      "playerId": 249135,
+      "name": "Walace",
+      "teamId": 5533,
+      "goals": 4,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 6
+    },
+    {
+      "playerId": 553,
+      "name": "Yanis Begraoui",
+      "teamId": 582,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 8
+    },
+    {
       "playerId": 263535,
       "name": "Nile John",
       "teamId": 583,
@@ -149,22 +176,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 32309,
-      "name": "Héctor Hernández",
-      "teamId": 5533,
-      "goals": 3,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 8
-    },
-    {
       "playerId": 280747,
       "name": "Flávio Gonçalves",
       "teamId": 498,
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 146253,
@@ -221,31 +239,22 @@
       "playedMatches": 13
     },
     {
+      "playerId": 37160,
+      "name": "Murilo",
+      "teamId": 5533,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 221262,
       "name": "Victor Froholdt",
       "teamId": 503,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 249135,
-      "name": "Walace",
-      "teamId": 5533,
-      "goals": 3,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 6
-    },
-    {
-      "playerId": 553,
-      "name": "Yanis Begraoui",
-      "teamId": 582,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 11
     },
     {
       "playerId": 121007,
@@ -254,7 +263,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 186459,
@@ -317,7 +326,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 39102,
@@ -326,7 +335,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 137985,
@@ -395,15 +404,6 @@
       "playerId": 169412,
       "name": "Marcos Vinicios",
       "teamId": 5531,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 37160,
-      "name": "Murilo",
-      "teamId": 5533,
       "goals": 2,
       "assists": 2,
       "penalties": null,
@@ -533,7 +533,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 45514,
@@ -560,7 +560,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 169570,
@@ -659,7 +659,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 262713,
@@ -749,7 +749,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 202693,
@@ -812,7 +812,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 39635,
@@ -821,7 +821,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 276587,

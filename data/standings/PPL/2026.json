@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T17:51:59.637Z",
+  "fetchedUtc": "2026-11-30T00:15:24.424Z",
   "rows": [
     {
       "position": 1,
       "teamId": 503,
-      "playedGames": 11,
-      "won": 11,
+      "playedGames": 12,
+      "won": 12,
       "draw": 0,
       "lost": 0,
-      "points": 33,
-      "goalsFor": 27,
+      "points": 36,
+      "goalsFor": 29,
       "goalsAgainst": 5,
-      "goalDifference": 22
+      "goalDifference": 24
     },
     {
       "position": 2,
@@ -31,14 +31,14 @@
     {
       "position": 3,
       "teamId": 498,
-      "playedGames": 11,
+      "playedGames": 12,
       "won": 7,
       "draw": 3,
-      "lost": 1,
+      "lost": 2,
       "points": 24,
       "goalsFor": 24,
-      "goalsAgainst": 11,
-      "goalDifference": 13
+      "goalsAgainst": 13,
+      "goalDifference": 11
     },
     {
       "position": 4,
@@ -54,6 +54,18 @@
     },
     {
       "position": 5,
+      "teamId": 5533,
+      "playedGames": 12,
+      "won": 6,
+      "draw": 3,
+      "lost": 3,
+      "points": 21,
+      "goalsFor": 14,
+      "goalsAgainst": 9,
+      "goalDifference": 5
+    },
+    {
+      "position": 6,
       "teamId": 712,
       "playedGames": 12,
       "won": 6,
@@ -65,7 +77,7 @@
       "goalDifference": 5
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": 5527,
       "playedGames": 12,
       "won": 6,
@@ -75,18 +87,6 @@
       "goalsFor": 16,
       "goalsAgainst": 15,
       "goalDifference": 1
-    },
-    {
-      "position": 7,
-      "teamId": 5533,
-      "playedGames": 11,
-      "won": 5,
-      "draw": 3,
-      "lost": 3,
-      "points": 18,
-      "goalsFor": 10,
-      "goalsAgainst": 8,
-      "goalDifference": 2
     },
     {
       "position": 8,
@@ -211,14 +211,14 @@
     {
       "position": 18,
       "teamId": 582,
-      "playedGames": 10,
+      "playedGames": 11,
       "won": 0,
       "draw": 2,
-      "lost": 8,
+      "lost": 9,
       "points": 2,
-      "goalsFor": 5,
-      "goalsAgainst": 19,
-      "goalDifference": -14
+      "goalsFor": 6,
+      "goalsAgainst": 23,
+      "goalDifference": -17
     }
   ]
 }

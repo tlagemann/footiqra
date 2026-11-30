@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T17:52:45.577Z",
+  "fetchedUtc": "2026-11-30T00:16:10.741Z",
   "scorers": [
     {
       "playerId": 304,
@@ -17,7 +17,7 @@
       "playerId": 1826,
       "name": "Patrik Schick",
       "teamId": 3,
-      "goals": 9,
+      "goals": 10,
       "assists": 2,
       "penalties": null,
       "playedMatches": 11
@@ -77,6 +77,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 101074,
+      "name": "Felix Kalu Nmecha",
+      "teamId": 4,
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 8484,
       "name": "Christopher Nkunku",
       "teamId": 721,
@@ -127,15 +136,6 @@
       "teamId": 10,
       "goals": 5,
       "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 101074,
-      "name": "Felix Kalu Nmecha",
-      "teamId": 4,
-      "goals": 5,
-      "assists": null,
       "penalties": null,
       "playedMatches": 11
     },
@@ -244,6 +244,15 @@
       "teamId": 4,
       "goals": 3,
       "assists": 2,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
+      "playerId": 154228,
+      "name": "Nicolás Ezequiel Fernández",
+      "teamId": 3,
+      "goals": 3,
+      "assists": null,
       "penalties": null,
       "playedMatches": 11
     },
@@ -471,15 +480,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 9
-    },
-    {
-      "playerId": 154228,
-      "name": "Nicolás Ezequiel Fernández",
-      "teamId": 3,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 188201,

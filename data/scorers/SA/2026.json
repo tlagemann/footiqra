@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T17:52:40.321Z",
+  "fetchedUtc": "2026-11-30T00:16:06.280Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -37,6 +37,15 @@
       "teamId": 108,
       "goals": 8,
       "assists": 3,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 43285,
+      "name": "Anastasios Douvikas",
+      "teamId": 7397,
+      "goals": 7,
+      "assists": null,
       "penalties": null,
       "playedMatches": 13
     },
@@ -84,15 +93,6 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 43285,
-      "name": "Anastasios Douvikas",
-      "teamId": 7397,
-      "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 3368,
@@ -194,6 +194,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 203511,
+      "name": "Nico Paz",
+      "teamId": 7397,
+      "goals": 4,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 157538,
       "name": "Mateo Pellegrino",
       "teamId": 99,
@@ -236,7 +245,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 192382,
@@ -272,7 +281,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 152770,
@@ -280,15 +289,6 @@
       "teamId": 113,
       "goals": 3,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 203511,
-      "name": "Nico Paz",
-      "teamId": 7397,
-      "goals": 3,
-      "assists": 3,
       "penalties": null,
       "playedMatches": 12
     },
@@ -335,7 +335,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 2040,
@@ -452,7 +452,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 218474,
@@ -461,7 +461,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 2193,
@@ -533,7 +533,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 165857,
@@ -632,7 +632,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 1747,
@@ -658,6 +658,15 @@
       "teamId": 103,
       "goals": 2,
       "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 170891,
+      "name": "Santiago Castro",
+      "teamId": 100,
+      "goals": 2,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 13
     },
@@ -776,7 +785,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8822,
@@ -794,7 +803,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 193,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 7
-    },
-    {
-      "playerId": 130420,
-      "name": "Lazar Samardzic",
-      "teamId": 102,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }

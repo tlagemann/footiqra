@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-11-29T17:53:09.117Z",
+  "fetchedUtc": "2026-11-30T00:16:33.486Z",
   "scorers": [
     {
       "playerId": 188914,
@@ -54,9 +54,9 @@
       "name": "Wout Weghorst",
       "teamId": 666,
       "goals": 9,
-      "assists": 2,
+      "assists": 3,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 265560,
@@ -281,7 +281,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 119731,
@@ -425,7 +425,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 153600,
@@ -434,7 +434,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 144445,
@@ -488,7 +488,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7564,
@@ -498,6 +498,15 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 14
+    },
+    {
+      "playerId": 246761,
+      "name": "Sondre Ørjasæter",
+      "teamId": 666,
+      "goals": 3,
+      "assists": 7,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 80161,
@@ -587,7 +596,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7602,
@@ -596,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 144629,
@@ -740,7 +749,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 171438,
@@ -794,16 +803,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 246761,
-      "name": "Sondre Ørjasæter",
-      "teamId": 666,
-      "goals": 2,
-      "assists": 7,
-      "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 14
     },
     {
       "playerId": 8886,
@@ -821,7 +821,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7570,
