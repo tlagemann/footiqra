@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-30",
-  "dataUtc": "2026-11-30T00:14:39.436Z",
+  "dataUtc": "2026-11-30T08:24:36.912Z",
   "model": "elo-v2",
   "teams": [
     {
@@ -131,19 +131,10 @@
       "gap": 1
     },
     {
-      "slug": "borussia-dortmund",
-      "leagueSlug": "bundesliga",
-      "powerRank": 15,
-      "rating": 1640.4,
-      "tablePosition": 1,
-      "strengthPosition": 2,
-      "gap": 1
-    },
-    {
       "slug": "fc-porto",
       "leagueSlug": "primeira-liga",
-      "powerRank": 16,
-      "rating": 1630.2,
+      "powerRank": 15,
+      "rating": 1628.3,
       "tablePosition": 1,
       "strengthPosition": 1,
       "gap": 0
@@ -151,11 +142,20 @@
     {
       "slug": "leeds-united-fc",
       "leagueSlug": "premier-league",
-      "powerRank": 17,
+      "powerRank": 16,
       "rating": 1627.8,
       "tablePosition": 7,
       "strengthPosition": 7,
       "gap": 0
+    },
+    {
+      "slug": "borussia-dortmund",
+      "leagueSlug": "bundesliga",
+      "powerRank": 17,
+      "rating": 1626.6,
+      "tablePosition": 1,
+      "strengthPosition": 2,
+      "gap": 1
     },
     {
       "slug": "ss-lazio",
@@ -230,22 +230,22 @@
       "gap": -1
     },
     {
+      "slug": "sporting-clube-de-portugal",
+      "leagueSlug": "primeira-liga",
+      "powerRank": 26,
+      "rating": 1586.8,
+      "tablePosition": 3,
+      "strengthPosition": 3,
+      "gap": 0
+    },
+    {
       "slug": "rb-leipzig",
       "leagueSlug": "bundesliga",
-      "powerRank": 26,
+      "powerRank": 27,
       "rating": 1586,
       "tablePosition": 4,
       "strengthPosition": 3,
       "gap": -1
-    },
-    {
-      "slug": "sporting-clube-de-portugal",
-      "leagueSlug": "primeira-liga",
-      "powerRank": 27,
-      "rating": 1584.9,
-      "tablePosition": 3,
-      "strengthPosition": 3,
-      "gap": 0
     },
     {
       "slug": "everton-fc",
@@ -293,9 +293,18 @@
       "gap": 3
     },
     {
+      "slug": "bayer-04-leverkusen",
+      "leagueSlug": "bundesliga",
+      "powerRank": 33,
+      "rating": 1578.3,
+      "tablePosition": 5,
+      "strengthPosition": 4,
+      "gap": -1
+    },
+    {
       "slug": "olympique-lyonnais",
       "leagueSlug": "ligue-1",
-      "powerRank": 33,
+      "powerRank": 34,
       "rating": 1576.6,
       "tablePosition": 7,
       "strengthPosition": 6,
@@ -304,7 +313,7 @@
     {
       "slug": "hull-city-afc",
       "leagueSlug": "premier-league",
-      "powerRank": 34,
+      "powerRank": 35,
       "rating": 1574,
       "tablePosition": 9,
       "strengthPosition": 12,
@@ -313,7 +322,7 @@
     {
       "slug": "nottingham-forest-fc",
       "leagueSlug": "premier-league",
-      "powerRank": 35,
+      "powerRank": 36,
       "rating": 1568.6,
       "tablePosition": 14,
       "strengthPosition": 13,
@@ -322,7 +331,7 @@
     {
       "slug": "fulham-fc",
       "leagueSlug": "premier-league",
-      "powerRank": 36,
+      "powerRank": 37,
       "rating": 1566.2,
       "tablePosition": 17,
       "strengthPosition": 14,
@@ -331,20 +340,11 @@
     {
       "slug": "chelsea-fc",
       "leagueSlug": "premier-league",
-      "powerRank": 37,
+      "powerRank": 38,
       "rating": 1564.6,
       "tablePosition": 11,
       "strengthPosition": 15,
       "gap": 4
-    },
-    {
-      "slug": "bayer-04-leverkusen",
-      "leagueSlug": "bundesliga",
-      "powerRank": 38,
-      "rating": 1564.4,
-      "tablePosition": 5,
-      "strengthPosition": 4,
-      "gap": -1
     },
     {
       "slug": "stade-brestois-29",
@@ -545,9 +545,18 @@
       "gap": 0
     },
     {
+      "slug": "fc-augsburg",
+      "leagueSlug": "bundesliga",
+      "powerRank": 61,
+      "rating": 1511.3,
+      "tablePosition": 8,
+      "strengthPosition": 7,
+      "gap": -1
+    },
+    {
       "slug": "coventry-city-fc",
       "leagueSlug": "premier-league",
-      "powerRank": 61,
+      "powerRank": 62,
       "rating": 1509.8,
       "tablePosition": 16,
       "strengthPosition": 19,
@@ -556,7 +565,7 @@
     {
       "slug": "atalanta-bc",
       "leagueSlug": "serie-a",
-      "powerRank": 62,
+      "powerRank": 63,
       "rating": 1508.6,
       "tablePosition": 12,
       "strengthPosition": 10,
@@ -565,7 +574,7 @@
     {
       "slug": "real-sociedad-de-futbol",
       "leagueSlug": "la-liga",
-      "powerRank": 63,
+      "powerRank": 64,
       "rating": 1505.6,
       "tablePosition": 6,
       "strengthPosition": 9,
@@ -574,7 +583,7 @@
     {
       "slug": "rayo-vallecano-de-madrid",
       "leagueSlug": "la-liga",
-      "powerRank": 64,
+      "powerRank": 65,
       "rating": 1504.9,
       "tablePosition": 14,
       "strengthPosition": 10,
@@ -583,20 +592,11 @@
     {
       "slug": "sv-werder-bremen",
       "leagueSlug": "bundesliga",
-      "powerRank": 65,
+      "powerRank": 66,
       "rating": 1503.4,
       "tablePosition": 6,
-      "strengthPosition": 7,
-      "gap": 1
-    },
-    {
-      "slug": "tsg-1899-hoffenheim",
-      "leagueSlug": "bundesliga",
-      "powerRank": 66,
-      "rating": 1498.2,
-      "tablePosition": 15,
       "strengthPosition": 8,
-      "gap": -7
+      "gap": 2
     },
     {
       "slug": "eintracht-frankfurt",
@@ -626,18 +626,9 @@
       "gap": -4
     },
     {
-      "slug": "fc-augsburg",
-      "leagueSlug": "bundesliga",
-      "powerRank": 70,
-      "rating": 1488.6,
-      "tablePosition": 8,
-      "strengthPosition": 10,
-      "gap": 2
-    },
-    {
       "slug": "rcd-espanyol-de-barcelona",
       "leagueSlug": "la-liga",
-      "powerRank": 71,
+      "powerRank": 70,
       "rating": 1487.6,
       "tablePosition": 12,
       "strengthPosition": 12,
@@ -646,7 +637,7 @@
     {
       "slug": "sc-heerenveen",
       "leagueSlug": "eredivisie",
-      "powerRank": 72,
+      "powerRank": 71,
       "rating": 1487.4,
       "tablePosition": 5,
       "strengthPosition": 4,
@@ -655,7 +646,7 @@
     {
       "slug": "le-mans-fc",
       "leagueSlug": "ligue-1",
-      "powerRank": 73,
+      "powerRank": 72,
       "rating": 1481.5,
       "tablePosition": 13,
       "strengthPosition": 14,
@@ -664,7 +655,7 @@
     {
       "slug": "valencia-cf",
       "leagueSlug": "la-liga",
-      "powerRank": 73,
+      "powerRank": 72,
       "rating": 1481.5,
       "tablePosition": 16,
       "strengthPosition": 13,
@@ -673,7 +664,7 @@
     {
       "slug": "real-racing-club-de-santander",
       "leagueSlug": "la-liga",
-      "powerRank": 75,
+      "powerRank": 74,
       "rating": 1481.3,
       "tablePosition": 7,
       "strengthPosition": 14,
@@ -682,7 +673,7 @@
     {
       "slug": "sporting-clube-de-braga",
       "leagueSlug": "primeira-liga",
-      "powerRank": 76,
+      "powerRank": 75,
       "rating": 1479.4,
       "tablePosition": 8,
       "strengthPosition": 4,
@@ -691,7 +682,7 @@
     {
       "slug": "az",
       "leagueSlug": "eredivisie",
-      "powerRank": 77,
+      "powerRank": 76,
       "rating": 1478.5,
       "tablePosition": 4,
       "strengthPosition": 5,
@@ -700,7 +691,7 @@
     {
       "slug": "feyenoord-rotterdam",
       "leagueSlug": "eredivisie",
-      "powerRank": 78,
+      "powerRank": 77,
       "rating": 1477,
       "tablePosition": 6,
       "strengthPosition": 6,
@@ -709,7 +700,7 @@
     {
       "slug": "genoa-cfc",
       "leagueSlug": "serie-a",
-      "powerRank": 79,
+      "powerRank": 78,
       "rating": 1476.8,
       "tablePosition": 10,
       "strengthPosition": 11,
@@ -718,11 +709,20 @@
     {
       "slug": "cd-santa-clara",
       "leagueSlug": "primeira-liga",
-      "powerRank": 80,
+      "powerRank": 79,
       "rating": 1476.7,
       "tablePosition": 4,
       "strengthPosition": 5,
       "gap": 1
+    },
+    {
+      "slug": "tsg-1899-hoffenheim",
+      "leagueSlug": "bundesliga",
+      "powerRank": 80,
+      "rating": 1475.5,
+      "tablePosition": 15,
+      "strengthPosition": 10,
+      "gap": -5
     },
     {
       "slug": "1-fsv-mainz-05",
