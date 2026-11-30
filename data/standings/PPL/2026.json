@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-11-30T08:25:21.731Z",
+  "fetchedUtc": "2026-11-30T22:35:26.612Z",
   "rows": [
     {
       "position": 1,
@@ -19,14 +19,14 @@
     {
       "position": 2,
       "teamId": 1903,
-      "playedGames": 11,
-      "won": 9,
+      "playedGames": 12,
+      "won": 10,
       "draw": 1,
       "lost": 1,
-      "points": 28,
-      "goalsFor": 30,
+      "points": 31,
+      "goalsFor": 34,
       "goalsAgainst": 10,
-      "goalDifference": 20
+      "goalDifference": 24
     },
     {
       "position": 3,
@@ -91,13 +91,13 @@
     {
       "position": 8,
       "teamId": 5613,
-      "playedGames": 11,
+      "playedGames": 12,
       "won": 5,
-      "draw": 2,
+      "draw": 3,
       "lost": 4,
-      "points": 17,
-      "goalsFor": 13,
-      "goalsAgainst": 11,
+      "points": 18,
+      "goalsFor": 14,
+      "goalsAgainst": 12,
       "goalDifference": 2
     },
     {
@@ -127,14 +127,14 @@
     {
       "position": 11,
       "teamId": 5531,
-      "playedGames": 11,
+      "playedGames": 12,
       "won": 3,
       "draw": 4,
-      "lost": 4,
+      "lost": 5,
       "points": 13,
       "goalsFor": 15,
-      "goalsAgainst": 14,
-      "goalDifference": 1
+      "goalsAgainst": 18,
+      "goalDifference": -3
     },
     {
       "position": 12,
@@ -174,6 +174,18 @@
     },
     {
       "position": 15,
+      "teamId": 6618,
+      "playedGames": 12,
+      "won": 2,
+      "draw": 3,
+      "lost": 7,
+      "points": 9,
+      "goalsFor": 7,
+      "goalsAgainst": 21,
+      "goalDifference": -14
+    },
+    {
+      "position": 16,
       "teamId": 5575,
       "playedGames": 11,
       "won": 2,
@@ -183,18 +195,6 @@
       "goalsFor": 10,
       "goalsAgainst": 23,
       "goalDifference": -13
-    },
-    {
-      "position": 16,
-      "teamId": 6618,
-      "playedGames": 11,
-      "won": 2,
-      "draw": 2,
-      "lost": 7,
-      "points": 8,
-      "goalsFor": 6,
-      "goalsAgainst": 20,
-      "goalDifference": -14
     },
     {
       "position": 17,

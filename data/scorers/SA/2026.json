@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-11-30T08:26:01.665Z",
+  "fetchedUtc": "2026-11-30T22:36:07.016Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -21,6 +21,15 @@
       "assists": 1,
       "penalties": 3,
       "playedMatches": 12
+    },
+    {
+      "playerId": 120679,
+      "name": "Nikola Krstović",
+      "teamId": 102,
+      "goals": 8,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 169216,
@@ -50,15 +59,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 120679,
-      "name": "Nikola Krstović",
-      "teamId": 102,
-      "goals": 7,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
       "playerId": 215433,
       "name": "Francesco Esposito",
       "teamId": 108,
@@ -74,7 +74,16 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 3368,
+      "name": "Adrien Rabiot",
+      "teamId": 98,
+      "goals": 6,
+      "assists": 6,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 67743,
@@ -93,15 +102,6 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 3368,
-      "name": "Adrien Rabiot",
-      "teamId": 98,
-      "goals": 5,
-      "assists": 6,
-      "penalties": null,
-      "playedMatches": 10
     },
     {
       "playerId": 4119,
@@ -155,7 +155,7 @@
       "goals": 5,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 40786,
@@ -173,7 +173,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 128007,
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 1754,
@@ -263,7 +263,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7567,
@@ -365,6 +365,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 30629,
+      "name": "Eljif Elmas",
+      "teamId": 102,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 217678,
       "name": "Samuel Mbangula",
       "teamId": 103,
@@ -380,7 +389,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 246508,
@@ -479,7 +488,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 32703,
@@ -515,7 +524,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 114054,
@@ -641,7 +650,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 44033,
@@ -686,7 +695,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 212456,
@@ -734,15 +743,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 30629,
-      "name": "Eljif Elmas",
-      "teamId": 102,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 172413,
       "name": "Mikael Egill Ellertsson",
       "teamId": 107,
@@ -758,7 +758,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 129635,
@@ -830,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 226967,
@@ -839,7 +839,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 114117,
