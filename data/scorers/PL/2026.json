@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-01T16:06:06.494Z",
+  "fetchedUtc": "2026-12-02T15:10:09.947Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -200,7 +200,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 140194,
@@ -281,7 +281,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 99664,
@@ -369,9 +369,9 @@
       "name": "Jack Rudoni",
       "teamId": 1076,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 3992,
@@ -407,7 +407,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 142075,
@@ -488,7 +488,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 256339,
@@ -632,7 +632,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 113632,
@@ -641,7 +641,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 9218,
@@ -678,6 +678,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 6389,
+      "name": "Brandon Thomas-Asante",
+      "teamId": 1076,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 6451,
@@ -821,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 111437,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 8259,
-      "name": "Lewis Dunk",
-      "teamId": 397,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
     }
   ]
 }
