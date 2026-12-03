@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-02T15:10:09.947Z",
+  "fetchedUtc": "2026-12-03T17:20:20.642Z",
   "scorers": [
     {
       "playerId": 38101,
       "name": "Erling Haaland",
       "teamId": 65,
-      "goals": 10,
+      "goals": 11,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 6486,
@@ -20,16 +20,16 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 171995,
       "name": "Thierno Barry",
       "teamId": 62,
       "goals": 6,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 6396,
@@ -38,7 +38,16 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 8076,
+      "name": "Harvey Barnes",
+      "teamId": 67,
+      "goals": 6,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 13
     },
     {
       "playerId": 152515,
@@ -47,7 +56,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 131260,
@@ -56,7 +65,16 @@
       "goals": 6,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 4359,
+      "name": "Oliver McBurnie",
+      "teamId": 322,
+      "goals": 6,
+      "assists": 3,
+      "penalties": 2,
+      "playedMatches": 13
     },
     {
       "playerId": 103125,
@@ -74,7 +92,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 133242,
@@ -83,7 +101,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7839,
@@ -92,16 +110,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 4359,
-      "name": "Oliver McBurnie",
-      "teamId": 322,
-      "goals": 5,
-      "assists": 3,
-      "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 171,
@@ -110,7 +119,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 101910,
@@ -119,7 +128,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8273,
@@ -128,7 +137,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 123286,
@@ -137,7 +146,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 3257,
@@ -146,25 +155,16 @@
       "goals": 4,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8626,
       "name": "Bryan Mbeumo",
       "teamId": 66,
       "goals": 4,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 8076,
-      "name": "Harvey Barnes",
-      "teamId": 67,
-      "goals": 4,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 16058,
@@ -173,7 +173,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 99813,
@@ -191,7 +191,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 176628,
@@ -209,7 +209,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 10000,
@@ -218,7 +218,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 190851,
@@ -227,7 +227,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 16347,
@@ -236,7 +236,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 144892,
@@ -245,25 +245,25 @@
       "goals": 3,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 4091,
       "name": "Morgan Gibbs-White",
       "teamId": 351,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 273423,
       "name": "Víctor Muñoz",
       "teamId": 64,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 2074,
@@ -272,7 +272,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 99120,
@@ -299,7 +299,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 151095,
@@ -308,7 +308,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 260718,
@@ -317,7 +317,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7561,
@@ -335,7 +335,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 264300,
@@ -344,7 +344,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 145613,
@@ -353,7 +353,16 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 102603,
+      "name": "Enzo Fernández",
+      "teamId": 65,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 97535,
@@ -392,13 +401,22 @@
       "playedMatches": 12
     },
     {
+      "playerId": 19334,
+      "name": "Florian Wirtz",
+      "teamId": 64,
+      "goals": 3,
+      "assists": 5,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 150599,
       "name": "Emanuel Emegha",
       "teamId": 61,
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 4
+      "playedMatches": 5
     },
     {
       "playerId": 4158,
@@ -416,16 +434,16 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 166376,
       "name": "Anthony Elanga",
       "teamId": 67,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 7798,
@@ -434,7 +452,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 246418,
@@ -452,7 +470,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 83599,
+      "name": "Wilson Isidor",
+      "teamId": 71,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 246670,
@@ -479,7 +506,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 67893,
@@ -497,7 +524,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 1684,
@@ -506,7 +533,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 138230,
@@ -522,9 +549,9 @@
       "name": "Fabio Carvalho",
       "teamId": 402,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 212309,
@@ -533,7 +560,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 98566,
@@ -545,22 +572,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 102603,
-      "name": "Enzo Fernández",
-      "teamId": 65,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 4417,
       "name": "Antoine Semenyo",
       "teamId": 65,
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 3320,
@@ -569,7 +587,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 34646,
@@ -578,7 +596,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 16068,
@@ -587,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7878,
@@ -605,7 +623,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 178951,
@@ -614,7 +632,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 167720,
@@ -623,12 +641,21 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 168949,
       "name": "Julio Enciso",
       "teamId": 349,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 177305,
+      "name": "Dango Ouattara",
+      "teamId": 402,
       "goals": 2,
       "assists": 3,
       "penalties": null,
@@ -653,13 +680,13 @@
       "playedMatches": 9
     },
     {
-      "playerId": 19334,
-      "name": "Florian Wirtz",
-      "teamId": 64,
+      "playerId": 4032,
+      "name": "Eberechi Eze",
+      "teamId": 57,
       "goals": 2,
-      "assists": 5,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 4955,
@@ -668,7 +695,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8251,
@@ -678,6 +705,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 138034,
+      "name": "João Gomes",
+      "teamId": 58,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 6389,
@@ -695,7 +731,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 190558,
@@ -704,7 +740,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 187375,
@@ -713,7 +749,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 65843,
@@ -722,7 +758,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 204348,
@@ -731,7 +767,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 118489,
@@ -740,7 +776,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 122266,
@@ -749,7 +785,7 @@
       "goals": 1,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7459,
@@ -776,7 +812,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 3316,
@@ -803,16 +839,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 83599,
-      "name": "Wilson Isidor",
-      "teamId": 71,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 13
     },
     {
       "playerId": 172738,
@@ -821,7 +848,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 9053,
@@ -839,7 +866,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 216835,
@@ -848,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 290848,
@@ -866,7 +893,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 250436,
@@ -875,34 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 124244,
-      "name": "Benjamin Šeško",
-      "teamId": 66,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 4
-    },
-    {
-      "playerId": 7792,
-      "name": "Ainsley Maitland-Niles",
-      "teamId": 62,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 213425,
-      "name": "Anan Khalaili",
-      "teamId": 354,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     }
   ]
 }

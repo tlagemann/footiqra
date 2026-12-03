@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-02T15:10:14.123Z",
+  "fetchedUtc": "2026-12-03T17:20:29.927Z",
   "scorers": [
     {
       "playerId": 37428,
       "name": "Raphinha",
       "teamId": 81,
-      "goals": 18,
+      "goals": 19,
       "assists": 2,
-      "penalties": 3,
-      "playedMatches": 13
+      "penalties": 4,
+      "playedMatches": 14
     },
     {
       "playerId": 3374,
@@ -20,7 +20,7 @@
       "goals": 14,
       "assists": 3,
       "penalties": 3,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 265516,
@@ -35,10 +35,10 @@
       "playerId": 202283,
       "name": "Lamine Yamal",
       "teamId": 81,
-      "goals": 11,
+      "goals": 12,
       "assists": 11,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 2237,
@@ -101,7 +101,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 214497,
@@ -128,7 +128,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 4,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 125010,
@@ -155,7 +155,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 180282,
@@ -200,7 +200,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 274546,
@@ -221,6 +221,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 169162,
+      "name": "Arda Guler",
+      "teamId": 86,
+      "goals": 4,
+      "assists": 6,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 156746,
       "name": "Iván Romero",
       "teamId": 88,
@@ -228,6 +237,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 14
+    },
+    {
+      "playerId": 8924,
+      "name": "Jonathan David",
+      "teamId": 78,
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 32312,
@@ -254,7 +272,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 128731,
@@ -272,7 +290,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 33038,
@@ -280,15 +298,6 @@
       "teamId": 90,
       "goals": 3,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 169162,
-      "name": "Arda Guler",
-      "teamId": 86,
-      "goals": 3,
-      "assists": 4,
       "penalties": null,
       "playedMatches": 14
     },
@@ -329,22 +338,13 @@
       "playedMatches": 14
     },
     {
-      "playerId": 8924,
-      "name": "Jonathan David",
-      "teamId": 78,
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 3236,
       "name": "Gabriel Jesus",
       "teamId": 81,
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 175941,
@@ -369,9 +369,9 @@
       "name": "Yan Diomandé",
       "teamId": 86,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3259,
@@ -380,7 +380,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 127657,
@@ -398,7 +398,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 133276,
@@ -452,7 +452,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
+    },
+    {
+      "playerId": 1556,
+      "name": "Vinicius Junior",
+      "teamId": 86,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 244544,
@@ -572,13 +581,22 @@
       "playedMatches": 11
     },
     {
+      "playerId": 3177,
+      "name": "Antonio Rüdiger",
+      "teamId": 86,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 7848,
       "name": "Anthony Gordon",
       "teamId": 81,
       "goals": 2,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 69837,
@@ -621,18 +639,18 @@
       "name": "Dani Olmo",
       "teamId": 81,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 98571,
       "name": "Julián Álvarez",
       "teamId": 78,
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 178107,
@@ -779,15 +797,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 1556,
-      "name": "Vinicius Junior",
-      "teamId": 86,
-      "goals": 1,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
       "playerId": 3201,
       "name": "Iago Aspas",
       "teamId": 558,
@@ -875,7 +884,7 @@
       "goals": 1,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 173617,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 9
-    },
-    {
-      "playerId": 278018,
-      "name": "Marcos Fernández",
-      "teamId": 80,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
     }
   ]
 }
