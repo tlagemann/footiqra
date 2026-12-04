@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-04T09:42:47.386Z",
+  "fetchedUtc": "2026-12-04T20:52:48.080Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -65,7 +65,7 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 115175,
@@ -74,6 +74,15 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 11113,
+      "name": "Lucas Boyé",
+      "teamId": 263,
+      "goals": 7,
+      "assists": 1,
+      "penalties": 2,
       "playedMatches": 14
     },
     {
@@ -111,15 +120,6 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 14
-    },
-    {
-      "playerId": 11113,
-      "name": "Lucas Boyé",
-      "teamId": 263,
-      "goals": 6,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 13
     },
     {
       "playerId": 16739,
@@ -182,7 +182,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 213043,
@@ -677,7 +677,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 46123,
@@ -686,7 +686,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 290184,
@@ -740,7 +740,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 159647,
@@ -893,7 +893,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 188897,

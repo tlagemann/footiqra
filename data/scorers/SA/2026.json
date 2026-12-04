@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-04T09:42:54.093Z",
+  "fetchedUtc": "2026-12-04T20:53:07.132Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -11,7 +11,7 @@
       "goals": 13,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 252836,
@@ -128,7 +128,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 261273,
@@ -137,7 +137,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 3220,
@@ -254,7 +254,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 101431,
@@ -344,7 +344,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 154013,
@@ -354,6 +354,15 @@
       "assists": null,
       "penalties": 2,
       "playedMatches": 13
+    },
+    {
+      "playerId": 99013,
+      "name": "Tommaso Pobega",
+      "teamId": 103,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 7905,
@@ -380,7 +389,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 129947,
@@ -497,7 +506,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 82132,
@@ -587,7 +596,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 2158,
@@ -623,7 +632,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 2016,
@@ -662,22 +671,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 99013,
-      "name": "Tommaso Pobega",
-      "teamId": 103,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 170891,
       "name": "Santiago Castro",
       "teamId": 100,
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 290391,
@@ -686,7 +686,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 167394,
@@ -722,7 +722,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 97537,

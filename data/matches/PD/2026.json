@@ -1980,16 +1980,16 @@
     {
       "id": 564770,
       "utcDate": "2026-12-04T20:00:00.000Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 263,
       "awayTeamId": 80,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 0,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-04T00:20:29.000Z"
+      "winner": "HOME_TEAM",
+      "lastUpdated": "2026-12-04T20:49:15.000Z"
     },
     {
       "id": 564772,
@@ -2328,20 +2328,6 @@
       "lastUpdated": "2026-12-04T00:20:29.000Z"
     },
     {
-      "id": 564789,
-      "utcDate": "2026-12-20T00:00:00.000Z",
-      "status": "SCHEDULED",
-      "matchday": 17,
-      "stage": "REGULAR_SEASON",
-      "homeTeamId": 82,
-      "awayTeamId": 88,
-      "homeGoals": null,
-      "awayGoals": null,
-      "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-04T00:20:29.000Z"
-    },
-    {
       "id": 564795,
       "utcDate": "2026-12-20T13:00:00.000Z",
       "status": "TIMED",
@@ -2368,6 +2354,20 @@
       "duration": "REGULAR",
       "winner": null,
       "lastUpdated": "2026-12-04T00:20:29.000Z"
+    },
+    {
+      "id": 564789,
+      "utcDate": "2026-12-20T17:30:00.000Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "homeTeamId": 82,
+      "awayTeamId": 88,
+      "homeGoals": null,
+      "awayGoals": null,
+      "duration": "REGULAR",
+      "winner": null,
+      "lastUpdated": "2026-12-04T14:25:11.000Z"
     },
     {
       "id": 564790,

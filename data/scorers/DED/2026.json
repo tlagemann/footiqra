@@ -2,8 +2,17 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-04T09:43:24.962Z",
+  "fetchedUtc": "2026-12-04T20:54:04.550Z",
   "scorers": [
+    {
+      "playerId": 41302,
+      "name": "Brynjolfur Darri Willumsson",
+      "teamId": 677,
+      "goals": 10,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 15
+    },
     {
       "playerId": 188914,
       "name": "Thom van Bergen",
@@ -11,7 +20,7 @@
       "goals": 10,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 121280,
@@ -19,15 +28,6 @@
       "teamId": 718,
       "goals": 9,
       "assists": 2,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 41302,
-      "name": "Brynjolfur Darri Willumsson",
-      "teamId": 677,
-      "goals": 9,
-      "assists": 1,
       "penalties": null,
       "playedMatches": 14
     },
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 82116,
@@ -387,9 +387,9 @@
       "name": "Abdelnour Soualhia",
       "teamId": 1912,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 254626,
@@ -545,6 +545,15 @@
       "playedMatches": 7
     },
     {
+      "playerId": 57281,
+      "name": "Rui Mendes",
+      "teamId": 1912,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 7574,
       "name": "Kaj Sierhuis",
       "teamId": 1915,
@@ -587,7 +596,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 261522,
@@ -641,7 +650,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 70571,
@@ -776,7 +785,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 280290,
@@ -794,7 +803,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 182241,
@@ -875,7 +884,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 172942,
@@ -890,15 +899,6 @@
       "playerId": 7470,
       "name": "Jens Toornstra",
       "teamId": 6806,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 67920,
-      "name": "Thijs Oosting",
-      "teamId": 684,
       "goals": 2,
       "assists": 2,
       "penalties": null,

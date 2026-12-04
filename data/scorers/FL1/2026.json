@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-04T09:43:09.780Z",
+  "fetchedUtc": "2026-12-04T20:53:31.329Z",
   "scorers": [
     {
       "playerId": 8476,
@@ -50,6 +50,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 33154,
+      "name": "Ferrán Torres",
+      "teamId": 524,
+      "goals": 6,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 128242,
       "name": "Cameron Archer",
       "teamId": 519,
@@ -65,7 +74,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 151264,
@@ -92,15 +101,6 @@
       "goals": 5,
       "assists": 9,
       "penalties": 3,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 33154,
-      "name": "Ferrán Torres",
-      "teamId": 524,
-      "goals": 5,
-      "assists": 1,
-      "penalties": null,
       "playedMatches": 12
     },
     {
@@ -182,7 +182,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 119703,
@@ -200,7 +200,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 4289,
@@ -227,7 +227,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 182406,
@@ -236,7 +236,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 119460,
@@ -344,7 +344,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 212975,
@@ -533,7 +533,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 165314,
@@ -551,7 +551,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 3373,
@@ -560,7 +560,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 177522,
@@ -605,7 +605,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 187038,
@@ -731,7 +731,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 178696,
@@ -785,7 +785,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 116150,
