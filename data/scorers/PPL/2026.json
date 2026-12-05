@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T11:59:13.196Z",
+  "fetchedUtc": "2026-12-05T20:31:59.383Z",
   "scorers": [
     {
       "playerId": 67299,
       "name": "Vangelis Pavlidis",
       "teamId": 1903,
-      "goals": 13,
+      "goals": 16,
       "assists": 4,
       "penalties": 4,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 32386,
@@ -26,28 +26,28 @@
       "playerId": 182123,
       "name": "Gianluca Prestianni",
       "teamId": 1903,
-      "goals": 7,
+      "goals": 8,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 150519,
       "name": "Gabriel Veiga",
       "teamId": 503,
-      "goals": 6,
+      "goals": 7,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 127034,
       "name": "Borja Sainz",
       "teamId": 503,
-      "goals": 6,
+      "goals": 7,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 146109,
@@ -65,7 +65,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 182080,
@@ -83,7 +83,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 45366,
@@ -101,7 +101,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 1760,
@@ -110,7 +110,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 32309,
@@ -227,7 +227,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 286507,
@@ -252,9 +252,9 @@
       "name": "Victor Froholdt",
       "teamId": 503,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 121007,
@@ -281,7 +281,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 140169,
@@ -290,7 +290,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 161005,
@@ -299,7 +299,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 16748,
@@ -308,7 +308,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 28770,
@@ -353,7 +353,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 137985,
@@ -389,7 +389,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 227024,
@@ -407,7 +407,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 275465,
@@ -452,7 +452,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "playerId": 2503,
@@ -488,7 +488,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 192653,
@@ -524,7 +524,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 262645,
@@ -551,7 +551,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 4
+      "playedMatches": 5
     },
     {
       "playerId": 212861,
@@ -587,7 +587,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 169570,
@@ -596,7 +596,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 1437,
@@ -695,7 +695,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 133524,
@@ -704,7 +704,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 218644,
@@ -713,7 +713,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 262652,
@@ -729,9 +729,9 @@
       "name": "Clément Lenglet",
       "teamId": 1903,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 273888,
@@ -740,7 +740,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 188084,
@@ -758,7 +758,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 202693,
@@ -774,9 +774,9 @@
       "name": "Andreas Schjelderup",
       "teamId": 1903,
       "goals": 1,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 38088,
@@ -785,7 +785,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 180185,
@@ -794,7 +794,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 246741,
@@ -821,7 +821,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 39635,
@@ -830,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 276587,
@@ -864,9 +864,9 @@
       "name": "José Tavares",
       "teamId": 5530,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 250593,

@@ -2,8 +2,17 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T11:58:58.251Z",
+  "fetchedUtc": "2026-12-05T20:31:44.778Z",
   "scorers": [
+    {
+      "playerId": 1826,
+      "name": "Patrik Schick",
+      "teamId": 3,
+      "goals": 13,
+      "assists": 2,
+      "penalties": 2,
+      "playedMatches": 12
+    },
     {
       "playerId": 304,
       "name": "Niclas Füllkrug",
@@ -11,16 +20,16 @@
       "goals": 11,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
-      "playerId": 1826,
-      "name": "Patrik Schick",
-      "teamId": 3,
-      "goals": 10,
-      "assists": 2,
+      "playerId": 45593,
+      "name": "Phillip Tietz",
+      "teamId": 15,
+      "goals": 8,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 113765,
@@ -36,9 +45,9 @@
       "name": "Younes Ebnoutalib",
       "teamId": 19,
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6661,
@@ -47,16 +56,7 @@
       "goals": 7,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 45593,
-      "name": "Phillip Tietz",
-      "teamId": 15,
-      "goals": 7,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 156629,
@@ -65,7 +65,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 82404,
@@ -74,7 +74,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 101074,
@@ -92,7 +92,7 @@
       "goals": 6,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 178783,
@@ -101,7 +101,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 169295,
@@ -110,7 +110,7 @@
       "goals": 5,
       "assists": 7,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 247659,
@@ -119,7 +119,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 145293,
@@ -128,7 +128,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 33242,
@@ -164,7 +164,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 82442,
@@ -173,7 +173,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 183780,
@@ -191,7 +191,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8004,
@@ -209,7 +209,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 9541,
@@ -227,7 +227,25 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 150517,
+      "name": "Rocco Reitz",
+      "teamId": 721,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
+    },
+    {
+      "playerId": 182004,
+      "name": "Adam Daghim",
+      "teamId": 2,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 211,
@@ -254,7 +272,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 202532,
@@ -263,7 +281,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 65692,
@@ -272,7 +290,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 152692,
@@ -281,7 +299,7 @@
       "goals": 3,
       "assists": 6,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 211796,
@@ -290,7 +308,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 10561,
@@ -311,13 +329,22 @@
       "playedMatches": 6
     },
     {
+      "playerId": 282450,
+      "name": "Wael Mohya",
+      "teamId": 18,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 56829,
       "name": "Christoph Baumgartner",
       "teamId": 721,
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "playerId": 9489,
@@ -326,7 +353,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 65441,
@@ -335,7 +362,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6523,
@@ -356,22 +383,13 @@
       "playedMatches": 11
     },
     {
-      "playerId": 150517,
-      "name": "Rocco Reitz",
-      "teamId": 721,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
       "playerId": 7029,
       "name": "Tim Skarke",
       "teamId": 28,
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 98330,
@@ -407,16 +425,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 6
-    },
-    {
-      "playerId": 182004,
-      "name": "Adam Daghim",
-      "teamId": 2,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 7
     },
     {
       "playerId": 9848,
@@ -434,7 +443,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 178772,
@@ -443,7 +452,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 189873,
@@ -470,7 +479,7 @@
       "goals": 2,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 144433,
@@ -479,7 +488,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 188201,
@@ -488,7 +497,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 182225,
@@ -506,7 +515,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 137302,
@@ -515,7 +524,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 128453,
@@ -533,7 +542,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6549,
@@ -551,7 +560,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 123277,
@@ -560,7 +569,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 277592,
@@ -581,6 +590,15 @@
       "playedMatches": 8
     },
     {
+      "playerId": 102974,
+      "name": "Nicolás Capaldo",
+      "teamId": 7,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 8
+    },
+    {
       "playerId": 3466,
       "name": "Yussuf Poulsen",
       "teamId": 7,
@@ -594,9 +612,9 @@
       "name": "Shuto Machino",
       "teamId": 18,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 175704,
@@ -623,7 +641,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 150647,
@@ -632,7 +650,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 177525,
@@ -641,7 +659,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 113427,
@@ -650,7 +668,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 184533,
@@ -668,16 +686,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
-      "playerId": 282450,
-      "name": "Wael Mohya",
-      "teamId": 18,
+      "playerId": 192654,
+      "name": "Mert Kömür",
+      "teamId": 16,
       "goals": 2,
-      "assists": 2,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 113457,
@@ -686,7 +704,16 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
+    },
+    {
+      "playerId": 179889,
+      "name": "Jae-sung Lee",
+      "teamId": 15,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 204136,
@@ -695,16 +722,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 246041,
       "name": "Abdulay Bah",
       "teamId": 16,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 122949,
@@ -722,16 +749,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 1858,
       "name": "Emmanuel Latte Lath",
       "teamId": 28,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 152811,
@@ -740,7 +767,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 30548,
@@ -767,7 +794,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 206319,
@@ -776,7 +803,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 46125,
@@ -794,7 +821,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 176899,
@@ -803,7 +830,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 608,
@@ -812,7 +839,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 1847,
@@ -839,7 +866,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 9537,
@@ -848,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 144393,
@@ -860,22 +887,13 @@
       "playedMatches": 4
     },
     {
-      "playerId": 102974,
-      "name": "Nicolás Capaldo",
-      "teamId": 7,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
-    },
-    {
       "playerId": 7772,
       "name": "Ragnar Ache",
       "teamId": 1,
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 9522,
@@ -884,25 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
-    },
-    {
-      "playerId": 44463,
-      "name": "Isac Lidberg",
-      "teamId": 18,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 152726,
-      "name": "Eric Martel",
-      "teamId": 15,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
     }
   ]
 }

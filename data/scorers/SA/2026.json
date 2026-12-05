@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T11:58:51.287Z",
+  "fetchedUtc": "2026-12-05T20:31:35.182Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -17,10 +17,28 @@
       "playerId": 252836,
       "name": "Gustavo Varela",
       "teamId": 5911,
-      "goals": 11,
+      "goals": 12,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 8685,
+      "name": "Marcus Thuram-Ulien",
+      "teamId": 108,
+      "goals": 9,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 215433,
+      "name": "Francesco Esposito",
+      "teamId": 108,
+      "goals": 8,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 120679,
@@ -38,16 +56,7 @@
       "goals": 8,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 8685,
-      "name": "Marcus Thuram-Ulien",
-      "teamId": 108,
-      "goals": 8,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 12
     },
     {
       "playerId": 43285,
@@ -56,16 +65,7 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 215433,
-      "name": "Francesco Esposito",
-      "teamId": 108,
-      "goals": 6,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 192142,
@@ -144,9 +144,9 @@
       "name": "Lautaro Martínez",
       "teamId": 108,
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 136113,
@@ -164,7 +164,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 145,
@@ -200,7 +200,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 157538,
@@ -228,6 +228,15 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 11
+    },
+    {
+      "playerId": 120722,
+      "name": "Tomáš Bobček",
+      "teamId": 470,
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 1754,
@@ -281,7 +290,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 152770,
@@ -290,7 +299,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 265567,
@@ -299,7 +308,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 299423,
@@ -335,7 +344,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 2040,
@@ -353,7 +362,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 99013,
@@ -371,7 +380,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 30629,
@@ -410,15 +419,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 120722,
-      "name": "Tomáš Bobček",
-      "teamId": 470,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 822,
       "name": "Hassane Kamara",
       "teamId": 115,
@@ -434,7 +434,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 246341,
@@ -479,7 +479,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 2193,
@@ -488,7 +488,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 81440,
@@ -533,7 +533,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
+    },
+    {
+      "playerId": 53190,
+      "name": "Ricardo Mangas",
+      "teamId": 5911,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 114054,
@@ -569,7 +578,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 152738,
@@ -578,7 +587,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 59075,
@@ -695,7 +704,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 212456,
@@ -740,7 +749,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 172413,
@@ -785,7 +794,16 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 245324,
+      "name": "Farés Ghedjemis",
+      "teamId": 470,
+      "goals": 2,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 8822,
@@ -812,7 +830,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 176944,
@@ -839,7 +857,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 114117,
@@ -884,25 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 186575,
-      "name": "Gabriele Bracaglia",
-      "teamId": 470,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 45680,
-      "name": "Nicolás González",
-      "teamId": 109,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 14
     }
   ]
 }

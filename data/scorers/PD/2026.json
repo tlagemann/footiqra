@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T11:58:41.748Z",
+  "fetchedUtc": "2026-12-05T20:31:27.724Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -11,7 +11,7 @@
       "goals": 19,
       "assists": 2,
       "penalties": 4,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3374,
@@ -65,7 +65,16 @@
       "goals": 8,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 7801,
+      "name": "Pierre-Emerick Aubameyang",
+      "teamId": 560,
+      "goals": 7,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 115175,
@@ -95,15 +104,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 7801,
-      "name": "Pierre-Emerick Aubameyang",
-      "teamId": 560,
-      "goals": 6,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 213278,
       "name": "Álex Baena",
       "teamId": 78,
@@ -111,6 +111,24 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 136646,
+      "name": "Georges Mikautadze",
+      "teamId": 94,
+      "goals": 6,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 82516,
+      "name": "Luka Sučić",
+      "teamId": 92,
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 214497,
@@ -140,31 +158,13 @@
       "playedMatches": 14
     },
     {
-      "playerId": 136646,
-      "name": "Georges Mikautadze",
-      "teamId": 94,
-      "goals": 5,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 82516,
-      "name": "Luka Sučić",
-      "teamId": 92,
-      "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
       "playerId": 180282,
       "name": "Brugui",
       "teamId": 88,
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 2294,
@@ -183,6 +183,15 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 32312,
+      "name": "Álvaro García",
+      "teamId": 87,
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 213043,
@@ -218,7 +227,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 169162,
@@ -236,7 +245,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8924,
@@ -248,10 +257,10 @@
       "playedMatches": 12
     },
     {
-      "playerId": 32312,
-      "name": "Álvaro García",
+      "playerId": 133276,
+      "name": "Jorge de Frutos",
       "teamId": 87,
-      "goals": 3,
+      "goals": 4,
       "assists": 2,
       "penalties": null,
       "playedMatches": 13
@@ -261,9 +270,9 @@
       "name": "Pape Gueye",
       "teamId": 94,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 213217,
@@ -311,6 +320,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 25,
+      "name": "Canales",
+      "teamId": 5335,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 15
+    },
+    {
       "playerId": 152458,
       "name": "Martin Satriano",
       "teamId": 82,
@@ -335,7 +353,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3236,
@@ -344,7 +362,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 175941,
@@ -362,7 +380,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 277484,
@@ -380,7 +398,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 127657,
@@ -396,18 +414,9 @@
       "name": "Mikel Oyarzabal",
       "teamId": 92,
       "goals": 3,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 133276,
-      "name": "Jorge de Frutos",
-      "teamId": 87,
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 15
     },
     {
       "playerId": 8412,
@@ -416,7 +425,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 151439,
@@ -434,7 +443,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 33132,
@@ -452,7 +461,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 1556,
@@ -477,9 +486,9 @@
       "name": "Adrián de la Fuente",
       "teamId": 88,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 101182,
@@ -527,15 +536,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 25,
-      "name": "Canales",
-      "teamId": 5335,
-      "goals": 2,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
-    },
-    {
       "playerId": 32415,
       "name": "Cucho Hernández",
       "teamId": 90,
@@ -558,9 +558,9 @@
       "name": "Alberto Moleiro",
       "teamId": 94,
       "goals": 2,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 137485,
@@ -590,13 +590,22 @@
       "playedMatches": 15
     },
     {
+      "playerId": 7936,
+      "name": "Ayoze Pérez",
+      "teamId": 94,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 7848,
       "name": "Anthony Gordon",
       "teamId": 81,
       "goals": 2,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 69837,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 66,
@@ -623,7 +632,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 206721,
@@ -632,7 +641,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 23132,
@@ -641,7 +650,16 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 203439,
+      "name": "Karl Etta Eyong",
+      "teamId": 88,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 98571,
@@ -668,7 +686,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 186564,
+      "name": "Carlos Romero",
+      "teamId": 94,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 226202,
@@ -812,7 +839,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 32004,
@@ -830,7 +857,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 161293,
@@ -839,7 +866,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 9554,
@@ -864,9 +891,9 @@
       "name": "Andrei Rațiu",
       "teamId": 87,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 176255,
@@ -874,33 +901,6 @@
       "teamId": 560,
       "goals": 1,
       "assists": 2,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 114100,
-      "name": "Zakaria Eddahchouri",
-      "teamId": 560,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
-      "playerId": 133860,
-      "name": "Pedri",
-      "teamId": 81,
-      "goals": 1,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 173617,
-      "name": "Pablo Ibáñez Tébar",
-      "teamId": 263,
-      "goals": 1,
-      "assists": null,
       "penalties": null,
       "playedMatches": 15
     }

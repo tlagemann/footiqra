@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T11:59:20.835Z",
+  "fetchedUtc": "2026-12-05T20:32:08.321Z",
   "scorers": [
     {
       "playerId": 41302,
@@ -23,6 +23,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 115116,
+      "name": "Sven Mijnans",
+      "teamId": 674,
+      "goals": 10,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 121280,
       "name": "Søren Tengstedt",
       "teamId": 718,
@@ -38,16 +47,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 115116,
-      "name": "Sven Mijnans",
-      "teamId": 674,
-      "goals": 9,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 15
     },
     {
       "playerId": 7697,
@@ -81,9 +81,9 @@
       "name": "Ruben van Bommel",
       "teamId": 674,
       "goals": 7,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 178013,
@@ -101,7 +101,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 244466,
@@ -110,7 +110,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 120981,
@@ -137,7 +137,7 @@
       "goals": 6,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 169190,
@@ -146,7 +146,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 176746,
@@ -155,7 +155,7 @@
       "goals": 6,
       "assists": 3,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 210841,
@@ -173,7 +173,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 150305,
@@ -191,7 +191,16 @@
       "goals": 6,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
+    },
+    {
+      "playerId": 165131,
+      "name": "Devin Haen",
+      "teamId": 672,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 245825,
@@ -257,15 +266,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 165131,
-      "name": "Devin Haen",
-      "teamId": 672,
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 249025,
       "name": "Jorthy Mokio",
       "teamId": 678,
@@ -281,7 +281,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 3,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 119731,
@@ -290,7 +290,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 117884,
@@ -308,7 +308,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 102339,
@@ -317,7 +317,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 272162,
@@ -398,7 +398,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 167699,
@@ -461,7 +461,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 246145,
@@ -470,7 +470,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 151613,
@@ -515,7 +515,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 80336,
@@ -524,7 +524,16 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
+    },
+    {
+      "playerId": 221343,
+      "name": "Clement Bischoff",
+      "teamId": 1915,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 113906,
@@ -533,7 +542,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 179498,
@@ -560,7 +569,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7690,
@@ -569,7 +578,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 182186,
@@ -587,7 +596,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 117796,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7602,
@@ -641,7 +650,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 272985,
@@ -659,7 +668,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 282165,
@@ -704,7 +713,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 188075,
@@ -713,7 +722,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 53469,
@@ -767,7 +776,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 214386,
@@ -776,7 +785,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 190468,
@@ -812,7 +821,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8886,
@@ -821,7 +830,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7350,
@@ -857,7 +866,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 265472,
@@ -866,7 +875,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 289506,
@@ -875,7 +884,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 45647,
@@ -892,15 +901,6 @@
       "teamId": 680,
       "goals": 2,
       "assists": 3,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 7470,
-      "name": "Jens Toornstra",
-      "teamId": 6806,
-      "goals": 2,
-      "assists": 2,
       "penalties": null,
       "playedMatches": 14
     }
