@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T02:57:19.816Z",
+  "fetchedUtc": "2026-12-05T11:58:41.748Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -29,7 +29,7 @@
       "goals": 12,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 202283,
@@ -533,7 +533,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 32415,
