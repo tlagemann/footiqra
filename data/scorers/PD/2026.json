@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-04T20:52:48.080Z",
+  "fetchedUtc": "2026-12-05T02:57:19.816Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -50,6 +50,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 180218,
+      "name": "Roberto Fernández",
+      "teamId": 80,
+      "goals": 8,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 214533,
       "name": "Fermín López",
       "teamId": 81,
@@ -57,15 +66,6 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 180218,
-      "name": "Roberto Fernández",
-      "teamId": 80,
-      "goals": 7,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
     },
     {
       "playerId": 115175,
@@ -680,6 +680,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 11733,
+      "name": "Toni Martínez",
+      "teamId": 263,
+      "goals": 2,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 14
+    },
+    {
       "playerId": 46123,
       "name": "Nahuel Tenaglia",
       "teamId": 263,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 188897,
-      "name": "Lucas Stassin",
-      "teamId": 559,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 9
     }
   ]
 }

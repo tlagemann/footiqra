@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-04T20:53:47.873Z",
+  "fetchedUtc": "2026-12-05T02:57:47.962Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -311,6 +311,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 28770,
+      "name": "Maximiliano Araújo",
+      "teamId": 498,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 169646,
       "name": "Lucas Figueiredo",
       "teamId": 7822,
@@ -336,15 +345,6 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 214182,
-      "name": "Martin Tejón",
-      "teamId": 5575,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 39102,
@@ -489,6 +489,15 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 9
+    },
+    {
+      "playerId": 192653,
+      "name": "Luis Guilherme",
+      "teamId": 498,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 32995,
@@ -662,20 +671,20 @@
       "playedMatches": 12
     },
     {
-      "playerId": 28770,
-      "name": "Maximiliano Araújo",
-      "teamId": 498,
+      "playerId": 262713,
+      "name": "Gil Martins",
+      "teamId": 5533,
       "goals": 1,
       "assists": 2,
       "penalties": null,
       "playedMatches": 12
     },
     {
-      "playerId": 262713,
-      "name": "Gil Martins",
-      "teamId": 5533,
+      "playerId": 214182,
+      "name": "Martin Tejón",
+      "teamId": 5575,
       "goals": 1,
-      "assists": 2,
+      "assists": null,
       "penalties": null,
       "playedMatches": 12
     },
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 279774,
-      "name": "Alexandre Parsemain",
-      "teamId": 583,
-      "goals": 1,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 8
     }
   ]
 }
