@@ -8,7 +8,7 @@ import { TableCalculator } from "@/components/table-calculator";
 import { Crest, Eyebrow } from "@/components/ui";
 import { getLeagueBySlug, LEAGUES } from "@/config/leagues";
 import { getChampionsLeagueCalculator, getLastUpdated, getTableCalculator } from "@/data";
-import { country, paths, seasonLabel, tr, type Locale } from "@/i18n";
+import { country, paths, seasonLabel, shortSeasonLabel, tr, type Locale } from "@/i18n";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { ogImage } from "@/og/images";
 
@@ -164,13 +164,15 @@ export async function TableCalculatorView({ locale, slug }: { locale: Locale; sl
 
 /* ---------- Overview ---------- */
 
-export function tableCalculatorIndexMetadata(locale: Locale): Metadata {
+export async function tableCalculatorIndexMetadata(locale: Locale): Promise<Metadata> {
+  const data = await getChampionsLeagueCalculator();
+  const season = data ? ` ${seasonLabel(data.season)}` : "";
   return pageMetadata({
     locale,
     title: tr(
       locale,
-      "Football table calculator for 7 top leagues",
-      "Tabellenrechner Fußball: 7 Top-Ligen selbst tippen",
+      `Football table calculator${season} for 7 top leagues`,
+      `Tabellenrechner Fußball${season}: 7 Top-Ligen selbst tippen`,
     ),
     description: tr(
       locale,
@@ -275,6 +277,8 @@ export async function TableCalculatorIndexView({ locale }: { locale: Locale }) {
 export async function championsLeagueCalculatorMetadata(locale: Locale): Promise<Metadata> {
   const data = await getChampionsLeagueCalculator();
   const season = data ? ` ${seasonLabel(data.season)}` : "";
+  // Short form as people type it ("champions league table calculator 26/27").
+  const short = data ? ` ${shortSeasonLabel(data.season)}` : "";
   const n = data?.fixtures.length;
   return pageMetadata({
     locale,
@@ -285,8 +289,8 @@ export async function championsLeagueCalculatorMetadata(locale: Locale): Promise
     ),
     description: tr(
       locale,
-      `Free Champions League table calculator: tip ${n ? `the ${n} remaining` : "the remaining"} league phase matches and see who reaches the round of 16 or the play-offs. No sign-up.`,
-      `Kostenloser Tabellenrechner Champions League: ${n ? `die ${n} restlichen` : "die restlichen"} Spiele der Ligaphase tippen und sehen, wer ins Achtelfinale oder in die Play-offs kommt.`,
+      `Free Champions League table calculator${short}: tip ${n ? `the ${n} remaining` : "the remaining"} league phase matches and see who reaches the round of 16 or the play-offs. No sign-up.`,
+      `Kostenloser Tabellenrechner Champions League${short}: ${n ? `die ${n} restlichen` : "die restlichen"} Spiele der Ligaphase tippen und sehen, wer ins Achtelfinale oder in die Play-offs kommt.`,
     ),
     paths: {
       en: paths("en").championsLeagueCalculator,

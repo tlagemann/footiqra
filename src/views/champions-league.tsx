@@ -18,13 +18,16 @@ import { paths, seasonLabel, tr, type Locale } from "@/i18n";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { ogImage } from "@/og/images";
 
-export function championsLeagueMetadata(locale: Locale): Metadata {
+export async function championsLeagueMetadata(locale: Locale): Promise<Metadata> {
+  const { season } = await getChampionsLeague();
+  // Searches often carry the season ("champions league table 26/27"), so the title names it.
+  const s = season ? ` ${seasonLabel(season)}` : "";
   return pageMetadata({
     locale,
     title: tr(
       locale,
-      "Champions League table, predictions and results",
-      "Champions League: Tabelle, Prognosen und Ergebnisse",
+      `Champions League${s}: table, predictions and results`,
+      `Champions League${s}: Tabelle, Prognosen und Ergebnisse`,
     ),
     description: tr(
       locale,

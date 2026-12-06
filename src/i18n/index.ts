@@ -185,6 +185,11 @@ export function seasonLabel(season: number): string {
   return `${season}/${String(season + 1).slice(2)}`;
 }
 
+/** "26/27": the way most people type the season into a search box. */
+export function shortSeasonLabel(season: number): string {
+  return `${String(season).slice(2)}/${String(season + 1).slice(2)}`;
+}
+
 /** Country names of the covered leagues. */
 export const COUNTRY: Record<string, { en: string; de: string }> = {
   England: { en: "England", de: "England" },
