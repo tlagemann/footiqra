@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T11:55:22.638Z",
+  "fetchedUtc": "2026-12-06T20:32:41.466Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -20,7 +20,7 @@
       "goals": 14,
       "assists": 3,
       "penalties": 3,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 265516,
@@ -44,10 +44,10 @@
       "playerId": 2237,
       "name": "Ante Budimir",
       "teamId": 79,
-      "goals": 9,
+      "goals": 10,
       "assists": null,
-      "penalties": 4,
-      "playedMatches": 14
+      "penalties": 5,
+      "playedMatches": 15
     },
     {
       "playerId": 180218,
@@ -110,7 +110,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 136646,
@@ -137,7 +137,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 16739,
@@ -146,7 +146,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 4,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 125010,
@@ -155,7 +155,7 @@
       "goals": 5,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 180282,
@@ -171,9 +171,9 @@
       "name": "Álex Berenguer",
       "teamId": 77,
       "goals": 5,
-      "assists": 4,
+      "assists": 5,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8474,
@@ -209,7 +209,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 274546,
@@ -236,7 +236,7 @@
       "goals": 4,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 156746,
@@ -254,7 +254,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 133276,
@@ -279,9 +279,9 @@
       "name": "Kang-in Lee",
       "teamId": 78,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 128731,
@@ -290,7 +290,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 247061,
@@ -299,7 +299,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 33038,
@@ -308,7 +308,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 157135,
@@ -317,7 +317,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 25,
@@ -335,7 +335,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 32629,
@@ -344,7 +344,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 83406,
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 188859,
@@ -398,7 +398,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3259,
@@ -443,7 +443,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 176745,
+      "name": "Marc Pubill",
+      "teamId": 78,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 32719,
@@ -461,7 +470,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 82515,
@@ -479,7 +488,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 244544,
@@ -488,7 +497,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 98741,
@@ -524,7 +533,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 101870,
@@ -533,7 +542,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 126878,
@@ -542,7 +551,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 32415,
@@ -551,7 +560,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 189380,
@@ -578,7 +587,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 81299,
@@ -596,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7936,
@@ -623,7 +632,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 288836,
@@ -662,13 +671,22 @@
       "playedMatches": 10
     },
     {
+      "playerId": 33270,
+      "name": "Pepelu",
+      "teamId": 95,
+      "goals": 2,
+      "assists": null,
+      "penalties": 2,
+      "playedMatches": 15
+    },
+    {
       "playerId": 98571,
       "name": "Julián Álvarez",
       "teamId": 78,
       "goals": 2,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 178107,
@@ -713,6 +731,15 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 9870,
+      "name": "Arnaut Danjuma",
+      "teamId": 95,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
       "playedMatches": 14
     },
     {
@@ -785,7 +812,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 244751,
@@ -815,15 +842,6 @@
       "playedMatches": 11
     },
     {
-      "playerId": 176745,
-      "name": "Marc Pubill",
-      "teamId": 78,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 264254,
       "name": "Chupete",
       "teamId": 84,
@@ -848,7 +866,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 177245,
@@ -884,25 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 114955,
-      "name": "Andrei Rațiu",
-      "teamId": 87,
-      "goals": 1,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 176255,
-      "name": "Luismi Cruz",
-      "teamId": 560,
-      "goals": 1,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 14
     }
   ]
 }

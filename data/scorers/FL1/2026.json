@@ -2,8 +2,17 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T11:55:44.709Z",
+  "fetchedUtc": "2026-12-06T20:33:04.077Z",
   "scorers": [
+    {
+      "playerId": 149850,
+      "name": "Esteban Lepaul",
+      "teamId": 529,
+      "goals": 11,
+      "assists": 1,
+      "penalties": 5,
+      "playedMatches": 10
+    },
     {
       "playerId": 8476,
       "name": "Amine Gouiri",
@@ -11,16 +20,7 @@
       "goals": 9,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 149850,
-      "name": "Esteban Lepaul",
-      "teamId": 529,
-      "goals": 9,
-      "assists": null,
-      "penalties": 5,
-      "playedMatches": 9
+      "playedMatches": 13
     },
     {
       "playerId": 552,
@@ -38,7 +38,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 128242,
@@ -68,6 +68,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 723,
+      "name": "Ludovic Ajorque",
+      "teamId": 512,
+      "goals": 6,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 13
+    },
+    {
       "playerId": 129381,
       "name": "Casper Tengstedt",
       "teamId": 511,
@@ -92,7 +101,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 3370,
@@ -113,15 +122,6 @@
       "playedMatches": 11
     },
     {
-      "playerId": 723,
-      "name": "Ludovic Ajorque",
-      "teamId": 512,
-      "goals": 5,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 12
-    },
-    {
       "playerId": 4072,
       "name": "Josh Maja",
       "teamId": 533,
@@ -137,16 +137,16 @@
       "goals": 4,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 10201,
       "name": "Sebastian Szymański",
       "teamId": 529,
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 245336,
@@ -182,7 +182,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 215679,
@@ -209,7 +209,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 246066,
@@ -281,7 +281,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 136733,
@@ -308,7 +308,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 204238,
@@ -326,7 +326,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 3714,
@@ -335,7 +335,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 80754,
@@ -344,7 +344,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8352,
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 250795,
@@ -380,7 +380,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 183643,
@@ -416,7 +416,16 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 178696,
+      "name": "Lucas Maronnier",
+      "teamId": 531,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 8437,
@@ -443,7 +452,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 276430,
@@ -468,9 +477,9 @@
       "name": "Adrien Thomasson",
       "teamId": 529,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 218468,
@@ -513,9 +522,9 @@
       "name": "Corentin Tolisso",
       "teamId": 523,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 218249,
@@ -524,7 +533,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 43707,
@@ -533,7 +542,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 274822,
@@ -623,7 +632,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 131040,
@@ -650,7 +659,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 129098,
@@ -704,7 +713,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 187065,
@@ -741,15 +750,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 178696,
-      "name": "Lucas Maronnier",
-      "teamId": 531,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 73215,
@@ -821,7 +821,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 75196,
@@ -830,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 165315,
@@ -884,7 +884,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 532,

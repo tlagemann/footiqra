@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T11:55:59.644Z",
+  "fetchedUtc": "2026-12-06T20:33:19.167Z",
   "scorers": [
     {
       "playerId": 41302,
@@ -36,9 +36,9 @@
       "name": "Søren Tengstedt",
       "teamId": 718,
       "goals": 9,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 243902,
@@ -50,12 +50,30 @@
       "playedMatches": 15
     },
     {
+      "playerId": 120981,
+      "name": "Toluwalas Arokodare",
+      "teamId": 678,
+      "goals": 9,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 7697,
       "name": "Wout Weghorst",
       "teamId": 666,
       "goals": 9,
       "assists": 3,
       "penalties": 3,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 148,
+      "name": "Julian Brandt",
+      "teamId": 678,
+      "goals": 8,
+      "assists": 3,
+      "penalties": null,
       "playedMatches": 14
     },
     {
@@ -65,16 +83,16 @@
       "goals": 8,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
-      "playerId": 148,
-      "name": "Julian Brandt",
-      "teamId": 678,
-      "goals": 7,
-      "assists": 2,
+      "playerId": 178013,
+      "name": "Rafik el Arguioui",
+      "teamId": 1909,
+      "goals": 8,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 15
     },
     {
       "playerId": 176746,
@@ -95,15 +113,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 178013,
-      "name": "Rafik el Arguioui",
-      "teamId": 1909,
-      "goals": 7,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
       "playerId": 7688,
       "name": "Guus Til",
       "teamId": 674,
@@ -120,15 +129,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 120981,
-      "name": "Toluwalas Arokodare",
-      "teamId": 678,
-      "goals": 7,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
     },
     {
       "playerId": 177650,
@@ -162,7 +162,7 @@
       "name": "Jacob Trenskow",
       "teamId": 673,
       "goals": 6,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
       "playedMatches": 15
     },
@@ -227,7 +227,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 125914,
@@ -245,7 +245,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 226917,
@@ -255,6 +255,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 7476,
+      "name": "Dylan Vente",
+      "teamId": 673,
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 15
     },
     {
       "playerId": 191155,
@@ -299,7 +308,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 9701,
@@ -308,6 +317,15 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 144445,
+      "name": "Victor Edvardsen",
+      "teamId": 718,
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
       "playedMatches": 15
     },
     {
@@ -329,6 +347,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 151613,
+      "name": "Mathis Suray",
+      "teamId": 718,
+      "goals": 4,
+      "assists": 5,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 102189,
       "name": "Nigel Thomas",
       "teamId": 680,
@@ -338,22 +365,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 3558,
+      "name": "Marko Pjaca",
+      "teamId": 666,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 191058,
       "name": "Angel Alarcon",
       "teamId": 676,
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 7476,
-      "name": "Dylan Vente",
-      "teamId": 673,
-      "goals": 4,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 13
     },
     {
       "playerId": 214463,
@@ -425,7 +452,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 153600,
@@ -434,16 +461,16 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
-      "playerId": 144445,
-      "name": "Victor Edvardsen",
-      "teamId": 718,
+      "playerId": 137564,
+      "name": "Maxence Rivera",
+      "teamId": 673,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 150603,
@@ -473,24 +500,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 151613,
-      "name": "Mathis Suray",
-      "teamId": 718,
-      "goals": 3,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 3558,
-      "name": "Marko Pjaca",
-      "teamId": 666,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 7564,
       "name": "Dani de Wit",
       "teamId": 676,
@@ -506,7 +515,7 @@
       "goals": 3,
       "assists": 7,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 80161,
@@ -542,6 +551,15 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 124715,
+      "name": "Ramiz Zerrouki",
+      "teamId": 666,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -587,7 +605,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 254333,
@@ -677,15 +695,6 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 137564,
-      "name": "Maxence Rivera",
-      "teamId": 673,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
       "playedMatches": 15
     },
     {
@@ -704,7 +713,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 97534,
@@ -765,9 +774,9 @@
       "name": "Younes Taha",
       "teamId": 666,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 171438,
@@ -848,7 +857,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7570,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 45647,
-      "name": "Marco Rente",
-      "teamId": 677,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }

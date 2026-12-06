@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T11:55:15.319Z",
+  "fetchedUtc": "2026-12-06T20:32:39.409Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -11,6 +11,15 @@
       "goals": 12,
       "assists": null,
       "penalties": 1,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 171995,
+      "name": "Thierno Barry",
+      "teamId": 62,
+      "goals": 7,
+      "assists": 2,
+      "penalties": null,
       "playedMatches": 14
     },
     {
@@ -32,15 +41,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 171995,
-      "name": "Thierno Barry",
-      "teamId": 62,
-      "goals": 6,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 6396,
       "name": "Marcus Tavernier",
       "teamId": 1044,
@@ -56,7 +56,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 152515,
@@ -128,7 +128,16 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 140194,
+      "name": "Kiernan Dewsbury Hall",
+      "teamId": 62,
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 101910,
@@ -207,9 +216,9 @@
       "name": "Rodrigo Muniz",
       "teamId": 63,
       "goals": 4,
-      "assists": null,
+      "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 150599,
@@ -236,7 +245,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 176628,
@@ -246,15 +255,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 140194,
-      "name": "Kiernan Dewsbury Hall",
-      "teamId": 62,
-      "goals": 3,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 10000,
@@ -434,7 +434,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 19334,
@@ -479,7 +479,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 7798,
@@ -488,7 +488,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 246418,
@@ -497,7 +497,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 77641,
@@ -515,7 +515,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 246670,
@@ -569,7 +569,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 151119,
@@ -596,7 +596,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 4417,
@@ -641,7 +641,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 178951,
@@ -659,7 +659,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 168949,
@@ -667,6 +667,15 @@
       "teamId": 349,
       "goals": 2,
       "assists": 3,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 23128,
+      "name": "Gabriel Magalhães",
+      "teamId": 57,
+      "goals": 2,
+      "assists": null,
       "penalties": null,
       "playedMatches": 14
     },
@@ -713,7 +722,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 4955,
@@ -794,7 +803,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 65843,
@@ -848,7 +857,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 161088,
@@ -884,7 +893,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 172738,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 9053,
-      "name": "Chuba Akpom",
-      "teamId": 349,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
     }
   ]
 }

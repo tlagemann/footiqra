@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T11:55:36.934Z",
+  "fetchedUtc": "2026-12-06T20:32:54.996Z",
   "scorers": [
     {
       "playerId": 1826,
@@ -83,7 +83,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8484,
@@ -137,7 +137,16 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
+    },
+    {
+      "playerId": 183780,
+      "name": "Maurice Krattenmacher",
+      "teamId": 719,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 176617,
@@ -158,6 +167,15 @@
       "playedMatches": 8
     },
     {
+      "playerId": 211,
+      "name": "Sehrou Guirassy",
+      "teamId": 4,
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 150733,
       "name": "Eren Dinkci",
       "teamId": 12,
@@ -174,15 +192,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 183780,
-      "name": "Maurice Krattenmacher",
-      "teamId": 719,
-      "goals": 4,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 9452,
@@ -248,22 +257,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 211,
-      "name": "Sehrou Guirassy",
-      "teamId": 4,
-      "goals": 3,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 9
-    },
-    {
       "playerId": 125151,
       "name": "Fábio Silva",
       "teamId": 4,
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 154228,
@@ -356,6 +356,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 140191,
+      "name": "Noel Futkeu",
+      "teamId": 719,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 65441,
       "name": "Marius Bülter",
       "teamId": 1,
@@ -371,7 +380,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 202665,
@@ -398,7 +407,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 265182,
@@ -416,7 +425,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 274045,
@@ -459,9 +468,9 @@
       "name": "Bilal El Khannouss",
       "teamId": 10,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6836,
@@ -470,7 +479,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 61630,
@@ -506,7 +515,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7633,
@@ -533,7 +542,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 99042,
@@ -630,9 +639,9 @@
       "name": "Maximilian Beier",
       "teamId": 4,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7532,
@@ -689,6 +698,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 161523,
+      "name": "Lasse Günther",
+      "teamId": 719,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 192654,
       "name": "Mert Kömür",
       "teamId": 16,
@@ -714,6 +732,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 245832,
+      "name": "Francis Onyeka",
+      "teamId": 719,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 204136,
@@ -848,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 7562,
@@ -876,33 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 144393,
-      "name": "Jamal Musiala",
-      "teamId": 5,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 4
-    },
-    {
-      "playerId": 7772,
-      "name": "Ragnar Ache",
-      "teamId": 1,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
-    },
-    {
-      "playerId": 9522,
-      "name": "Florian Neuhaus",
-      "teamId": 18,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 10
     }
   ]
 }
