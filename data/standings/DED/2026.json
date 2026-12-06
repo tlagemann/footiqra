@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T20:31:05.269Z",
+  "fetchedUtc": "2026-12-06T02:23:01.475Z",
   "rows": [
     {
       "position": 1,
       "teamId": 674,
-      "playedGames": 14,
-      "won": 10,
+      "playedGames": 15,
+      "won": 11,
       "draw": 2,
       "lost": 2,
-      "points": 32,
-      "goalsFor": 48,
-      "goalsAgainst": 16,
-      "goalDifference": 32
+      "points": 35,
+      "goalsFor": 50,
+      "goalsAgainst": 17,
+      "goalDifference": 33
     },
     {
       "position": 2,
@@ -43,14 +43,14 @@
     {
       "position": 4,
       "teamId": 682,
-      "playedGames": 14,
+      "playedGames": 15,
       "won": 8,
       "draw": 3,
-      "lost": 3,
+      "lost": 4,
       "points": 27,
-      "goalsFor": 30,
-      "goalsAgainst": 18,
-      "goalDifference": 12
+      "goalsFor": 31,
+      "goalsAgainst": 20,
+      "goalDifference": 11
     },
     {
       "position": 5,
@@ -79,11 +79,11 @@
     {
       "position": 7,
       "teamId": 1920,
-      "playedGames": 14,
+      "playedGames": 15,
       "won": 6,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
-      "points": 23,
+      "points": 24,
       "goalsFor": 22,
       "goalsAgainst": 22,
       "goalDifference": 0
@@ -138,6 +138,18 @@
     },
     {
       "position": 12,
+      "teamId": 684,
+      "playedGames": 15,
+      "won": 4,
+      "draw": 5,
+      "lost": 6,
+      "points": 17,
+      "goalsFor": 17,
+      "goalsAgainst": 26,
+      "goalDifference": -9
+    },
+    {
+      "position": 13,
       "teamId": 670,
       "playedGames": 14,
       "won": 5,
@@ -147,18 +159,6 @@
       "goalsFor": 20,
       "goalsAgainst": 31,
       "goalDifference": -11
-    },
-    {
-      "position": 13,
-      "teamId": 684,
-      "playedGames": 14,
-      "won": 4,
-      "draw": 4,
-      "lost": 6,
-      "points": 16,
-      "goalsFor": 17,
-      "goalsAgainst": 26,
-      "goalDifference": -9
     },
     {
       "position": 14,

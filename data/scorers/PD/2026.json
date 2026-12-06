@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T20:31:27.724Z",
+  "fetchedUtc": "2026-12-06T02:23:26.186Z",
   "scorers": [
     {
       "playerId": 37428,
       "name": "Raphinha",
       "teamId": 81,
-      "goals": 19,
+      "goals": 21,
       "assists": 2,
       "penalties": 4,
       "playedMatches": 15
@@ -63,7 +63,7 @@
       "name": "Fermín López",
       "teamId": 81,
       "goals": 8,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
       "playedMatches": 14
     },
@@ -383,6 +383,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 7848,
+      "name": "Anthony Gordon",
+      "teamId": 81,
+      "goals": 3,
+      "assists": 5,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
       "playerId": 277484,
       "name": "Yan Diomandé",
       "teamId": 86,
@@ -459,7 +468,7 @@
       "name": "Karim Adeyemi",
       "teamId": 81,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 16
     },
@@ -597,15 +606,6 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 7848,
-      "name": "Anthony Gordon",
-      "teamId": 81,
-      "goals": 2,
-      "assists": 5,
-      "penalties": null,
-      "playedMatches": 16
     },
     {
       "playerId": 69837,

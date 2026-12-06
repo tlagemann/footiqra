@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T20:31:22.581Z",
+  "fetchedUtc": "2026-12-06T02:23:18.728Z",
   "scorers": [
     {
       "playerId": 38101,
       "name": "Erling Haaland",
       "teamId": 65,
-      "goals": 11,
+      "goals": 12,
       "assists": null,
-      "penalties": null,
+      "penalties": 1,
       "playedMatches": 14
     },
     {
@@ -383,6 +383,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 138230,
+      "name": "Thiago",
+      "teamId": 402,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 102603,
       "name": "Enzo Fernández",
       "teamId": 65,
@@ -561,15 +570,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 138230,
-      "name": "Thiago",
-      "teamId": 402,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 151119,

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-05T20:31:59.383Z",
+  "fetchedUtc": "2026-12-06T02:23:55.135Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -50,6 +50,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 81391,
+      "name": "Barbero",
+      "teamId": 712,
+      "goals": 6,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 13
+    },
+    {
       "playerId": 146109,
       "name": "Georgios Koutsias",
       "teamId": 5531,
@@ -57,15 +66,6 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 12
-    },
-    {
-      "playerId": 81391,
-      "name": "Barbero",
-      "teamId": 712,
-      "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 182080,
@@ -81,7 +81,7 @@
       "name": "Pau Victor Delgado",
       "teamId": 5613,
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 13
     },
@@ -233,6 +233,15 @@
       "playerId": 286507,
       "name": "João Guilherme",
       "teamId": 5527,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 180185,
+      "name": "Gabriel Martínez",
+      "teamId": 5613,
       "goals": 3,
       "assists": null,
       "penalties": null,
@@ -786,15 +795,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 9
-    },
-    {
-      "playerId": 180185,
-      "name": "Gabriel Martínez",
-      "teamId": 5613,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 246741,
