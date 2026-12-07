@@ -37,7 +37,7 @@ export function top10(rows: RankRow[]): Slides {
   const lead = rows[0];
   return {
     "top10-1-cover": page(
-      `<div class="pad" style="padding-top:200px"><div class="eyebrow">Power Ranking</div><h1>The 10 strongest clubs in Europe right now</h1><p class="sub">Seven leagues, one scale. Rated by Elo, updated every few hours.</p><div class="big" style="margin-top:120px">${lead.rating}</div><p class="sub" style="margin-top:6px">${lead.name} lead the way. Swipe for the full top 10.</p></div>`,
+      `<div class="pad" style="padding-top:200px"><div class="eyebrow">Power Ranking</div><h1>The 10 strongest clubs in Europe right now</h1><p class="sub">Seven leagues, one scale. Rated by Elo, updated every few hours.</p><div class="lead" style="margin-top:100px">${crest(lead.crest)}<div class="big">${lead.name}</div></div><p class="sub" style="margin-top:14px">Number one with ${lead.rating} points. Swipe for the full top 10.</p></div><style>.lead{display:flex;align-items:center;gap:36px}.lead img,.lead .nocrest{width:150px;height:150px;object-fit:contain;flex:none}.lead .big{font-size:${lead.name.length > 8 ? 110 : 150}px;letter-spacing:-2px}</style>`,
     ),
     "top10-2-list": page(
       `<div class="pad"><div class="eyebrow">Footiqra Power Ranking</div><h2>Top 10</h2><div class="list">${rows.slice(0, 10).map(row).join("")}</div></div>`,
