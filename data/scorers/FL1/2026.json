@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T20:33:04.077Z",
+  "fetchedUtc": "2026-12-07T02:35:41.291Z",
   "scorers": [
     {
       "playerId": 149850,
@@ -383,6 +383,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 8093,
+      "name": "Pierre Emile Højbjerg",
+      "teamId": 516,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 183643,
       "name": "Franjo Ivanovic",
       "teamId": 546,
@@ -651,15 +660,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 5
-    },
-    {
-      "playerId": 8093,
-      "name": "Pierre Emile Højbjerg",
-      "teamId": 516,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
     },
     {
       "playerId": 129098,

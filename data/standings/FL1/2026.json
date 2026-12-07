@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T20:31:58.369Z",
+  "fetchedUtc": "2026-12-07T02:34:39.500Z",
   "rows": [
     {
       "position": 1,
@@ -18,6 +18,18 @@
     },
     {
       "position": 2,
+      "teamId": 516,
+      "playedGames": 13,
+      "won": 8,
+      "draw": 0,
+      "lost": 5,
+      "points": 24,
+      "goalsFor": 27,
+      "goalsAgainst": 17,
+      "goalDifference": 10
+    },
+    {
+      "position": 3,
       "teamId": 1045,
       "playedGames": 13,
       "won": 7,
@@ -29,7 +41,7 @@
       "goalDifference": 10
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": 523,
       "playedGames": 13,
       "won": 7,
@@ -41,7 +53,7 @@
       "goalDifference": 6
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": 548,
       "playedGames": 13,
       "won": 6,
@@ -53,7 +65,7 @@
       "goalDifference": 5
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": 521,
       "playedGames": 13,
       "won": 6,
@@ -63,18 +75,6 @@
       "goalsFor": 16,
       "goalsAgainst": 11,
       "goalDifference": 5
-    },
-    {
-      "position": 6,
-      "teamId": 516,
-      "playedGames": 12,
-      "won": 7,
-      "draw": 0,
-      "lost": 5,
-      "points": 21,
-      "goalsFor": 26,
-      "goalsAgainst": 17,
-      "goalDifference": 9
     },
     {
       "position": 7,
@@ -91,14 +91,14 @@
     {
       "position": 8,
       "teamId": 522,
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 6,
       "draw": 2,
-      "lost": 4,
+      "lost": 5,
       "points": 20,
       "goalsFor": 21,
-      "goalsAgainst": 16,
-      "goalDifference": 5
+      "goalsAgainst": 17,
+      "goalDifference": 4
     },
     {
       "position": 9,

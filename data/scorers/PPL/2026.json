@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T20:33:10.382Z",
+  "fetchedUtc": "2026-12-07T02:35:48.380Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -32,6 +32,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 146109,
+      "name": "Georgios Koutsias",
+      "teamId": 5531,
+      "goals": 7,
+      "assists": null,
+      "penalties": 2,
+      "playedMatches": 13
+    },
+    {
       "playerId": 150519,
       "name": "Gabriel Veiga",
       "teamId": 503,
@@ -54,15 +63,6 @@
       "name": "Barbero",
       "teamId": 712,
       "goals": 6,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 146109,
-      "name": "Georgios Koutsias",
-      "teamId": 5531,
-      "goals": 5,
       "assists": null,
       "penalties": 1,
       "playedMatches": 13
@@ -509,6 +509,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 192038,
+      "name": "Paulinho",
+      "teamId": 5527,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 4
+    },
+    {
       "playerId": 192653,
       "name": "Luis Guilherme",
       "teamId": 498,
@@ -837,7 +846,7 @@
       "name": "Lorougnon Gohi",
       "teamId": 5527,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 13
     },
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 8
-    },
-    {
-      "playerId": 262651,
-      "name": "Romain Correia",
-      "teamId": 5575,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     }
   ]
 }

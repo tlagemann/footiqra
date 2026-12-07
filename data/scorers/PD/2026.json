@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-06T20:32:41.466Z",
+  "fetchedUtc": "2026-12-07T02:35:18.913Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -77,6 +77,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 213278,
+      "name": "Álex Baena",
+      "teamId": 78,
+      "goals": 7,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
       "playerId": 115175,
       "name": "Sergio Camello",
       "teamId": 87,
@@ -104,12 +113,12 @@
       "playedMatches": 10
     },
     {
-      "playerId": 213278,
-      "name": "Álex Baena",
+      "playerId": 16739,
+      "name": "Alejandro Grimaldo",
       "teamId": 78,
-      "goals": 6,
-      "assists": 4,
-      "penalties": null,
+      "goals": 7,
+      "assists": 2,
+      "penalties": 5,
       "playedMatches": 16
     },
     {
@@ -140,15 +149,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 16739,
-      "name": "Alejandro Grimaldo",
-      "teamId": 78,
-      "goals": 6,
-      "assists": 2,
-      "penalties": 4,
-      "playedMatches": 16
-    },
-    {
       "playerId": 125010,
       "name": "Jude Bellingham",
       "teamId": 86,
@@ -156,6 +156,15 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 171964,
+      "name": "Giuliano Simeone",
+      "teamId": 78,
+      "goals": 5,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 180282,
@@ -174,6 +183,24 @@
       "assists": 5,
       "penalties": 2,
       "playedMatches": 15
+    },
+    {
+      "playerId": 8924,
+      "name": "Jonathan David",
+      "teamId": 78,
+      "goals": 5,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 175941,
+      "name": "Abdessamad Ezzalzouli",
+      "teamId": 90,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 8474,
@@ -201,15 +228,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 171964,
-      "name": "Giuliano Simeone",
-      "teamId": 78,
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 16
     },
     {
       "playerId": 274546,
@@ -246,15 +264,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 8924,
-      "name": "Jonathan David",
-      "teamId": 78,
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 133276,
@@ -356,6 +365,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 32415,
+      "name": "Cucho Hernández",
+      "teamId": 90,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 3236,
       "name": "Gabriel Jesus",
       "teamId": 81,
@@ -363,15 +381,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 175941,
-      "name": "Abdessamad Ezzalzouli",
-      "teamId": 90,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 188859,
@@ -407,6 +416,15 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 66,
+      "name": "Isco",
+      "teamId": 90,
+      "goals": 3,
+      "assists": 2,
+      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -545,6 +563,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 131041,
+      "name": "Troy Parrott",
+      "teamId": 90,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 126878,
       "name": "Oihan Sancet",
       "teamId": 77,
@@ -552,15 +579,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 32415,
-      "name": "Cucho Hernández",
-      "teamId": 90,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 189380,
@@ -626,15 +644,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 66,
-      "name": "Isco",
-      "teamId": 90,
-      "goals": 2,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 15
-    },
-    {
       "playerId": 288836,
       "name": "Nsongo Tonfack",
       "teamId": 560,
@@ -684,7 +693,7 @@
       "name": "Julián Álvarez",
       "teamId": 78,
       "goals": 2,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
       "playedMatches": 12
     },
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 131041,
-      "name": "Troy Parrott",
-      "teamId": 90,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
     }
   ]
 }
