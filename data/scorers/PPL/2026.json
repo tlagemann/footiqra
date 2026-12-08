@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-07T13:25:38.340Z",
+  "fetchedUtc": "2026-12-08T04:26:07.112Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -104,6 +104,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 175723,
+      "name": "Dawda Camara",
+      "teamId": 7822,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
+    },
+    {
       "playerId": 1760,
       "name": "André Silva",
       "teamId": 503,
@@ -140,15 +149,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 175723,
-      "name": "Dawda Camara",
-      "teamId": 7822,
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
       "playerId": 249135,
       "name": "Walace",
       "teamId": 5533,
@@ -173,7 +173,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 280747,
@@ -191,7 +191,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 204345,
@@ -200,7 +200,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 142160,
@@ -218,6 +218,15 @@
       "goals": 3,
       "assists": 1,
       "penalties": 2,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 169646,
+      "name": "Lucas Figueiredo",
+      "teamId": 7822,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
       "playedMatches": 13
     },
     {
@@ -255,6 +264,15 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 262708,
+      "name": "Tiago Andrade",
+      "teamId": 583,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 221262,
@@ -347,15 +365,6 @@
       "playedMatches": 12
     },
     {
-      "playerId": 169646,
-      "name": "Lucas Figueiredo",
-      "teamId": 7822,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
       "playerId": 243569,
       "name": "Gustavo Silva",
       "teamId": 5543,
@@ -443,7 +452,16 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
+    },
+    {
+      "playerId": 183696,
+      "name": "Leonardo Vonic",
+      "teamId": 583,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 9
     },
     {
       "playerId": 169412,
@@ -453,15 +471,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 262708,
-      "name": "Tiago Andrade",
-      "teamId": 583,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 10
     },
     {
       "playerId": 214406,
@@ -480,6 +489,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 6
+    },
+    {
+      "playerId": 53493,
+      "name": "André Vidigal",
+      "teamId": 7822,
+      "goals": 2,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 10
     },
     {
       "playerId": 2503,
@@ -560,7 +578,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "playerId": 136307,
@@ -767,7 +785,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8086,
@@ -812,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 177322,
@@ -885,24 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 298704,
-      "name": "Roland Galčík",
-      "teamId": 496,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 183696,
-      "name": "Leonardo Vonic",
-      "teamId": 583,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 8
     }
   ]
 }

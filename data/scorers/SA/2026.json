@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-07T13:25:18.460Z",
+  "fetchedUtc": "2026-12-08T04:25:42.991Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -95,6 +95,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 157538,
+      "name": "Mateo Pellegrino",
+      "teamId": 99,
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 171448,
       "name": "Tijjani Noslin",
       "teamId": 110,
@@ -153,9 +162,9 @@
       "name": "Daniel Maldini",
       "teamId": 104,
       "goals": 5,
-      "assists": null,
+      "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 40786,
@@ -203,22 +212,13 @@
       "playedMatches": 14
     },
     {
-      "playerId": 157538,
-      "name": "Mateo Pellegrino",
-      "teamId": 99,
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 250304,
       "name": "Franco Mastantuono",
       "teamId": 99,
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 182192,
@@ -443,7 +443,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 133547,
@@ -488,16 +488,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 2202,
       "name": "Domenico Berardi",
       "teamId": 471,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7693,
@@ -551,16 +551,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 188464,
       "name": "Antoine Hainaut",
       "teamId": 454,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 8658,
@@ -587,7 +587,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8990,
@@ -597,6 +597,15 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 105081,
+      "name": "Kieron Bowie",
+      "teamId": 471,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 165857,
@@ -648,9 +657,9 @@
       "name": "Álex Jiménez",
       "teamId": 99,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 1886,
@@ -686,7 +695,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 170891,
@@ -785,7 +794,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 129635,
@@ -848,7 +857,16 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 185019,
+      "name": "Michel Adopo",
+      "teamId": 104,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 144909,
@@ -858,6 +876,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 14
+    },
+    {
+      "playerId": 111976,
+      "name": "Andrea Adorante",
+      "teamId": 454,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 2
     },
     {
       "playerId": 193,
@@ -876,33 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 274076,
-      "name": "Alessandro Romano",
-      "teamId": 104,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 226967,
-      "name": "Olaf Gorter",
-      "teamId": 5890,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 114117,
-      "name": "Giacomo Raspadori",
-      "teamId": 102,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
     }
   ]
 }

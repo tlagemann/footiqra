@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-07T13:25:10.240Z",
+  "fetchedUtc": "2026-12-08T04:25:35.446Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -110,7 +110,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 16739,
@@ -147,6 +147,15 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 15
+    },
+    {
+      "playerId": 213043,
+      "name": "Isaac",
+      "teamId": 559,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 125010,
@@ -219,15 +228,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 213043,
-      "name": "Isaac",
-      "teamId": 559,
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 274546,
@@ -392,6 +392,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 81299,
+      "name": "Youssouf Fofana",
+      "teamId": 559,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 7848,
       "name": "Anthony Gordon",
       "teamId": 81,
@@ -432,9 +441,9 @@
       "name": "Félix Correia",
       "teamId": 559,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 180137,
@@ -444,6 +453,24 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 31913,
+      "name": "Ruben Vargas",
+      "teamId": 559,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
+    },
+    {
+      "playerId": 185105,
+      "name": "Peque",
+      "teamId": 559,
+      "goals": 2,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "playerId": 8412,
@@ -608,15 +635,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 81299,
-      "name": "Youssouf Fofana",
-      "teamId": 559,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 3177,
       "name": "Antonio Rüdiger",
       "teamId": 86,
@@ -702,9 +720,9 @@
       "name": "Kike Salas",
       "teamId": 559,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 113175,
@@ -779,15 +797,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 185105,
-      "name": "Peque",
-      "teamId": 559,
-      "goals": 1,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 13
-    },
-    {
       "playerId": 32679,
       "name": "Andrés Martín",
       "teamId": 5335,
@@ -837,9 +846,9 @@
       "name": "Chidera Ejuke",
       "teamId": 559,
       "goals": 1,
-      "assists": null,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 220538,
@@ -857,7 +866,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3201,
@@ -894,15 +903,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 9554,
-      "name": "Ademola Lookman",
-      "teamId": 78,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }
