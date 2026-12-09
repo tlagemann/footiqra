@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-09T05:46:45.286Z",
+  "fetchedUtc": "2026-12-09T20:59:09.637Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -149,6 +149,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 2294,
+      "name": "Álex Berenguer",
+      "teamId": 77,
+      "goals": 6,
+      "assists": 6,
+      "penalties": 2,
+      "playedMatches": 15
+    },
+    {
       "playerId": 213043,
       "name": "Isaac",
       "teamId": 559,
@@ -183,15 +192,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 2294,
-      "name": "Álex Berenguer",
-      "teamId": 77,
-      "goals": 5,
-      "assists": 5,
-      "penalties": 2,
-      "playedMatches": 15
     },
     {
       "playerId": 8924,
@@ -326,7 +326,16 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 126878,
+      "name": "Oihan Sancet",
+      "teamId": 77,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 25,
@@ -351,7 +360,7 @@
       "name": "Iñaki Williams",
       "teamId": 77,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
       "playedMatches": 15
     },
@@ -599,15 +608,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 126878,
-      "name": "Oihan Sancet",
-      "teamId": 77,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 189380,
       "name": "Carlos Dotor",
       "teamId": 84,
@@ -761,6 +761,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 7884,
+      "name": "Aymeric Laporte",
+      "teamId": 77,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 9870,
       "name": "Arnaut Danjuma",
       "teamId": 95,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 161293,
-      "name": "Jon Olasagasti",
-      "teamId": 88,
-      "goals": 1,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 15
     }
   ]
 }
