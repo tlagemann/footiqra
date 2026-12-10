@@ -26,6 +26,11 @@ export const SITE_TEXT = {
     description:
       "Datenbasiertes Power-Ranking: jeder Verein aus Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Primeira Liga und Eredivisie auf einer Skala.",
   },
+  es: {
+    tagline: "Power ranking de las mejores ligas de fútbol de Europa",
+    description:
+      "Power ranking basado en datos: todos los equipos de la Premier League, LaLiga, la Serie A, la Bundesliga, la Ligue 1, la Primeira Liga y la Eredivisie en una sola escala.",
+  },
 } as const;
 
 /**

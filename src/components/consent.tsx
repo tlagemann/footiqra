@@ -92,7 +92,7 @@ function stopAnalytics() {
  */
 export function ConsentManager({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
 
   useEffect(() => {
     const choice = readChoice();
@@ -121,15 +121,20 @@ export function ConsentManager({ locale }: { locale: Locale }) {
       className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-xl rounded-3xl border border-line bg-background p-5 shadow-xl sm:bottom-5 sm:p-6"
     >
       <h2 id="consent-title" className="font-display text-lg font-bold tracking-[-0.02em]">
-        {t("Help us improve Footiqra", "Helfen Sie uns, Footiqra zu verbessern")}
+        {t(
+          "Help us improve Footiqra",
+          "Helfen Sie uns, Footiqra zu verbessern",
+          "Ayúdanos a mejorar Footiqra",
+        )}
       </h2>
       <p className="mt-2 text-sm text-muted">
         {t(
           "With your consent we use Google Analytics to count visits and see which pages are read. This sets cookies and sends usage data to Google, possibly also to the USA. No advertising, no personalisation. You can change your choice at any time via “Cookie settings” at the bottom of every page.",
           "Mit Ihrer Einwilligung nutzen wir Google Analytics, um Besuche zu zählen und zu sehen, welche Seiten gelesen werden. Dabei werden Cookies gesetzt und Nutzungsdaten an Google übermittelt, möglicherweise auch in die USA. Keine Werbung, keine Personalisierung. Ihre Wahl können Sie jederzeit über „Cookie-Einstellungen“ unten auf jeder Seite ändern.",
+          "Con tu consentimiento usamos Google Analytics para contar visitas y ver qué páginas se leen. Esto instala cookies y envía datos de uso a Google, posiblemente también a EE. UU. Sin publicidad ni personalización. Puedes cambiar tu elección en cualquier momento en “Ajustes de cookies”, al pie de cada página.",
         )}{" "}
         <Link href={paths(locale).privacy} className="underline underline-offset-4">
-          {t("Privacy policy", "Datenschutzerklärung")}
+          {t("Privacy policy", "Datenschutzerklärung", "Política de privacidad")}
         </Link>
       </p>
       <div className="mt-4 grid grid-cols-2 gap-3">
@@ -138,14 +143,14 @@ export function ConsentManager({ locale }: { locale: Locale }) {
           onClick={() => decide("denied")}
           className="rounded-full bg-surface px-5 py-3 text-sm font-semibold transition hover:bg-surface-strong"
         >
-          {t("Decline", "Ablehnen")}
+          {t("Decline", "Ablehnen", "Rechazar")}
         </button>
         <button
           type="button"
           onClick={() => decide("granted")}
           className="rounded-full bg-surface px-5 py-3 text-sm font-semibold transition hover:bg-surface-strong"
         >
-          {t("Accept", "Akzeptieren")}
+          {t("Accept", "Akzeptieren", "Aceptar")}
         </button>
       </div>
     </div>
@@ -160,7 +165,7 @@ export function ConsentSettingsLink({ locale }: { locale: Locale }) {
       onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
       className="text-muted hover:text-foreground"
     >
-      {tr(locale, "Cookie settings", "Cookie-Einstellungen")}
+      {tr(locale, "Cookie settings", "Cookie-Einstellungen", "Ajustes de cookies")}
     </button>
   );
 }

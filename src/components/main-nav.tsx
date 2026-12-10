@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LEAGUES } from "@/config/leagues";
-import { counterpart, country, paths, tr, type Locale } from "@/i18n";
+import { counterpart, country, paths, spanishPath, tr, type Locale } from "@/i18n";
 
 interface NavLink {
   href: string;
@@ -29,14 +29,25 @@ export interface BlogNav {
   uefa?: boolean;
 }
 
+/** Last path segment of league calculator and league prediction pages, per language. */
+const CALC_SEG: Record<Locale, string> = {
+  en: "table-calculator",
+  de: "tabellenrechner",
+  es: "calculadora",
+};
+const PREDICTIONS_SEG: Record<Locale, string> = {
+  en: "predictions",
+  de: "prognosen",
+  es: "pronosticos",
+};
+
 function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
   const p = paths(locale);
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const leaguesPrefix = p.leagues;
   const isProjection = (path: string) =>
     path.endsWith(`/${locale === "de" ? "tabellenprognose" : "projection"}/`) ||
-    (path.startsWith(leaguesPrefix) &&
-      path.endsWith(`/${locale === "de" ? "prognosen" : "predictions"}/`));
+    (path.startsWith(leaguesPrefix) && path.endsWith(`/${PREDICTIONS_SEG[locale]}/`));
   return [
     {
       label: "Ranking",
@@ -44,65 +55,85 @@ function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
       match: (path) => path === p.home || path === p.home.slice(0, -1),
     },
     {
-      label: t("Predictions", "Prognosen"),
+      label: t("Predictions", "Prognosen", "Pronósticos"),
       href: p.predictions,
       match: (path) =>
         path.startsWith(p.predictions) ||
         path.startsWith(p.topMatches) ||
         path.startsWith(p.titleRace) ||
         path.startsWith(p.tableCalculator) ||
-        path.endsWith(`/${locale === "de" ? "tabellenrechner" : "table-calculator"}/`) ||
+        path.endsWith(`/${CALC_SEG[locale]}/`) ||
         path.startsWith(p.match("").slice(0, -1)) ||
         isProjection(path),
       groups: [
         {
-          title: t("Overview", "Überblick"),
+          title: t("Overview", "Überblick", "Resumen"),
           links: [
             {
               href: p.predictions,
-              label: t("Next 7 days", "Nächste 7 Tage"),
-              hint: t("Win, draw and loss chances", "Sieg-, Remis- und Niederlagenchancen"),
+              label: t("Next 7 days", "Nächste 7 Tage", "Próximos 7 días"),
+              hint: t(
+                "Win, draw and loss chances",
+                "Sieg-, Remis- und Niederlagenchancen",
+                "Probabilidades de victoria, empate y derrota",
+              ),
             },
             {
               href: p.topMatches,
-              label: t("Top matches", "Topspiele"),
-              hint: t("The biggest games of the week", "Die größten Spiele der Woche"),
+              label: t("Top matches", "Topspiele", "Partidos destacados"),
+              hint: t(
+                "The biggest games of the week",
+                "Die größten Spiele der Woche",
+                "Los partidos más grandes de la semana",
+              ),
             },
             {
               href: p.titleRace,
-              label: t("Title race", "Titelrennen"),
-              hint: t("How title chances changed", "Meisterchancen im Verlauf"),
+              label: t("Title race", "Titelrennen", "Carrera por el título"),
+              hint: t(
+                "How title chances changed",
+                "Meisterchancen im Verlauf",
+                "Cómo han cambiado las opciones al título",
+              ),
             },
             {
               href: p.tableCalculator,
-              label: t("Table calculator", "Tabellenrechner"),
-              hint: t("Enter your own results", "Eigene Ergebnisse eintragen"),
+              label: t("Table calculator", "Tabellenrechner", "Calculadora de clasificación"),
+              hint: t(
+                "Enter your own results",
+                "Eigene Ergebnisse eintragen",
+                "Introduce tus propios resultados",
+              ),
             },
           ],
         },
         {
-          title: t("Matchday predictions", "Spieltipps"),
+          title: t("Matchday predictions", "Spieltipps", "Pronósticos por jornada"),
           links: LEAGUES.map((l) => ({ href: p.leaguePredictions(l.slug), label: l.name })),
         },
         {
-          title: t("Predicted final tables", "Tabellenprognosen"),
+          title: t(
+            "Predicted final tables",
+            "Tabellenprognosen",
+            "Clasificaciones finales previstas",
+          ),
           links: LEAGUES.map((l) => ({ href: p.projection(l.slug), label: l.name })),
         },
       ],
     },
     {
-      label: t("Leagues", "Ligen"),
+      label: t("Leagues", "Ligen", "Ligas"),
       href: p.leagues,
       match: (path) =>
         (path.startsWith(leaguesPrefix) &&
           !isProjection(path) &&
-          !path.endsWith(`/${locale === "de" ? "tabellenrechner" : "table-calculator"}/`)) ||
+          !path.endsWith(`/${CALC_SEG[locale]}/`)) ||
         path.startsWith(p.championsLeague) ||
         path.startsWith(p.uefaRanking) ||
         path.startsWith(p.scorers),
       groups: [
         {
-          title: t("Leagues", "Ligen"),
+          title: t("Leagues", "Ligen", "Ligas"),
           links: LEAGUES.map((l) => ({
             href: p.league(l.slug),
             label: l.name,
@@ -110,42 +141,51 @@ function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
           })),
         },
         {
-          title: t("Europe", "Europa"),
+          title: t("Europe", "Europa", "Europa"),
           links: [
             { href: p.championsLeague, label: "Champions League" },
             {
               href: p.scorers,
-              label: t("Top scorers", "Torjäger"),
-              hint: t("Top 100 of every league", "Top 100 jeder Liga"),
+              label: t("Top scorers", "Torjäger", "Máximos goleadores"),
+              hint: t("Top 100 of every league", "Top 100 jeder Liga", "Top 100 de cada liga"),
             },
             {
               href: p.scorerIndex,
-              label: t("Scorer power ranking", "Torjäger-Power-Ranking"),
+              label: t(
+                "Scorer power ranking",
+                "Torjäger-Power-Ranking",
+                "Power ranking de goleadores",
+              ),
               hint: t(
                 "Europe's best scorers on one scale",
                 "Europas beste Torjäger auf einer Skala",
+                "Los mejores goleadores de Europa en una escala",
               ),
             },
             ...(blog.uefa
               ? [
                   {
                     href: p.uefaRanking,
-                    label: t("UEFA 5-year ranking", "5-Jahres-Wertung"),
-                    hint: t("Country coefficients", "Länderkoeffizienten"),
+                    label: t("UEFA 5-year ranking", "5-Jahres-Wertung", "Ranking UEFA de 5 años"),
+                    hint: t("Country coefficients", "Länderkoeffizienten", "Coeficientes por país"),
                   },
                 ]
               : []),
             {
               href: p.leagues,
-              label: t("All leagues", "Alle Ligen"),
-              hint: t("Overview and league strength", "Übersicht und Ligastärke"),
+              label: t("All leagues", "Alle Ligen", "Todas las ligas"),
+              hint: t(
+                "Overview and league strength",
+                "Übersicht und Ligastärke",
+                "Resumen y fuerza de las ligas",
+              ),
             },
           ],
         },
       ],
     },
     {
-      label: t("Table vs. strength", "Tabelle vs. Stärke"),
+      label: t("Table vs. strength", "Tabelle vs. Stärke", "Tabla vs. fuerza"),
       href: p.tableVsStrength,
       match: (path) => path.startsWith(p.tableVsStrength),
     },
@@ -159,7 +199,7 @@ function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
         ]
       : []),
     {
-      label: t("Methodology", "Methodik"),
+      label: t("Methodology", "Methodik", "Metodología"),
       href: p.methodology,
       match: (path) => path.startsWith(p.methodology),
     },
@@ -167,8 +207,9 @@ function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
 }
 
 /**
- * Link to the same page in the other language. Blog posts without a translation
- * link to the other language's blog overview instead.
+ * Links to the same page in the other languages. Blog posts without a translation
+ * link to the other language's blog overview instead. Spanish only shows where
+ * a Spanish version of the page exists.
  */
 function LanguageSwitch({
   locale,
@@ -181,23 +222,42 @@ function LanguageSwitch({
   postCounterparts: Record<string, string>;
   className?: string;
 }) {
-  const other: Locale = locale === "de" ? "en" : "de";
   const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
-  const isPost = path.startsWith(paths(locale).blog) && path !== paths(locale).blog;
-  // German posts can have their own slug, so posts use the explicit mapping.
-  const href = isPost
-    ? (postCounterparts[path] ?? paths(other).blog)
-    : counterpart(pathname, other);
+  const targets = (["en", "de", "es"] as const).filter((l) => l !== locale);
+  const links = targets.flatMap((other): { other: Locale; href: string }[] => {
+    if (other === "es") {
+      const en = locale === "en" ? path : counterpart(path, "en");
+      const es = spanishPath(en);
+      return es ? [{ other, href: es }] : [];
+    }
+    const isPost =
+      locale !== "es" && path.startsWith(paths(locale).blog) && path !== paths(locale).blog;
+    // German posts can have their own slug, so posts use the explicit mapping.
+    const href = isPost
+      ? (postCounterparts[path] ?? paths(other).blog)
+      : counterpart(pathname, other);
+    return [{ other, href }];
+  });
+  const label: Record<Locale, string> = {
+    en: "English version",
+    de: "Deutsche Version",
+    es: "Versión en español",
+  };
   return (
-    <a
-      href={href}
-      hrefLang={other}
-      lang={other}
-      className={className}
-      aria-label={other === "de" ? "Deutsche Version" : "English version"}
-    >
-      {other.toUpperCase()}
-    </a>
+    <>
+      {links.map(({ other, href }) => (
+        <a
+          key={other}
+          href={href}
+          hrefLang={other}
+          lang={other}
+          className={className}
+          aria-label={label[other]}
+        >
+          {other.toUpperCase()}
+        </a>
+      ))}
+    </>
   );
 }
 
@@ -292,7 +352,7 @@ export function MainNav({ locale, blog }: { locale: Locale; blog: BlogNav }) {
     <div ref={rootRef}>
       {/* Desktop */}
       <div className="hidden items-center gap-2 lg:flex">
-        <nav aria-label={tr(locale, "Main", "Hauptnavigation")}>
+        <nav aria-label={tr(locale, "Main", "Hauptnavigation", "Principal")}>
           <ul className="flex items-center gap-1 rounded-full bg-surface p-1 text-sm font-semibold">
             {NAV.map((item) => {
               const active = item.match(pathname);
@@ -411,11 +471,11 @@ export function MainNav({ locale, blog }: { locale: Locale; blog: BlogNav }) {
               />
             )}
           </svg>
-          {tr(locale, "Menu", "Menü")}
+          {tr(locale, "Menu", "Menü", "Menú")}
         </button>
         <nav
           id="mobile-nav"
-          aria-label={tr(locale, "Main", "Hauptnavigation")}
+          aria-label={tr(locale, "Main", "Hauptnavigation", "Principal")}
           className={`absolute inset-x-0 top-full max-h-[calc(100dvh-4.5rem)] overflow-y-auto overscroll-contain border-b border-line/70 bg-background px-5 pt-1 pb-6 shadow-xl shadow-black/5 sm:px-6 ${
             mobileOpen ? "block" : "hidden"
           }`}

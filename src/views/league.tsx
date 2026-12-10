@@ -49,11 +49,13 @@ export async function leagueMetadata(locale: Locale, slug: string): Promise<Meta
         locale,
         `Who is the best team in ${NO_ARTICLE.has(league.slug) ? "" : "the "}${league.name} right now? All ${rows.length} clubs rated by strength, not points: ${best.team.shortName || best.team.name} lead.`,
         `Wer ist aktuell das stärkste Team der ${league.name}? Alle ${rows.length} Vereine nach Stärke statt Punkten bewertet: ${best.team.shortName || best.team.name} führt.`,
+        `¿Quién es el mejor equipo de ${league.name} ahora mismo? Los ${rows.length} clubes valorados por fuerza, no por puntos: lidera ${best.team.shortName || best.team.name}.`,
       )
     : tr(
         locale,
         `All ${league.name} clubs rated by strength, not points.`,
         `Alle Vereine der ${league.name} nach Stärke statt Punkten bewertet.`,
+        `Todos los clubes de ${league.name} valorados por fuerza, no por puntos.`,
       );
   return pageMetadata({
     locale,
@@ -62,16 +64,19 @@ export async function leagueMetadata(locale: Locale, slug: string): Promise<Meta
           locale,
           `${league.name} power rankings (${month})`,
           `${league.name} Power-Ranking (${month})`,
+          `Power ranking de ${league.name} (${month})`,
         )
       : tr(
           locale,
           `${league.name} power rankings: every club by strength`,
           `${league.name} Power-Ranking: alle Vereine nach Stärke`,
+          `Power ranking de ${league.name}: todos los clubes por fuerza`,
         ),
     description: `${lead} ${tr(
       locale,
       "Plus form, table and title chances.",
       "Dazu Form, Tabelle und Meisterchancen.",
+      "Además: forma, clasificación y opciones al título.",
     )}`,
     paths: { en: paths("en").league(league.slug), de: paths("de").league(league.slug) },
     image: ogImage.league(league.slug),
@@ -81,7 +86,7 @@ export async function leagueMetadata(locale: Locale, slug: string): Promise<Meta
 export async function LeagueView({ locale, slug }: { locale: Locale; slug: string }) {
   const league = getLeagueBySlug(slug);
   if (!league) notFound();
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const p = paths(locale);
 
   const [teams, ranking, table] = await Promise.all([
@@ -124,6 +129,7 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
         locale,
         `The ${league.name} power ranking rates all ${rows.length} clubs by strength, not points, and updates after every match. ${leaderName} ${tableLeader && tableLeader.team.slug !== leader.team.slug ? `are the strongest team, while ${tableLeader.team.name} top the table` : "are the strongest team and also top the table"}.`,
         `Das Power-Ranking der ${league.name} bewertet alle ${rows.length} Vereine nach Stärke statt nach Punkten und wird nach jedem Spiel aktualisiert. ${leaderName} ${tableLeader && tableLeader.team.slug !== leader.team.slug ? `ist das stärkste Team, Tabellenführer ist ${tableLeader.team.name}` : "ist das stärkste Team und führt auch die Tabelle an"}.`,
+        `El power ranking de ${league.name} valora a los ${rows.length} clubes por fuerza, no por puntos, y se actualiza tras cada partido. ${leaderName} ${tableLeader && tableLeader.team.slug !== leader.team.slug ? `es el equipo más fuerte, mientras que ${tableLeader.team.name} lidera la tabla` : "es el equipo más fuerte y además lidera la tabla"}.`,
       )
     : null;
   // Newest weekly "biggest movers" article, for readers who want the story behind the numbers.
@@ -133,8 +139,8 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
     <div className="space-y-14">
       <JsonLd
         data={breadcrumbJsonLd([
-          { name: t("Home", "Startseite"), path: p.home },
-          { name: t("Leagues", "Ligen"), path: p.leagues },
+          { name: t("Home", "Startseite", "Inicio"), path: p.home },
+          { name: t("Leagues", "Ligen", "Ligas"), path: p.leagues },
           { name: league.name, path: p.league(league.slug) },
         ])}
       />
@@ -144,7 +150,7 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
           <h1 className="mt-4 font-display text-5xl font-extrabold tracking-[-0.045em] sm:text-7xl">
             {league.name}
             <span className="mt-3 block font-sans text-lg font-semibold tracking-normal text-muted sm:text-xl">
-              {t("Power ranking", "Power-Ranking")}
+              {t("Power ranking", "Power-Ranking", "Power ranking")}
               {table ? ` ${seasonLabel(table.season)}` : ""}
             </span>
           </h1>
@@ -154,14 +160,14 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
           <dl className="grid grid-cols-3 gap-3">
             {[
               {
-                label: t("League strength", "Ligastärke"),
+                label: t("League strength", "Ligastärke", "Fuerza de la liga"),
                 value: signed(strength.currentAdjustment),
               },
               {
-                label: t("Strength rank", "Stärke-Rang"),
+                label: t("Strength rank", "Stärke-Rang", "Rango de fuerza"),
                 value: `${strengthRank} / ${LEAGUES.length}`,
               },
-              { label: t("Teams", "Vereine"), value: String(rows.length) },
+              { label: t("Teams", "Vereine", "Equipos"), value: String(rows.length) },
             ].map((s) => (
               <div key={s.label} className="rounded-3xl bg-surface px-5 py-4">
                 <dt className="text-xs font-medium text-muted">{s.label}</dt>
@@ -177,7 +183,7 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
       {rows.length > 0 && (
         <section aria-labelledby="podium">
           <h2 id="podium" className="sr-only">
-            {t("Strongest teams", "Stärkste Vereine")}
+            {t("Strongest teams", "Stärkste Vereine", "Equipos más fuertes")}
           </h2>
           <ol className="grid gap-3 sm:grid-cols-3">
             {rows.slice(0, 3).map((row, i) => (
@@ -189,9 +195,11 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
                   <div className="flex items-start justify-between">
                     <Crest src={row.team.crest} name={row.team.name} size={56} />
                     <span className="font-display text-sm font-bold text-muted">
-                      {locale === "de"
-                        ? `#${i + 1} der Liga · #${row.rank} gesamt`
-                        : `#${i + 1} in league · #${row.rank} overall`}
+                      {t(
+                        `#${i + 1} in league · #${row.rank} overall`,
+                        `#${i + 1} der Liga · #${row.rank} gesamt`,
+                        `#${i + 1} de la liga · #${row.rank} general`,
+                      )}
                     </span>
                   </div>
                   <div>
@@ -212,15 +220,27 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
       <section aria-labelledby="teams-heading">
         <SectionHeading
           id="teams-heading"
-          title={t(`${league.name} power ranking`, `${league.name} Power-Ranking`)}
+          title={t(
+            `${league.name} power ranking`,
+            `${league.name} Power-Ranking`,
+            `Power ranking de ${league.name}`,
+          )}
           aside={
             <span className="flex flex-wrap items-center gap-4 text-sm">
               <Link href={p.methodology} className="text-muted hover:text-foreground">
-                {t("What the numbers mean", "Was die Zahlen bedeuten")}
+                {t(
+                  "What the numbers mean",
+                  "Was die Zahlen bedeuten",
+                  "Qué significan los números",
+                )}
               </Link>
               {movers && (
                 <Link href={p.blogPost(movers.slug)} className="font-semibold hover:underline">
-                  {t("This week's movers", "Gewinner und Verlierer der Woche")}{" "}
+                  {t(
+                    "This week's movers",
+                    "Gewinner und Verlierer der Woche",
+                    "Los que más se movieron esta semana",
+                  )}{" "}
                   <span aria-hidden>→</span>
                 </Link>
               )}
@@ -233,16 +253,21 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
             caption={t(
               `${league.name} teams ordered by Footiqra power rating`,
               `${league.name}: Vereine nach Footiqra Power-Rating`,
+              `Equipos de ${league.name} ordenados por el power rating de Footiqra`,
             )}
             showLeague={false}
-            rankLabel={t("Overall", "Gesamt")}
+            rankLabel={t("Overall", "Gesamt", "General")}
             locale={locale}
           />
         ) : (
           <DataNotice
             reason={
               teams.status === "ok"
-                ? t("The ranking is being calculated.", "Das Ranking wird berechnet.")
+                ? t(
+                    "The ranking is being calculated.",
+                    "Das Ranking wird berechnet.",
+                    "El ranking se está calculando.",
+                  )
                 : t(teams.reason, "Es wurden noch keine Spieldaten importiert.")
             }
             locale={locale}
@@ -254,13 +279,13 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
         <section aria-labelledby="scorers-teaser">
           <SectionHeading
             id="scorers-teaser"
-            title={t("Top scorers", "Torjäger")}
+            title={t("Top scorers", "Torjäger", "Máximos goleadores")}
             aside={
               <Link
                 href={p.leagueScorers(league.slug)}
                 className="text-sm text-muted hover:text-foreground"
               >
-                {t("Top 100", "Top 100")} <span aria-hidden>→</span>
+                {t("Top 100", "Top 100", "Top 100")} <span aria-hidden>→</span>
               </Link>
             }
           />
@@ -289,17 +314,18 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
         <section aria-labelledby="projection-teaser">
           <SectionHeading
             id="projection-teaser"
-            title={t("Predicted final table", "Tabellenprognose")}
+            title={t("Predicted final table", "Tabellenprognose", "Clasificación final prevista")}
             aside={
               <span className="flex flex-wrap items-center gap-4 text-sm">
                 <Link href={p.projection(league.slug)} className="text-muted hover:text-foreground">
-                  {t("Full simulation", "Ganze Simulation")}
+                  {t("Full simulation", "Ganze Simulation", "Simulación completa")}
                 </Link>
                 <Link
                   href={p.leagueCalculator(league.slug)}
                   className="font-semibold hover:underline"
                 >
-                  {t("Table calculator", "Tabellenrechner")} <span aria-hidden>→</span>
+                  {t("Table calculator", "Tabellenrechner", "Calculadora de clasificación")}{" "}
+                  <span aria-hidden>→</span>
                 </Link>
               </span>
             }
@@ -307,12 +333,12 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
           <div className="grid gap-3 md:grid-cols-2">
             {[
               {
-                title: t("Title race", "Titelrennen"),
+                title: t("Title race", "Titelrennen", "Carrera por el título"),
                 rows: titleRace,
                 value: (r: (typeof titleRace)[number]) => r.title,
               },
               {
-                title: t("Bottom 3 risk", "Risiko letzte 3"),
+                title: t("Bottom 3 risk", "Risiko letzte 3", "Riesgo de acabar en los 3 últimos"),
                 rows: dropZone,
                 value: (r: (typeof titleRace)[number]) => r.bottom3,
               },
@@ -349,13 +375,17 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
         <section aria-labelledby="forecasts-heading">
           <SectionHeading
             id="forecasts-heading"
-            title={t("Next matches", "Nächste Spiele")}
+            title={t("Next matches", "Nächste Spiele", "Próximos partidos")}
             aside={
               <Link
                 href={p.leaguePredictions(league.slug)}
                 className="text-sm font-semibold hover:underline"
               >
-                {t(`${league.name} predictions and tips`, `${league.name} Prognosen und Tipps`)}{" "}
+                {t(
+                  `${league.name} predictions and tips`,
+                  `${league.name} Prognosen und Tipps`,
+                  `Pronósticos de ${league.name}`,
+                )}{" "}
                 <span aria-hidden>→</span>
               </Link>
             }
@@ -367,18 +397,23 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
       <section aria-labelledby="table-heading">
         <SectionHeading
           id="table-heading"
-          title={t(`${league.name} table`, `Tabelle ${league.name}`)}
+          title={t(
+            `${league.name} table`,
+            `Tabelle ${league.name}`,
+            `Clasificación de ${league.name}`,
+          )}
           aside={
             table && (
               <span className="flex flex-wrap items-center gap-4 text-sm">
                 <span className="text-muted">
-                  {t("Season", "Saison")} {seasonLabel(table.season)}
+                  {t("Season", "Saison", "Temporada")} {seasonLabel(table.season)}
                 </span>
                 <Link
                   href={p.leagueCalculator(league.slug)}
                   className="font-semibold hover:underline"
                 >
-                  {t("Table calculator", "Tabellenrechner")} <span aria-hidden>→</span>
+                  {t("Table calculator", "Tabellenrechner", "Calculadora de clasificación")}{" "}
+                  <span aria-hidden>→</span>
                 </Link>
               </span>
             )
@@ -388,14 +423,20 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
           <>
             <StandingsTable
               rows={table.rows}
-              caption={`${league.name} ${t("table", "Tabelle")}`}
+              caption={t(
+                `${league.name} table`,
+                `${league.name} Tabelle`,
+                `Clasificación de ${league.name}`,
+              )}
               powerRanks={powerRanks}
               locale={locale}
             />
             <p className="mt-4 text-sm text-muted">
-              {locale === "de"
-                ? `Tabelle von football-data.org. Power # ist der Platz des Vereins im Footiqra Ranking über alle ${LEAGUES.length} Ligen.`
-                : `League standings from football-data.org. Power # is the club's position in the Footiqra ranking across all ${LEAGUES.length} leagues.`}
+              {t(
+                `League standings from football-data.org. Power # is the club's position in the Footiqra ranking across all ${LEAGUES.length} leagues.`,
+                `Tabelle von football-data.org. Power # ist der Platz des Vereins im Footiqra Ranking über alle ${LEAGUES.length} Ligen.`,
+                `Clasificación de football-data.org. Power # es la posición del club en el ranking de Footiqra entre las ${LEAGUES.length} ligas.`,
+              )}
             </p>
           </>
         ) : (
@@ -403,6 +444,7 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
             reason={t(
               "The league table will appear after the next data update.",
               "Die Tabelle erscheint nach dem nächsten Datenupdate.",
+              "La clasificación aparecerá tras la próxima actualización de datos.",
             )}
             locale={locale}
           />
@@ -413,10 +455,10 @@ export async function LeagueView({ locale, slug }: { locale: Locale; slug: strin
         <section aria-labelledby="performance-heading">
           <SectionHeading
             id="performance-heading"
-            title={t("Table vs. strength", "Tabelle vs. Stärke")}
+            title={t("Table vs. strength", "Tabelle vs. Stärke", "Tabla vs. fuerza")}
             aside={
               <Link href={p.tableVsStrength} className="text-sm text-muted hover:text-foreground">
-                {t("All leagues", "Alle Ligen")}
+                {t("All leagues", "Alle Ligen", "Todas las ligas")}
               </Link>
             }
           />

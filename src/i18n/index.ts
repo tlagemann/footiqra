@@ -1,20 +1,31 @@
+import { ES } from "./es";
+
 /**
- * Two languages: English at the root, German under /de/ with translated paths.
+ * English at the root, German under /de/ with translated paths.
  *
  *   en: /leagues/bundesliga/projection/     de: /de/ligen/bundesliga/tabellenprognose/
  *
  * Slugs of leagues, teams and matches are the same in both languages, so every
  * page has exactly one counterpart (used for hreflang and the language switch).
+ *
+ * Spanish (/es/) is a test with a handful of pages (see SPANISH below). Every
+ * other page linked from a Spanish page is the English one.
  */
-export const LOCALES = ["en", "de"] as const;
+export const LOCALES = ["en", "de", "es"] as const;
 export type Locale = (typeof LOCALES)[number];
 
-export const HTML_LANG: Record<Locale, string> = { en: "en", de: "de" };
-export const INTL_LOCALE: Record<Locale, string> = { en: "en-GB", de: "de-DE" };
+export const HTML_LANG: Record<Locale, string> = { en: "en", de: "de", es: "es" };
+export const INTL_LOCALE: Record<Locale, string> = { en: "en-GB", de: "de-DE", es: "es-ES" };
 
-/** Pick the string for a locale: tr(locale, "Predictions", "Prognosen"). */
-export function tr(locale: Locale, en: string, de: string): string {
-  return locale === "de" ? de : en;
+/**
+ * Pick the string for a locale: tr(locale, "Predictions", "Prognosen").
+ * Spanish uses the optional fourth argument, else the dictionary in ./es.ts
+ * (keyed by the English text), else English.
+ */
+export function tr(locale: Locale, en: string, de: string, es?: string): string {
+  if (locale === "de") return de;
+  if (locale === "es") return es ?? ES[en] ?? en;
+  return en;
 }
 
 /** Static path segments per language. */
@@ -60,10 +71,14 @@ const SEG = {
   },
 } as const;
 
-const base = (locale: Locale) => (locale === "de" ? "/de/" : "/");
+const base = (locale: "en" | "de") => (locale === "de" ? "/de/" : "/");
 
 /** Every page of the site, as a path with leading and trailing slash. */
-export function paths(locale: Locale) {
+export function paths(locale: Locale): Paths {
+  return locale === "es" ? spanishPaths() : englishOrGermanPaths(locale);
+}
+
+function englishOrGermanPaths(locale: "en" | "de") {
   const s = SEG[locale];
   const b = base(locale);
   return {
@@ -94,15 +109,86 @@ export function paths(locale: Locale) {
   };
 }
 
-export type Paths = ReturnType<typeof paths>;
+export type Paths = ReturnType<typeof englishOrGermanPaths>;
+
+/* ---------- Spanish test pages ---------- */
+
+/** Leagues with Spanish pages (league page, predictions, table calculator). */
+export const SPANISH_LEAGUES = new Set(["la-liga"]);
+
+const ES_SEG = {
+  leagues: "ligas",
+  leaguePredictions: "pronosticos",
+  tableCalculator: "calculadora",
+  championsLeague: "champions-league",
+} as const;
+
+/** English path -> Spanish path, for every page that exists in Spanish. */
+export function spanishPath(enPath: string): string | null {
+  if (enPath === "/") return "/es/";
+  const en = englishOrGermanPaths("en");
+  if (enPath === en.championsLeagueCalculator)
+    return `/es/${ES_SEG.championsLeague}/${ES_SEG.tableCalculator}/`;
+  for (const slug of SPANISH_LEAGUES) {
+    if (enPath === en.league(slug)) return `/es/${ES_SEG.leagues}/${slug}/`;
+    if (enPath === en.leaguePredictions(slug))
+      return `/es/${ES_SEG.leagues}/${slug}/${ES_SEG.leaguePredictions}/`;
+    if (enPath === en.leagueCalculator(slug))
+      return `/es/${ES_SEG.leagues}/${slug}/${ES_SEG.tableCalculator}/`;
+  }
+  return null;
+}
+
+/** Spanish path -> English path (the English home page for unknown paths). */
+export function fromSpanishPath(esPath: string): string {
+  const path = esPath.endsWith("/") ? esPath : `${esPath}/`;
+  const en = englishOrGermanPaths("en");
+  const candidates = [
+    en.home,
+    en.championsLeagueCalculator,
+    ...[...SPANISH_LEAGUES].flatMap((slug) => [
+      en.league(slug),
+      en.leaguePredictions(slug),
+      en.leagueCalculator(slug),
+    ]),
+  ];
+  return candidates.find((c) => spanishPath(c) === path) ?? en.home;
+}
+
+/** Spanish pages where they exist, English pages everywhere else. */
+function spanishPaths(): Paths {
+  const en = englishOrGermanPaths("en");
+  const es = (enPath: string) => spanishPath(enPath) ?? enPath;
+  return {
+    ...en,
+    home: "/es/",
+    league: (slug: string) => es(en.league(slug)),
+    leaguePredictions: (slug: string) => es(en.leaguePredictions(slug)),
+    leagueCalculator: (slug: string) => es(en.leagueCalculator(slug)),
+    championsLeagueCalculator: es(en.championsLeagueCalculator),
+  };
+}
 
 /**
  * The same page in the other language. Works for every path produced by
  * paths(); unknown paths fall back to the other language's home page.
  */
 export function counterpart(pathname: string, to: Locale): string {
-  const from: Locale = pathname === "/de" || pathname.startsWith("/de/") ? "de" : "en";
+  const from: Locale =
+    pathname === "/de" || pathname.startsWith("/de/")
+      ? "de"
+      : pathname === "/es" || pathname.startsWith("/es/")
+        ? "es"
+        : "en";
   if (from === to) return pathname;
+  if (from === "es") {
+    const en = fromSpanishPath(pathname);
+    return to === "en" ? en : counterpart(en, to);
+  }
+  if (to === "es") {
+    const en = from === "en" ? pathname : counterpart(pathname, "en");
+    return spanishPath(en.endsWith("/") ? en : `${en}/`) ?? "/es/";
+  }
   const rest = from === "de" ? pathname.replace(/^\/de\/?/, "") : pathname.replace(/^\//, "");
   const parts = rest.split("/").filter(Boolean);
   const src = SEG[from];
@@ -145,9 +231,9 @@ export function fmtDecimal(locale: Locale, n: number, digits = 1): string {
   }).format(n);
 }
 
-/** "36%" in English, "36 %" in German. */
+/** "36%" in English, "36 %" in German and Spanish. */
 export function fmtPercent(locale: Locale, whole: number | string): string {
-  return locale === "de" ? `${whole} %` : `${whole}%`;
+  return locale === "en" ? `${whole}%` : `${whole} %`;
 }
 
 /** Chance with clear edges: "·" for 0, "<1%", ">99%", otherwise rounded percent. */
@@ -161,6 +247,7 @@ export function fmtChance(locale: Locale, p: number): string {
 /** "1st" / "1." */
 export function ordinal(locale: Locale, n: number): string {
   if (locale === "de") return `${n}.`;
+  if (locale === "es") return `${n}.º`;
   const v = n % 100;
   if (v >= 11 && v <= 13) return `${n}th`;
   return `${n}${["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
@@ -186,14 +273,14 @@ export function seasonLabel(season: number): string {
 }
 
 /** Country names of the covered leagues. */
-export const COUNTRY: Record<string, { en: string; de: string }> = {
-  England: { en: "England", de: "England" },
-  Spain: { en: "Spain", de: "Spanien" },
-  Italy: { en: "Italy", de: "Italien" },
-  Germany: { en: "Germany", de: "Deutschland" },
-  France: { en: "France", de: "Frankreich" },
-  Portugal: { en: "Portugal", de: "Portugal" },
-  Netherlands: { en: "Netherlands", de: "Niederlande" },
+export const COUNTRY: Record<string, Record<Locale, string>> = {
+  England: { en: "England", de: "England", es: "Inglaterra" },
+  Spain: { en: "Spain", de: "Spanien", es: "España" },
+  Italy: { en: "Italy", de: "Italien", es: "Italia" },
+  Germany: { en: "Germany", de: "Deutschland", es: "Alemania" },
+  France: { en: "France", de: "Frankreich", es: "Francia" },
+  Portugal: { en: "Portugal", de: "Portugal", es: "Portugal" },
+  Netherlands: { en: "Netherlands", de: "Niederlande", es: "Países Bajos" },
 };
 
 export function country(locale: Locale, name: string): string {
@@ -203,5 +290,5 @@ export function country(locale: Locale, name: string): string {
 /** "A, B and C" / "A, B und C" */
 export function listJoin(locale: Locale, items: string[]): string {
   if (items.length <= 1) return items.join("");
-  return `${items.slice(0, -1).join(", ")} ${tr(locale, "and", "und")} ${items.at(-1)}`;
+  return `${items.slice(0, -1).join(", ")} ${tr(locale, "and", "und", "y")} ${items.at(-1)}`;
 }

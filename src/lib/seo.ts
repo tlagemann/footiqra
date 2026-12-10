@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getSiteUrl, SITE, SOCIAL, OWNER } from "@/config/site";
-import type { Locale } from "@/i18n";
+import { spanishPath, type Locale } from "@/i18n";
 
 /** Longest page title that still shows in full in Google results (roughly). */
 export const MAX_TITLE_LENGTH = 60;
@@ -35,20 +35,26 @@ export function pageMetadata({
   description: string;
   /** Path of this page with leading and trailing slash. Defaults to paths[locale]. */
   path?: string;
-  /** The page in both languages; omit for pages that exist in one language only. */
-  paths?: Record<Locale, string>;
+  /**
+   * The page in English and German; omit for pages that exist in one language only.
+   * The Spanish version is added automatically where one exists (see spanishPath).
+   */
+  paths?: { en: string; de: string; es?: string };
   noIndex?: boolean;
   /** Path of the 1200 x 630 preview image, e.g. "/og/team/arsenal-fc.png". */
   image?: string;
 }): Metadata {
   const site = getSiteUrl();
-  const own = path ?? paths?.[locale] ?? "/";
+  const es = paths ? (paths.es ?? spanishPath(paths.en) ?? undefined) : undefined;
+  const all = paths ? { ...paths, ...(es ? { es } : {}) } : undefined;
+  const own = path ?? all?.[locale] ?? "/";
   const url = `${site}${own}`;
-  const languages = paths
+  const languages = all
     ? {
-        en: `${site}${paths.en}`,
-        de: `${site}${paths.de}`,
-        "x-default": `${site}${paths.en}`,
+        en: `${site}${all.en}`,
+        de: `${site}${all.de}`,
+        ...(all.es ? { es: `${site}${all.es}` } : {}),
+        "x-default": `${site}${all.en}`,
       }
     : undefined;
   const images = image ? [{ url: `${site}${image}`, width: 1200, height: 630 }] : undefined;
@@ -62,7 +68,7 @@ export function pageMetadata({
       url,
       siteName: SITE.name,
       type: "website",
-      locale: locale === "de" ? "de_DE" : "en_GB",
+      locale: { en: "en_GB", de: "de_DE", es: "es_ES" }[locale],
       ...(images ? { images } : {}),
     },
     twitter: {

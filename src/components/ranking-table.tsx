@@ -16,18 +16,19 @@ function ChangeCell({
   className: string;
   locale: Locale;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const base = `tabular py-3 pr-3 text-right text-sm font-semibold whitespace-nowrap ${className}`;
   const since =
     period === "week"
-      ? t("in the last 7 days", "in 7 Tagen")
-      : t("in the last 30 days", "in 30 Tagen");
-  if (value === null) return <td className={`${base} text-brand-ink`}>{t("new", "neu")}</td>;
+      ? t("in the last 7 days", "in 7 Tagen", "en los últimos 7 días")
+      : t("in the last 30 days", "in 30 Tagen", "en los últimos 30 días");
+  if (value === null)
+    return <td className={`${base} text-brand-ink`}>{t("new", "neu", "nuevo")}</td>;
   if (value === 0)
     return (
       <td
         className={`${base} text-muted`}
-        aria-label={t(`unchanged ${since}`, `unverändert ${since}`)}
+        aria-label={t(`unchanged ${since}`, `unverändert ${since}`, `sin cambios ${since}`)}
       >
         ·
       </td>
@@ -39,8 +40,16 @@ function ChangeCell({
       className={`${base} ${up ? "text-positive" : "text-negative"}`}
       aria-label={
         up
-          ? t(`up ${n} ${since}`, `${n} ${n === 1 ? "Platz" : "Plätze"} hoch ${since}`)
-          : t(`down ${n} ${since}`, `${n} ${n === 1 ? "Platz" : "Plätze"} runter ${since}`)
+          ? t(
+              `up ${n} ${since}`,
+              `${n} ${n === 1 ? "Platz" : "Plätze"} hoch ${since}`,
+              `sube ${n} ${since}`,
+            )
+          : t(
+              `down ${n} ${since}`,
+              `${n} ${n === 1 ? "Platz" : "Plätze"} runter ${since}`,
+              `baja ${n} ${since}`,
+            )
       }
     >
       <span aria-hidden="true">
@@ -71,7 +80,7 @@ export function RankingTable({
   rankLabel?: string;
   locale?: Locale;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const p = paths(locale);
   const ratings = rows.map((r) => r.rating);
   const min = Math.min(...ratings);
@@ -95,40 +104,45 @@ export function RankingTable({
                     ? t(
                         "Position in the power ranking, ordered by rating. Leagues are compared on one scale.",
                         "Platz im Power-Ranking, sortiert nach Rating. Alle Ligen werden auf einer gemeinsamen Skala verglichen.",
+                        "Posición en el power ranking, ordenada por rating. Las ligas se comparan en una sola escala.",
                       )
                     : t(
                         "Position within this league, ordered by rating.",
                         "Platz innerhalb dieser Liga, sortiert nach Rating.",
+                        "Posición dentro de esta liga, ordenada por rating.",
                       )
                 }
               />
             </th>
             <th scope="col" className="py-4 font-medium">
               <HeaderHint
-                label={t("Team", "Verein")}
+                label={t("Team", "Verein", "Equipo")}
                 hint={t(
                   "Click a club for its profile with results, fixtures and rating history.",
                   "Ein Klick auf den Verein öffnet das Profil mit Ergebnissen, Spielplan und Rating-Verlauf.",
+                  "Haz clic en un club para ver su perfil con resultados, calendario y evolución del rating.",
                 )}
               />
             </th>
             {showLeague && (
               <th scope="col" className="hidden py-4 font-medium md:table-cell">
                 <HeaderHint
-                  label={t("League", "Liga")}
+                  label={t("League", "Liga", "Liga")}
                   hint={t(
                     "Domestic league of the club. Clubs in stronger leagues start with a higher rating.",
                     "Heimatliga des Vereins. Vereine aus stärkeren Ligen starten mit einem höheren Rating.",
+                    "Liga nacional del club. Los clubes de ligas más fuertes empiezan con un rating más alto.",
                   )}
                 />
               </th>
             )}
             <th scope="col" className="hidden py-4 font-medium lg:table-cell">
               <HeaderHint
-                label="Form"
+                label={t("Form", "Form", "Forma")}
                 hint={t(
                   "Results of the last 5 matches, oldest on the left, latest on the right. W = win, D = draw, L = loss.",
                   "Ergebnisse der letzten 5 Spiele, links das älteste, rechts das neueste. S = Sieg, U = Unentschieden, N = Niederlage.",
+                  "Resultados de los últimos 5 partidos, el más antiguo a la izquierda y el más reciente a la derecha. V = victoria, E = empate, D = derrota.",
                 )}
               />
             </th>
@@ -137,20 +151,22 @@ export function RankingTable({
                 <th scope="col" className="py-4 pr-3 text-right font-medium">
                   <HeaderHint
                     align="right"
-                    label={t("7 d", "7 T")}
+                    label={t("7 d", "7 T", "7 d")}
                     hint={t(
                       "Places gained (▲) or lost (▼) in the power ranking over the last 7 days.",
                       "Gewonnene (▲) oder verlorene (▼) Plätze im Power-Ranking in den letzten 7 Tagen.",
+                      "Puestos ganados (▲) o perdidos (▼) en el power ranking en los últimos 7 días.",
                     )}
                   />
                 </th>
                 <th scope="col" className="hidden py-4 pr-3 text-right font-medium sm:table-cell">
                   <HeaderHint
                     align="right"
-                    label={t("30 d", "30 T")}
+                    label={t("30 d", "30 T", "30 d")}
                     hint={t(
                       "Places gained (▲) or lost (▼) in the power ranking over the last 30 days.",
                       "Gewonnene (▲) oder verlorene (▼) Plätze im Power-Ranking in den letzten 30 Tagen.",
+                      "Puestos ganados (▲) o perdidos (▼) en el power ranking en los últimos 30 días.",
                     )}
                   />
                 </th>
@@ -163,6 +179,7 @@ export function RankingTable({
                 hint={t(
                   "Elo-based strength rating. 1500 is the average, higher is stronger. It rises with wins against strong opponents and drops with losses.",
                   "Elo-basierte Stärke. 1500 ist der Durchschnitt, höher bedeutet stärker. Das Rating steigt mit Siegen gegen starke Gegner und sinkt bei Niederlagen.",
+                  "Rating de fuerza basado en Elo. 1500 es la media; cuanto más alto, más fuerte. Sube con victorias ante rivales fuertes y baja con derrotas.",
                 )}
               />
             </th>

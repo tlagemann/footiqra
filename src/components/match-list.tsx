@@ -48,17 +48,19 @@ export function MatchList({
   caption: string;
   locale?: Locale;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   return (
     <div className="overflow-hidden rounded-3xl bg-surface">
       <table className="w-full table-fixed text-[15px]">
         <caption className="sr-only">{caption}</caption>
         <thead className="sr-only">
           <tr>
-            <th scope="col">{t("Date and competition", "Datum und Wettbewerb")}</th>
-            <th scope="col">{t("Home", "Heim")}</th>
-            <th scope="col">{t("Score", "Ergebnis")}</th>
-            <th scope="col">{t("Away", "Gast")}</th>
+            <th scope="col">
+              {t("Date and competition", "Datum und Wettbewerb", "Fecha y competición")}
+            </th>
+            <th scope="col">{t("Home", "Heim", "Local")}</th>
+            <th scope="col">{t("Score", "Ergebnis", "Resultado")}</th>
+            <th scope="col">{t("Away", "Gast", "Visitante")}</th>
           </tr>
         </thead>
         <tbody>
@@ -89,7 +91,7 @@ export function MatchList({
                     <Link
                       href={paths(locale).match(m.slug)}
                       className="inline-block rounded-xl transition hover:ring-2 hover:ring-line"
-                      aria-label={`${m.home.name} vs ${m.away.name}: ${t("match page", "Spielseite")}`}
+                      aria-label={`${m.home.name} vs ${m.away.name}: ${t("match page", "Spielseite", "página del partido")}`}
                     >
                       {label}
                     </Link>
@@ -120,11 +122,11 @@ export function LastUpdated({
 }) {
   return (
     <p className={`${className} text-muted`}>
-      {tr(locale, "Last updated", "Zuletzt aktualisiert")}{" "}
+      {tr(locale, "Last updated", "Zuletzt aktualisiert", "Última actualización")}{" "}
       <time dateTime={utc}>
         {fmtDate(locale, utc, { dateStyle: "medium", timeStyle: "short" })} UTC
       </time>{" "}
-      · {tr(locale, "Data", "Daten")}: football-data.org
+      · {tr(locale, "Data", "Daten", "Datos")}: football-data.org
     </p>
   );
 }

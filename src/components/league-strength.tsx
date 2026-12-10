@@ -50,7 +50,12 @@ export function LeagueStrength({
                   className={`tabular ml-2 hidden text-xs font-semibold sm:inline ${
                     change > 0.5 ? "text-positive" : change < -0.5 ? "text-negative" : "text-muted"
                   }`}
-                  title={tr(locale, "Change since season start", "Veränderung seit Saisonbeginn")}
+                  title={tr(
+                    locale,
+                    "Change since season start",
+                    "Veränderung seit Saisonbeginn",
+                    "Cambio desde el inicio de la temporada",
+                  )}
                 >
                   {signed(change)}
                 </span>

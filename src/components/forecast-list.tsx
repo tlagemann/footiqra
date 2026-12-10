@@ -45,9 +45,9 @@ export function ProbabilityBar({
   large?: boolean;
 }) {
   const l = labels ?? {
-    home: tr(locale, "home", "Heim"),
-    draw: tr(locale, "draw", "Remis"),
-    away: tr(locale, "away", "Gast"),
+    home: tr(locale, "home", "Heim", "local"),
+    draw: tr(locale, "draw", "Remis", "empate"),
+    away: tr(locale, "away", "Gast", "visitante"),
   };
   const favourite =
     p.home >= p.away ? (p.home >= p.draw ? "home" : "draw") : p.away >= p.draw ? "away" : "draw";
@@ -97,10 +97,12 @@ function TipLine({ forecast, locale }: { forecast: MatchForecast; locale: Locale
         : "draw";
   const team = tip === "home" ? forecast.home.name : forecast.away.name;
   const text =
-    tip === "draw" ? tr(locale, "Draw", "Remis") : tr(locale, `${team} win`, `Sieg ${team}`);
+    tip === "draw"
+      ? tr(locale, "Draw", "Remis", "Empate")
+      : tr(locale, `${team} win`, `Sieg ${team}`, `gana ${team}`);
   return (
     <p className="mt-3 text-sm">
-      <span className="font-medium text-muted">{tr(locale, "Tip", "Tipp")}: </span>
+      <span className="font-medium text-muted">{tr(locale, "Tip", "Tipp", "Pronóstico")}: </span>
       <span className="font-semibold">{text}</span>
     </p>
   );
@@ -134,7 +136,7 @@ function ForecastItem({
             href={paths(locale).match(forecast.slug)}
             className="ml-auto font-semibold text-foreground hover:underline hover:underline-offset-4"
           >
-            {tr(locale, "Preview", "Vorschau")}
+            {tr(locale, "Preview", "Vorschau", "Previa")}
           </Link>
         )}
       </p>
@@ -154,9 +156,12 @@ function ForecastItem({
       </div>
       {showTip && <TipLine forecast={forecast} locale={locale} />}
       <p className="sr-only">
-        {locale === "de"
-          ? `Prognose: Sieg ${forecast.home.name} ${fmtPercent(locale, p.home)}, Unentschieden ${fmtPercent(locale, p.draw)}, Sieg ${forecast.away.name} ${fmtPercent(locale, p.away)}.`
-          : `Forecast: ${forecast.home.name} win ${p.home}%, draw ${p.draw}%, ${forecast.away.name} win ${p.away}%.`}
+        {tr(
+          locale,
+          `Forecast: ${forecast.home.name} win ${p.home}%, draw ${p.draw}%, ${forecast.away.name} win ${p.away}%.`,
+          `Prognose: Sieg ${forecast.home.name} ${fmtPercent(locale, p.home)}, Unentschieden ${fmtPercent(locale, p.draw)}, Sieg ${forecast.away.name} ${fmtPercent(locale, p.away)}.`,
+          `Pronóstico: gana ${forecast.home.name} ${fmtPercent(locale, p.home)}, empate ${fmtPercent(locale, p.draw)}, gana ${forecast.away.name} ${fmtPercent(locale, p.away)}.`,
+        )}
       </p>
     </li>
   );
