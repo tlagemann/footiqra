@@ -2,6 +2,7 @@ import { readdir } from "node:fs/promises";
 import path from "node:path";
 import {
   readAllMatchFiles,
+  readArchivedTeams,
   readLatestSeasonFiles,
   readLatestStandings,
   readMeta,
@@ -21,16 +22,36 @@ export async function readCrestIds(rootDir: string): Promise<Set<number>> {
 
 /** Reads everything the site and the scripts need from the data store. */
 export async function loadSnapshotFromDisk(dataDir: string, rootDir: string): Promise<Snapshot> {
-  const [meta, teams, matchFiles, crestIds, standings, archivedMatchFiles, clubs, scorers] =
-    await Promise.all([
-      readMeta(dataDir),
-      readTeams(dataDir),
-      readAllMatchFiles(dataDir),
-      readCrestIds(rootDir),
-      readLatestStandings(dataDir),
-      readAllMatchFiles(path.join(dataDir, "archive")),
-      readLatestSeasonFiles(dataDir, "clubs"),
-      readLatestSeasonFiles(dataDir, "scorers"),
-    ]);
-  return { meta, teams, matchFiles, crestIds, standings, archivedMatchFiles, clubs, scorers };
+  const [
+    meta,
+    teams,
+    matchFiles,
+    crestIds,
+    standings,
+    archivedMatchFiles,
+    clubs,
+    scorers,
+    archivedTeams,
+  ] = await Promise.all([
+    readMeta(dataDir),
+    readTeams(dataDir),
+    readAllMatchFiles(dataDir),
+    readCrestIds(rootDir),
+    readLatestStandings(dataDir),
+    readAllMatchFiles(path.join(dataDir, "archive")),
+    readLatestSeasonFiles(dataDir, "clubs"),
+    readLatestSeasonFiles(dataDir, "scorers"),
+    readArchivedTeams(path.join(dataDir, "archive")),
+  ]);
+  return {
+    meta,
+    teams,
+    matchFiles,
+    crestIds,
+    standings,
+    archivedMatchFiles,
+    clubs,
+    scorers,
+    archivedTeams,
+  };
 }

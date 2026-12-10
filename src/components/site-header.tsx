@@ -39,6 +39,10 @@ export function SiteFooter({ locale }: { locale: Locale }) {
   const links: [string, string][] = [
     [p.leagues, t("Leagues", "Ligen", "Ligas")],
     [p.championsLeague, "Champions League"],
+    [
+      p.strongestTeam,
+      t("Strongest team in Europe", "Stärkste Mannschaft Europas", "Mejor equipo de Europa"),
+    ],
     [p.predictions, t("Predictions", "Prognosen", "Pronósticos")],
     [p.tableVsStrength, t("Table vs. strength", "Tabelle vs. Stärke", "Tabla vs. fuerza")],
     ...(hasBlogPosts() ? ([[p.blog, "Blog"]] as [string, string][]) : []),

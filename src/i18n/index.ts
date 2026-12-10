@@ -47,6 +47,7 @@ const SEG = {
     blog: "blog",
     titleRace: "title-race",
     uefaRanking: "uefa-coefficients",
+    strongestTeam: "strongest-team-in-europe",
     /** Only below /leagues/{slug}/; keyOf() finds the top-level "predictions" first. */
     leaguePredictions: "predictions",
   },
@@ -67,6 +68,7 @@ const SEG = {
     blog: "blog",
     titleRace: "titelrennen",
     uefaRanking: "5-jahres-wertung",
+    strongestTeam: "staerkste-mannschaft-europas",
     leaguePredictions: "prognosen",
   },
 } as const;
@@ -105,6 +107,7 @@ function englishOrGermanPaths(locale: "en" | "de") {
     blog: `${b}${s.blog}/`,
     titleRace: `${b}${s.titleRace}/`,
     uefaRanking: `${b}${s.uefaRanking}/`,
+    strongestTeam: `${b}${s.strongestTeam}/`,
     blogPost: (slug: string) => `${b}${s.blog}/${slug}/`,
   };
 }
@@ -117,6 +120,7 @@ export type Paths = ReturnType<typeof englishOrGermanPaths>;
 export const SPANISH_LEAGUES = new Set(["la-liga"]);
 
 const ES_SEG = {
+  strongestTeam: "mejor-equipo-de-europa",
   leagues: "ligas",
   leaguePredictions: "pronosticos",
   tableCalculator: "calculadora",
@@ -129,6 +133,7 @@ export function spanishPath(enPath: string): string | null {
   const en = englishOrGermanPaths("en");
   if (enPath === en.championsLeagueCalculator)
     return `/es/${ES_SEG.championsLeague}/${ES_SEG.tableCalculator}/`;
+  if (enPath === en.strongestTeam) return `/es/${ES_SEG.strongestTeam}/`;
   for (const slug of SPANISH_LEAGUES) {
     if (enPath === en.league(slug)) return `/es/${ES_SEG.leagues}/${slug}/`;
     if (enPath === en.leaguePredictions(slug))
@@ -146,6 +151,7 @@ export function fromSpanishPath(esPath: string): string {
   const candidates = [
     en.home,
     en.championsLeagueCalculator,
+    en.strongestTeam,
     ...[...SPANISH_LEAGUES].flatMap((slug) => [
       en.league(slug),
       en.leaguePredictions(slug),
@@ -166,6 +172,7 @@ function spanishPaths(): Paths {
     leaguePredictions: (slug: string) => es(en.leaguePredictions(slug)),
     leagueCalculator: (slug: string) => es(en.leagueCalculator(slug)),
     championsLeagueCalculator: es(en.championsLeagueCalculator),
+    strongestTeam: es(en.strongestTeam),
   };
 }
 

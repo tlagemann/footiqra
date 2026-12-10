@@ -28,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     (l) => paths(l).home,
     (l) => paths(l).leagues,
     (l) => paths(l).championsLeague,
+    (l) => paths(l).strongestTeam,
     ...LEAGUES.map((league) => (l: Locale) => paths(l).league(league.slug)),
     ...LEAGUES.map((league) => (l: Locale) => paths(l).projection(league.slug)),
     ...LEAGUES.map((league) => (l: Locale) => paths(l).leaguePredictions(league.slug)),
