@@ -27,6 +27,8 @@ export interface Snapshot {
    * current season; never shown as matches).
    */
   archivedMatchFiles?: MatchFile[];
+  /** Teams of earlier seasons (data/archive/teams-*.json), for clubs no longer covered. */
+  archivedTeams?: Record<string, StoredTeam>;
   /** Newest club details (stadium) per league. */
   clubs?: ClubDetailsFile[];
   /** Newest top scorer list per league. */

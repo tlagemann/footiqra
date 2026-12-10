@@ -129,6 +129,7 @@ function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
           !isProjection(path) &&
           !path.endsWith(`/${CALC_SEG[locale]}/`)) ||
         path.startsWith(p.championsLeague) ||
+        path.startsWith(p.strongestTeam) ||
         path.startsWith(p.uefaRanking) ||
         path.startsWith(p.scorers),
       groups: [
@@ -143,6 +144,15 @@ function buildNav(locale: Locale, blog: BlogNav): NavItem[] {
         {
           title: t("Europe", "Europa", "Europa"),
           links: [
+            {
+              href: p.strongestTeam,
+              label: t(
+                "Strongest team in Europe",
+                "Stärkste Mannschaft Europas",
+                "Mejor equipo de Europa",
+              ),
+              hint: t("Number one since 2024", "Nummer 1 seit 2024", "Número 1 desde 2024"),
+            },
             { href: p.championsLeague, label: "Champions League" },
             {
               href: p.scorers,

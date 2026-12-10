@@ -168,6 +168,17 @@ export async function HomeView({ locale }: { locale: Locale }) {
                 </li>
               ))}
             </ol>
+            <Link
+              href={p.strongestTeam}
+              className="mt-3 block px-3 pb-1 text-sm font-semibold hover:underline"
+            >
+              {t(
+                "Who is number one, and since when?",
+                "Wer ist die Nummer 1, und seit wann?",
+                "¿Quién es el número 1 y desde cuándo?",
+              )}{" "}
+              <span aria-hidden>→</span>
+            </Link>
           </div>
         )}
       </section>

@@ -50,6 +50,11 @@ export interface PowerRanking {
     number,
     { matchId: number | null; utcDate: string; rating: number }[]
   >;
+  /** Rating timeline of every season (archive included), oldest first; see number-one.ts. */
+  seasonTimelines: {
+    season: number;
+    timeline: readonly { teamId: string; kickoffUtc: string; rating: number }[];
+  }[];
 }
 
 const LEAGUE_BY_CODE = new Map<string, string>(
@@ -167,6 +172,7 @@ export function computePowerRanking(snapshot: Snapshot): PowerRanking {
     forecastRecord: evaluateForecasts(result.preMatch),
     preMatchDiff: new Map(result.preMatch.map((p) => [Number(p.matchId), p.ratingDiff])),
     ratingTimeline: groupTimeline(result.timeline),
+    seasonTimelines: result.seasonTimelines ?? [],
   };
 }
 

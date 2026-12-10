@@ -89,6 +89,25 @@ export async function readTeams(dir: string): Promise<TeamRegistry> {
   return data;
 }
 
+/** Team registries of earlier seasons (archive/teams-YYYY.json), merged; newer entries win. */
+export async function readArchivedTeams(dir: string): Promise<TeamRegistry["teams"]> {
+  let names: string[];
+  try {
+    names = (await readdir(dir)).filter((n) => /^teams-\d{4}\.json$/.test(n)).sort();
+  } catch {
+    return {};
+  }
+  const merged: TeamRegistry["teams"] = {};
+  for (const name of names) {
+    const file = path.join(dir, name);
+    const data = await readJson<TeamRegistry>(file);
+    if (!data) continue;
+    assertSchema(file, data.schemaVersion);
+    Object.assign(merged, data.teams);
+  }
+  return merged;
+}
+
 export const writeTeams = (dir: string, data: TeamRegistry) =>
   writeJson(path.join(dir, "teams.json"), data);
 

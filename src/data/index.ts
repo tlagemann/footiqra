@@ -21,6 +21,7 @@ import {
 } from "./history";
 import { upcomingForecasts, type MatchForecast } from "./forecasts";
 import { loadSnapshotFromDisk } from "./load";
+import { computeNumberOneHistory, type NumberOneHistory } from "./number-one";
 import { rankChanges, rankHistories, type RankChange, type RankPoint } from "./rank-history";
 import { ratingHistory, type RatingPoint } from "./rating-history";
 import {
@@ -208,6 +209,22 @@ export function getWeekAgo(): Promise<HistoryReference | undefined> {
 
 export type { MatchForecast, RankChange };
 export { RANK_CHANGE_DAYS } from "./rank-history";
+
+let numberOnePromise: Promise<NumberOneHistory | null> | undefined;
+
+/** Europe's number one week by week since the first season in the data (see number-one.ts). */
+export function getNumberOneHistory(): Promise<NumberOneHistory | null> {
+  numberOnePromise ??= (async () => {
+    const [snapshot, ranking] = await Promise.all([loadSnapshot(), loadRanking()]);
+    const asOf = snapshot.meta.lastSuccessfulRunUtc;
+    if (!asOf || ranking.matchesUsed === 0) return null;
+    const teams = { ...snapshot.archivedTeams, ...snapshot.teams.teams };
+    return computeNumberOneHistory(ranking, teams, asOf);
+  })();
+  return numberOnePromise;
+}
+
+export type { NumberOneHistory, NumberOneReign, NumberOneWeek } from "./number-one";
 
 let rankChangesPromise: Promise<Map<number, RankChange>> | undefined;
 

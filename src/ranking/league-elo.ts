@@ -73,6 +73,11 @@ export interface LeagueEloResult {
    * (matchId null). Used for the rating history charts.
    */
   timeline: { teamId: string; matchId: string | null; kickoffUtc: string; rating: number }[];
+  /**
+   * Timeline of every season, oldest first (computeMultiSeasonElo only; the
+   * last entry is the same as `timeline`). Used for the all-time number one history.
+   */
+  seasonTimelines?: { season: number; timeline: LeagueEloResult["timeline"] }[];
 }
 
 export function computeLeagueElo(
@@ -216,6 +221,7 @@ export function computeMultiSeasonElo(
   const ordered = [...seasons].sort((a, b) => a.season - b.season);
   let result: LeagueEloResult | null = null;
   let previous: SeasonInput | null = null;
+  const seasonTimelines: NonNullable<LeagueEloResult["seasonTimelines"]> = [];
   for (const season of ordered) {
     let start;
     if (result && previous) {
@@ -232,7 +238,8 @@ export function computeMultiSeasonElo(
       start = { teamRatings, leagueAdjustments: result.leagueAdjustments };
     }
     result = computeLeagueElo(season.matches, season.teamLeague, leagueOffsets, opts, start);
+    seasonTimelines.push({ season: season.season, timeline: result.timeline });
     previous = season;
   }
-  return result!;
+  return { ...result!, seasonTimelines };
 }
