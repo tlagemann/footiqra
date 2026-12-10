@@ -77,7 +77,7 @@ function withHomeLeague(
 }
 
 export async function HomeView({ locale }: { locale: Locale }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const p = paths(locale);
   const ranking = await getPowerRanking();
   const top = ranking.status === "ok" ? ranking.data.rows.slice(0, 3) : [];
@@ -88,7 +88,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
   const bigGames = withHomeLeague(
     biggestMatches(week, BIG_GAMES),
     week,
-    locale === "de" ? "bundesliga" : null,
+    locale === "de" ? "bundesliga" : locale === "es" ? "la-liga" : null,
   ).sort((a, b) => Date.parse(a.utcDate) - Date.parse(b.utcDate));
   const projections = (
     await Promise.all(
@@ -105,11 +105,18 @@ export async function HomeView({ locale }: { locale: Locale }) {
       <JsonLd data={organizationJsonLd()} />
       <section className="grid items-center gap-10 lg:grid-cols-[1.15fr_1fr]">
         <div>
-          <Eyebrow>{t("Every top club. One ranking.", "Alle Topklubs. Ein Ranking.")}</Eyebrow>
+          <Eyebrow>
+            {t(
+              "Every top club. One ranking.",
+              "Alle Topklubs. Ein Ranking.",
+              "Todos los grandes clubes. Un solo ranking.",
+            )}
+          </Eyebrow>
           <h1 className="mt-5 font-display text-[2.6rem] leading-[0.98] font-extrabold tracking-[-0.045em] sm:text-6xl">
             {t(
               "Power ranking of Europe's top football leagues",
               "Power-Ranking der Topligen Europas",
+              "Power ranking de las mejores ligas de fútbol de Europa",
             )}
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted">
@@ -117,12 +124,15 @@ export async function HomeView({ locale }: { locale: Locale }) {
             {t(
               "Updated several times a day from real match results.",
               "Mehrmals täglich aus echten Spielergebnissen aktualisiert.",
+              "Se actualiza varias veces al día con resultados reales.",
             )}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink href="#ranking-section">{t("See the ranking", "Zum Ranking")}</ButtonLink>
+            <ButtonLink href="#ranking-section">
+              {t("See the ranking", "Zum Ranking", "Ver el ranking")}
+            </ButtonLink>
             <ButtonLink href={p.methodology} variant="secondary">
-              {t("How it works", "So funktioniert es")}
+              {t("How it works", "So funktioniert es", "Cómo funciona")}
             </ButtonLink>
           </div>
         </div>
@@ -130,7 +140,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
         {top.length > 0 && (
           <div className="rounded-[2rem] bg-surface p-3 sm:p-4">
             <p className="px-3 pt-2 pb-3 text-sm font-semibold text-muted">
-              {t("Top 3 right now", "Aktuelle Top 3")}
+              {t("Top 3 right now", "Aktuelle Top 3", "Top 3 ahora mismo")}
             </p>
             <ol className="space-y-2">
               {top.map((row) => (
@@ -170,8 +180,8 @@ export async function HomeView({ locale }: { locale: Locale }) {
               title="Power Ranking"
               aside={
                 <span className="text-sm text-muted">
-                  {ranking.data.rows.length} {t("teams", "Vereine")} · {LEAGUES.length}{" "}
-                  {t("leagues", "Ligen")}
+                  {ranking.data.rows.length} {t("teams", "Vereine", "equipos")} · {LEAGUES.length}{" "}
+                  {t("leagues", "Ligen", "ligas")}
                 </span>
               }
             />
@@ -185,6 +195,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
               caption={t(
                 "Footiqra power ranking of all teams in the covered leagues",
                 "Footiqra Power-Ranking aller Vereine der abgedeckten Ligen",
+                "Power ranking de Footiqra de todos los equipos de las ligas analizadas",
               )}
               changes={rankChanges.size > 0 ? rankChanges : undefined}
               locale={locale}
@@ -195,10 +206,14 @@ export async function HomeView({ locale }: { locale: Locale }) {
             <section aria-labelledby="big-games">
               <SectionHeading
                 id="big-games"
-                title={t("Biggest games this week", "Topspiele der Woche")}
+                title={t(
+                  "Biggest games this week",
+                  "Topspiele der Woche",
+                  "Los partidos más grandes de la semana",
+                )}
                 aside={
                   <Link href={p.predictions} className="text-sm text-muted hover:text-foreground">
-                    {t("All predictions", "Alle Prognosen")}
+                    {t("All predictions", "Alle Prognosen", "Todos los pronósticos")}
                   </Link>
                 }
               />
@@ -210,10 +225,11 @@ export async function HomeView({ locale }: { locale: Locale }) {
             <section aria-labelledby="title-race">
               <SectionHeading
                 id="title-race"
-                title={t("Who wins the league?", "Wer wird Meister?")}
+                title={t("Who wins the league?", "Wer wird Meister?", "¿Quién gana la liga?")}
                 aside={
                   <span className="text-sm text-muted">
-                    {fmtInt(locale, 10000)} {t("simulated seasons", "simulierte Saisons")}
+                    {fmtInt(locale, 10000)}{" "}
+                    {t("simulated seasons", "simulierte Saisons", "temporadas simuladas")}
                   </span>
                 }
               />
@@ -221,6 +237,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
                 {t(
                   "Title favourites from the simulated final tables. Click a league for the full prediction with expected points and relegation risk.",
                   "Titelfavoriten aus den simulierten Abschlusstabellen. Ein Klick auf eine Liga zeigt die ganze Prognose mit erwarteten Punkten und Abstiegsrisiko.",
+                  "Favoritos al título según las clasificaciones finales simuladas. Haz clic en una liga para ver el pronóstico completo con puntos esperados y riesgo de descenso.",
                 )}
               </p>
               <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -251,10 +268,14 @@ export async function HomeView({ locale }: { locale: Locale }) {
                     className="flex h-full min-h-32 flex-col justify-between gap-5 rounded-3xl bg-foreground p-5 text-inverse transition hover:opacity-90"
                   >
                     <span className="text-sm font-semibold opacity-70">
-                      {t("All leagues", "Alle Ligen")}
+                      {t("All leagues", "Alle Ligen", "Todas las ligas")}
                     </span>
                     <span className="font-display text-xl font-extrabold tracking-[-0.02em]">
-                      {t("Tables, ranking and predictions", "Tabellen, Ranking und Prognosen")}
+                      {t(
+                        "Tables, ranking and predictions",
+                        "Tabellen, Ranking und Prognosen",
+                        "Clasificaciones, ranking y pronósticos",
+                      )}
                     </span>
                   </Link>
                 </li>
@@ -266,10 +287,19 @@ export async function HomeView({ locale }: { locale: Locale }) {
             <section aria-labelledby="scorer-power">
               <SectionHeading
                 id="scorer-power"
-                title={t("Europe's best scorers", "Europas beste Torjäger")}
+                title={t(
+                  "Europe's best scorers",
+                  "Europas beste Torjäger",
+                  "Los mejores goleadores de Europa",
+                )}
                 aside={
                   <Link href={p.scorerIndex} className="text-sm text-muted hover:text-foreground">
-                    {t("Scorer power ranking", "Torjäger-Power-Ranking")} <span aria-hidden>→</span>
+                    {t(
+                      "Scorer power ranking",
+                      "Torjäger-Power-Ranking",
+                      "Power ranking de goleadores",
+                    )}{" "}
+                    <span aria-hidden>→</span>
                   </Link>
                 }
               />
@@ -291,7 +321,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
                             {s.name}
                           </span>
                           <span className="block text-sm text-muted">
-                            {s.goals} {t("goals", "Tore")} · {s.team.name}
+                            {s.goals} {t("goals", "Tore", "goles")} · {s.team.name}
                           </span>
                         </span>
                       </span>
@@ -306,13 +336,13 @@ export async function HomeView({ locale }: { locale: Locale }) {
             <section aria-labelledby="table-vs-strength">
               <SectionHeading
                 id="table-vs-strength"
-                title={t("Table vs. strength", "Tabelle vs. Stärke")}
+                title={t("Table vs. strength", "Tabelle vs. Stärke", "Tabla vs. fuerza")}
                 aside={
                   <Link
                     href={p.tableVsStrength}
                     className="text-sm text-muted hover:text-foreground"
                   >
-                    {t("All leagues", "Alle Ligen")}
+                    {t("All leagues", "Alle Ligen", "Todas las ligas")}
                   </Link>
                 }
               />
@@ -320,6 +350,7 @@ export async function HomeView({ locale }: { locale: Locale }) {
                 {t(
                   "Clubs whose league position differs most from their power rating.",
                   "Vereine, deren Tabellenplatz am stärksten von ihrem Power-Rating abweicht.",
+                  "Clubes cuya posición en la liga se aleja más de su rating.",
                 )}
               </p>
               <PerformanceCards
@@ -333,11 +364,16 @@ export async function HomeView({ locale }: { locale: Locale }) {
           )}
 
           <section aria-labelledby="league-strength">
-            <SectionHeading id="league-strength" title={t("League strength", "Ligastärke")} />
+            <SectionHeading
+              id="league-strength"
+              title={t("League strength", "Ligastärke", "Fuerza de las ligas")}
+            />
             <p className="-mt-2 mb-5 max-w-2xl text-muted">
-              {locale === "de"
-                ? `Ratingpunkte, die jeder Verein einer Liga zusätzlich erhält. Der Wert startete 2024/25 bei den UEFA-Koeffizienten und verändert sich seitdem mit Spielen zwischen Vereinen verschiedener Ligen im Europapokal (bisher ${ranking.data.crossLeagueMatches} Spiele in dieser Saison).`
-                : `Rating points added to every team of a league. It started from the UEFA coefficients in 2024/25 and has moved since with results between clubs of different leagues in Europe (${ranking.data.crossLeagueMatches} matches so far this season).`}
+              {t(
+                `Rating points added to every team of a league. It started from the UEFA coefficients in 2024/25 and has moved since with results between clubs of different leagues in Europe (${ranking.data.crossLeagueMatches} matches so far this season).`,
+                `Ratingpunkte, die jeder Verein einer Liga zusätzlich erhält. Der Wert startete 2024/25 bei den UEFA-Koeffizienten und verändert sich seitdem mit Spielen zwischen Vereinen verschiedener Ligen im Europapokal (bisher ${ranking.data.crossLeagueMatches} Spiele in dieser Saison).`,
+                `Puntos de rating que se suman a cada equipo de una liga. El valor partió de los coeficientes UEFA en 2024/25 y desde entonces cambia con los partidos europeos entre clubes de distintas ligas (${ranking.data.crossLeagueMatches} partidos esta temporada).`,
+              )}
             </p>
             <LeagueStrength leagues={ranking.data.leagues} locale={locale} />
           </section>

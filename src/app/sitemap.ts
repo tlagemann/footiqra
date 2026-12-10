@@ -3,7 +3,7 @@ import { getBlogPosts, getBlogTranslation } from "@/blog/posts";
 import { LEAGUES } from "@/config/leagues";
 import { getSiteUrl } from "@/config/site";
 import { getAllTeamSlugs, getLastUpdated, getMatchSitemapEntries, getUefaRanking } from "@/data";
-import { paths, type Locale } from "@/i18n";
+import { paths, spanishPath, type Locale } from "@/i18n";
 
 export const dynamic = "force-static";
 
@@ -71,13 +71,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     pages.push({ page: (l: Locale) => paths(l).blog, lastModified: newest });
   }
   const shared = pages.flatMap(({ page, lastModified }) => {
-    const languages = {
+    // The few pages with a Spanish test version list it as a third language.
+    const es = spanishPath(page("en"));
+    const urls: Partial<Record<Locale, string>> = {
       en: `${base}${page("en")}`,
       de: `${base}${page("de")}`,
-      "x-default": `${base}${page("en")}`,
+      ...(es ? { es: `${base}${es}` } : {}),
     };
-    return (["en", "de"] as const).map((l) => ({
-      url: `${base}${page(l)}`,
+    const languages = { ...urls, "x-default": urls.en! };
+    return Object.values(urls).map((url) => ({
+      url,
       ...(lastModified ? { lastModified } : {}),
       alternates: { languages },
     }));

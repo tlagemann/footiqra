@@ -44,7 +44,7 @@ function consentDecided(): boolean {
 
 export function InstagramPrompt({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
 
   useEffect(() => {
     const state = readState();
@@ -86,14 +86,18 @@ export function InstagramPrompt({ locale }: { locale: Locale }) {
 
   return (
     <aside
-      aria-label={t("Follow Footiqra on Instagram", "Footiqra auf Instagram folgen")}
+      aria-label={t(
+        "Follow Footiqra on Instagram",
+        "Footiqra auf Instagram folgen",
+        "Sigue a Footiqra en Instagram",
+      )}
       className="fixed inset-x-3 bottom-3 z-40 mx-auto max-w-sm rounded-3xl border border-line bg-background p-5 shadow-xl motion-safe:animate-[ig-in_.35s_ease-out] sm:inset-x-auto sm:right-5 sm:bottom-5"
     >
       <style>{`@keyframes ig-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}`}</style>
       <button
         type="button"
         onClick={close}
-        aria-label={t("Close", "Schließen")}
+        aria-label={t("Close", "Schließen", "Cerrar")}
         className="absolute top-3 right-3 flex h-8 w-8 items-center justify-center rounded-full text-muted hover:bg-surface hover:text-foreground"
       >
         <svg
@@ -127,12 +131,17 @@ export function InstagramPrompt({ locale }: { locale: Locale }) {
         </span>
         <div>
           <p className="font-display text-lg leading-tight font-extrabold tracking-[-0.02em]">
-            {t("Follow Footiqra on Instagram", "Folge Footiqra auf Instagram")}
+            {t(
+              "Follow Footiqra on Instagram",
+              "Folge Footiqra auf Instagram",
+              "Sigue a Footiqra en Instagram",
+            )}
           </p>
           <p className="mt-1 text-sm text-muted">
             {t(
               "Top matches, rankings and forecasts every week, so you never miss a thing.",
               "Topspiele, Rankings und Prognosen jede Woche, damit du nichts verpasst.",
+              "Partidos destacados, rankings y pronósticos cada semana, para que no te pierdas nada.",
             )}
           </p>
         </div>
@@ -144,7 +153,7 @@ export function InstagramPrompt({ locale }: { locale: Locale }) {
         onClick={follow}
         className="mt-4 flex w-full items-center justify-center rounded-full bg-foreground px-5 py-2.5 text-sm font-semibold text-inverse transition hover:opacity-90"
       >
-        {t("Follow @footiqra", "@footiqra folgen")}
+        {t("Follow @footiqra", "@footiqra folgen", "Seguir a @footiqra")}
       </a>
     </aside>
   );

@@ -15,7 +15,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-[4.5rem]">
         <Link
           href={paths(locale).home}
-          aria-label={tr(locale, "Footiqra home", "Footiqra Startseite")}
+          aria-label={tr(locale, "Footiqra home", "Footiqra Startseite", "Inicio de Footiqra")}
           className="text-foreground"
         >
           <Logo />
@@ -35,16 +35,16 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const p = paths(locale);
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const links: [string, string][] = [
-    [p.leagues, t("Leagues", "Ligen")],
+    [p.leagues, t("Leagues", "Ligen", "Ligas")],
     [p.championsLeague, "Champions League"],
-    [p.predictions, t("Predictions", "Prognosen")],
-    [p.tableVsStrength, t("Table vs. strength", "Tabelle vs. Stärke")],
+    [p.predictions, t("Predictions", "Prognosen", "Pronósticos")],
+    [p.tableVsStrength, t("Table vs. strength", "Tabelle vs. Stärke", "Tabla vs. fuerza")],
     ...(hasBlogPosts() ? ([[p.blog, "Blog"]] as [string, string][]) : []),
-    [p.methodology, t("Methodology", "Methodik")],
-    [p.legal, t("Legal notice", "Impressum")],
-    [p.privacy, t("Privacy", "Datenschutz")],
+    [p.methodology, t("Methodology", "Methodik", "Metodología")],
+    [p.legal, t("Legal notice", "Impressum", "Aviso legal")],
+    [p.privacy, t("Privacy", "Datenschutz", "Privacidad")],
   ];
   // Every page links to every calculator, so search engines find them from anywhere on the site.
   const calculators: [string, string][] = [
@@ -60,15 +60,16 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             {t(
               "Independent, data-driven power rankings for Europe's top football leagues. Not affiliated with any league or club. Club names and crests belong to their owners.",
               "Unabhängiges, datenbasiertes Power-Ranking der Top-Fußballligen Europas. Keine Verbindung zu Ligen oder Vereinen. Vereinsnamen und Wappen gehören den jeweiligen Rechteinhabern.",
+              "Power ranking independiente y basado en datos de las mejores ligas de fútbol de Europa. Sin relación con ninguna liga ni club. Los nombres y escudos de los clubes pertenecen a sus propietarios.",
             )}
           </p>
-          <p className="text-sm text-muted">{t("Data", "Daten")}: football-data.org</p>
+          <p className="text-sm text-muted">{t("Data", "Daten", "Datos")}: football-data.org</p>
           <p className="text-sm text-muted">
-            {t("A project by", "Ein Projekt von")}{" "}
+            {t("A project by", "Ein Projekt von", "Un proyecto de")}{" "}
             <a href={OWNER.url} className="underline underline-offset-4 hover:text-foreground">
               {OWNER.name}
             </a>{" "}
-            {t("and", "und")}{" "}
+            {t("and", "und", "y")}{" "}
             <a
               href={OWNER.business.url}
               className="underline underline-offset-4 hover:text-foreground"
@@ -95,13 +96,13 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               <circle cx="12" cy="12" r="4" />
               <circle cx="17.3" cy="6.7" r="0.6" fill="currentColor" />
             </svg>
-            {t("Follow on Instagram", "Auf Instagram folgen")}
+            {t("Follow on Instagram", "Auf Instagram folgen", "Seguir en Instagram")}
           </a>
         </div>
         <nav aria-labelledby="footer-calculators" className="text-sm">
           <p id="footer-calculators" className="mb-3 font-semibold">
             <Link href={p.tableCalculator} className="hover:underline">
-              {t("Table calculator", "Tabellenrechner")}
+              {t("Table calculator", "Tabellenrechner", "Calculadora de clasificación")}
             </Link>
           </p>
           <ul className="space-y-2">

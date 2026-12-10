@@ -33,7 +33,7 @@ function GapRow({
   previous?: HistoryReference;
   locale: Locale;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const positive = gap.gap > 0;
   const delta = change(gap, previous);
   return (
@@ -50,27 +50,29 @@ function GapRow({
             </span>
             {delta === "new" && (
               <span className="shrink-0 rounded-full bg-brand/15 px-2 py-0.5 text-[11px] font-bold tracking-wide text-brand-ink uppercase">
-                {t("New", "Neu")}
+                {t("New", "Neu", "Ahora")}
               </span>
             )}
           </span>
           <span className="block truncate text-sm text-muted">
-            {locale === "de"
-              ? `${ordinal(locale, gap.tablePosition)} Tabelle · ${ordinal(locale, gap.strengthPosition)} nach Stärke`
-              : `${ordinal(locale, gap.tablePosition)} in table · ${ordinal(locale, gap.strengthPosition)} by strength`}
+            {t(
+              `${ordinal(locale, gap.tablePosition)} in table · ${ordinal(locale, gap.strengthPosition)} by strength`,
+              `${ordinal(locale, gap.tablePosition)} Tabelle · ${ordinal(locale, gap.strengthPosition)} nach Stärke`,
+              `${ordinal(locale, gap.tablePosition)} en la tabla · ${ordinal(locale, gap.strengthPosition)} por fuerza`,
+            )}
             {showLeague && ` · ${getLeagueBySlug(gap.leagueSlug)?.name ?? ""}`}
-            {typeof delta === "number" && ` · ${t("was", "vorher")} ${signed(delta)}`}
+            {typeof delta === "number" && ` · ${t("was", "vorher", "antes")} ${signed(delta)}`}
           </span>
         </span>
         <span
           className={`tabular shrink-0 rounded-full px-3 py-1 font-display text-sm font-extrabold ${
             positive ? "bg-positive/12 text-positive" : "bg-negative/12 text-negative"
           }`}
-          title={
-            locale === "de"
-              ? `${Math.abs(gap.gap)} Plätze ${positive ? "besser" : "schlechter"} in der Tabelle als nach Stärke`
-              : `${Math.abs(gap.gap)} places ${positive ? "higher" : "lower"} in the table than by strength`
-          }
+          title={t(
+            `${Math.abs(gap.gap)} places ${positive ? "higher" : "lower"} in the table than by strength`,
+            `${Math.abs(gap.gap)} Plätze ${positive ? "besser" : "schlechter"} in der Tabelle als nach Stärke`,
+            `${Math.abs(gap.gap)} puestos ${positive ? "más arriba" : "más abajo"} en la tabla que por fuerza`,
+          )}
         >
           {signed(gap.gap)}
         </span>
@@ -136,7 +138,7 @@ export function PerformanceCards({
   previous?: HistoryReference;
   locale?: Locale;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const dateLabel = previous
     ? fmtDate(locale, `${previous.date}T00:00:00Z`, { day: "numeric", month: "short" })
     : null;
@@ -144,31 +146,35 @@ export function PerformanceCards({
     <div>
       <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
         <Column
-          title={t("Overperformers", "Überflieger")}
+          title={t("Overperformers", "Überflieger", "Por encima de lo esperado")}
           subtitle={t(
             "Higher in the table than their rating suggests",
             "Höher in der Tabelle, als ihr Rating erwarten lässt",
+            "Más arriba en la tabla de lo que indica su rating",
           )}
           gaps={over}
           showLeague={showLeague}
           empty={t(
             "No club is clearly above its strength right now.",
             "Aktuell steht kein Verein deutlich über seiner Stärke.",
+            "Ahora mismo ningún club está claramente por encima de su fuerza.",
           )}
           locale={locale}
           previous={previous}
         />
         <Column
-          title={t("Underperformers", "Unter Wert")}
+          title={t("Underperformers", "Unter Wert", "Por debajo de lo esperado")}
           subtitle={t(
             "Lower in the table than their rating suggests",
             "Tiefer in der Tabelle, als ihr Rating erwarten lässt",
+            "Más abajo en la tabla de lo que indica su rating",
           )}
           gaps={under}
           showLeague={showLeague}
           empty={t(
             "No club is clearly below its strength right now.",
             "Aktuell steht kein Verein deutlich unter seiner Stärke.",
+            "Ahora mismo ningún club está claramente por debajo de su fuerza.",
           )}
           locale={locale}
           previous={previous}
@@ -176,9 +182,11 @@ export function PerformanceCards({
       </div>
       {dateLabel && (
         <p className="mt-3 text-sm text-muted">
-          {locale === "de"
-            ? `„Neu“ und „vorher“ beziehen sich auf den ${dateLabel}.`
-            : `“New” and “was” compare with ${dateLabel}.`}
+          {t(
+            `“New” and “was” compare with ${dateLabel}.`,
+            `„Neu“ und „vorher“ beziehen sich auf den ${dateLabel}.`,
+            `“Ahora” y “antes” se comparan con el ${dateLabel}.`,
+          )}
         </p>
       )}
     </div>

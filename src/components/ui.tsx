@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n";
+import { tr, type Locale } from "@/i18n";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { FormResult } from "@/data/repository";
@@ -117,11 +117,13 @@ const FORM_STYLE: Record<FormResult, string> = {
 const FORM_LABEL: Record<Locale, Record<FormResult, string>> = {
   en: { W: "win", D: "draw", L: "loss" },
   de: { W: "Sieg", D: "Unentschieden", L: "Niederlage" },
+  es: { W: "victoria", D: "empate", L: "derrota" },
 };
-/** Letters shown in the squares: W/D/L in English, S/U/N in German. */
+/** Letters shown in the squares: W/D/L in English, S/U/N in German, V/E/D in Spanish. */
 export const FORM_LETTER: Record<Locale, Record<FormResult, string>> = {
   en: { W: "W", D: "D", L: "L" },
   de: { W: "S", D: "U", L: "N" },
+  es: { W: "V", D: "E", L: "D" },
 };
 
 /** Last results as small coloured squares, oldest first. */
@@ -131,11 +133,12 @@ export function FormGuide({ form, locale = "en" }: { form: FormResult[]; locale?
   return (
     <span
       className="inline-flex gap-1"
-      aria-label={
-        locale === "de"
-          ? `Letzte ${form.length} Ergebnisse: ${labels}`
-          : `Last ${form.length} results: ${labels}`
-      }
+      aria-label={tr(
+        locale,
+        `Last ${form.length} results: ${labels}`,
+        `Letzte ${form.length} Ergebnisse: ${labels}`,
+        `Últimos ${form.length} resultados: ${labels}`,
+      )}
     >
       {form.map((r, i) => (
         <span

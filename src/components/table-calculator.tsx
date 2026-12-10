@@ -53,7 +53,7 @@ export function TableCalculator({
   /** Replaces the default note on tie-breakers below the table. */
   tieNote?: string;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const p = paths(locale);
   const [entries, setEntries] = useState<Entries>({});
   const [view, setView] = useState<"fixtures" | "table">("fixtures");
@@ -152,7 +152,11 @@ export function TableCalculator({
     <div className="overflow-hidden rounded-3xl bg-surface">
       <table className="w-full text-[15px]">
         <caption className="sr-only">
-          {t("Table after your results", "Tabelle nach deinen Ergebnissen")}
+          {t(
+            "Table after your results",
+            "Tabelle nach deinen Ergebnissen",
+            "Clasificación con tus resultados",
+          )}
         </caption>
         <thead>
           <tr className="text-xs font-medium text-muted">
@@ -160,22 +164,22 @@ export function TableCalculator({
               #
             </th>
             <th scope="col" className="py-3 pr-2 text-left font-medium">
-              {t("Club", "Verein")}
+              {t("Club", "Verein", "Club")}
             </th>
             <th scope="col" className="px-1.5 py-3 text-right font-medium">
-              {t("P", "Sp")}
+              {t("P", "Sp", "PJ")}
             </th>
             <th scope="col" className="hidden px-1.5 py-3 text-right font-medium sm:table-cell">
-              {t("W-D-L", "S-U-N")}
+              {t("W-D-L", "S-U-N", "G-E-P")}
             </th>
             <th scope="col" className="hidden px-1.5 py-3 text-right font-medium sm:table-cell">
-              {t("Goals", "Tore")}
+              {t("Goals", "Tore", "Goles")}
             </th>
             <th scope="col" className="px-1.5 py-3 text-right font-medium">
-              {t("GD", "Diff")}
+              {t("GD", "Diff", "DG")}
             </th>
             <th scope="col" className="py-3 pr-4 pl-1.5 text-right font-medium">
-              {t("Pts", "Pkt")}
+              {t("Pts", "Pkt", "Pts")}
             </th>
           </tr>
         </thead>
@@ -197,8 +201,8 @@ export function TableCalculator({
                     className={`ml-1 text-[11px] font-semibold ${r.change > 0 ? "text-positive" : "text-negative"}`}
                     aria-label={
                       r.change > 0
-                        ? t(`up ${r.change}`, `${r.change} hoch`)
-                        : t(`down ${-r.change}`, `${-r.change} runter`)
+                        ? t(`up ${r.change}`, `${r.change} hoch`, `sube ${r.change}`)
+                        : t(`down ${-r.change}`, `${-r.change} runter`, `baja ${-r.change}`)
                     }
                   >
                     {r.change > 0 ? "▲" : "▼"}
@@ -242,10 +246,10 @@ export function TableCalculator({
           className={`${btn} bg-surface hover:bg-surface-strong`}
         >
           {shared === "copied"
-            ? t("Link copied", "Link kopiert")
+            ? t("Link copied", "Link kopiert", "Enlace copiado")
             : shared === "failed"
-              ? t("Copy failed", "Kopieren fehlgeschlagen")
-              : t("Share link", "Link teilen")}
+              ? t("Copy failed", "Kopieren fehlgeschlagen", "No se pudo copiar")
+              : t("Share link", "Link teilen", "Compartir enlace")}
         </button>
         <button
           type="button"
@@ -253,12 +257,13 @@ export function TableCalculator({
           disabled={done === 0}
           className={`${btn} bg-surface hover:bg-surface-strong`}
         >
-          {t("Reset all", "Alles zurücksetzen")}
+          {t("Reset all", "Alles zurücksetzen", "Borrar todo")}
         </button>
         <span className="tabular ml-auto text-sm text-muted" aria-live="polite">
           {t(
             `${done} of ${fixtures.length} matches entered`,
             `${done} von ${fixtures.length} Spielen eingetragen`,
+            `${done} de ${fixtures.length} partidos introducidos`,
           )}
         </span>
       </div>
@@ -267,7 +272,7 @@ export function TableCalculator({
       <div className="sticky top-16 z-10 -mx-4 mb-4 bg-background/95 px-4 py-2 backdrop-blur lg:hidden">
         <div
           role="group"
-          aria-label={t("View", "Ansicht")}
+          aria-label={t("View", "Ansicht", "Vista")}
           className="flex rounded-full bg-surface p-1 text-sm font-semibold"
         >
           {(["fixtures", "table"] as const).map((v) => (
@@ -286,7 +291,9 @@ export function TableCalculator({
                 view === v ? "bg-foreground text-inverse" : "text-muted"
               }`}
             >
-              {v === "fixtures" ? t("Results", "Ergebnisse") : t("Table", "Tabelle")}
+              {v === "fixtures"
+                ? t("Results", "Ergebnisse", "Resultados")
+                : t("Table", "Tabelle", "Clasificación")}
             </button>
           ))}
         </div>
@@ -304,8 +311,8 @@ export function TableCalculator({
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4">
                   <span className="font-display text-lg font-extrabold tracking-[-0.02em]">
                     {md === null
-                      ? t("Other matches", "Weitere Spiele")
-                      : t(`Matchday ${md}`, `${md}. Spieltag`)}
+                      ? t("Other matches", "Weitere Spiele", "Otros partidos")
+                      : t(`Matchday ${md}`, `${md}. Spieltag`, `Jornada ${md}`)}
                   </span>
                   <span className="flex items-center gap-3">
                     <span className="tabular text-sm text-muted">
@@ -327,7 +334,7 @@ export function TableCalculator({
                         onClick={() => clear(list)}
                         className="rounded-full bg-background px-3 py-1.5 text-xs font-semibold text-muted hover:bg-surface-strong"
                       >
-                        {t("Clear matchday", "Spieltag leeren")}
+                        {t("Clear matchday", "Spieltag leeren", "Borrar jornada")}
                       </button>
                     </div>
                   )}
@@ -351,6 +358,7 @@ export function TableCalculator({
                           aria-label={t(
                             `Goals ${side === "home" ? h.name : a.name} vs ${side === "home" ? a.name : h.name}`,
                             `Tore ${side === "home" ? h.name : a.name} gegen ${side === "home" ? a.name : h.name}`,
+                            `Goles ${side === "home" ? h.name : a.name} vs ${side === "home" ? a.name : h.name}`,
                           )}
                           placeholder="·"
                           className="tabular h-10 w-10 rounded-xl border border-line bg-background text-center font-display text-lg font-extrabold outline-none placeholder:text-muted focus:border-foreground"
@@ -361,14 +369,16 @@ export function TableCalculator({
                           <div className="mb-1.5 flex items-center gap-2 text-xs text-muted">
                             <span>{day.format(new Date(f.utcDate))}</span>
                             {f.status === "POSTPONED" && (
-                              <span className="font-semibold">{t("postponed", "verlegt")}</span>
+                              <span className="font-semibold">
+                                {t("postponed", "verlegt", "aplazado")}
+                              </span>
                             )}
                             {f.slug && (
                               <Link
                                 href={p.match(f.slug)}
                                 className="hover:text-foreground hover:underline"
                               >
-                                {t("Preview", "Vorschau")}
+                                {t("Preview", "Vorschau", "Previa")}
                               </Link>
                             )}
                           </div>
@@ -414,6 +424,7 @@ export function TableCalculator({
               t(
                 "▲▼: places compared with the current table. Ties are split by goal difference, then goals scored; head-to-head rules are not applied.",
                 "▲▼: Plätze im Vergleich zur aktuellen Tabelle. Bei Punktgleichheit entscheiden Tordifferenz, dann erzielte Tore; der direkte Vergleich wird nicht angewendet.",
+                "▲▼: puestos respecto a la clasificación actual. Los empates se deshacen por diferencia de goles y después por goles a favor; no se aplican las reglas de enfrentamientos directos.",
               )}
           </p>
         </div>

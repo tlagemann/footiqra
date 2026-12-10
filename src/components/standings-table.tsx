@@ -28,7 +28,7 @@ export function StandingsTable({
   zone?: (position: number) => "direct" | "playoff" | null;
   locale?: Locale;
 }) {
-  const t = (en: string, de: string) => tr(locale, en, de);
+  const t = (en: string, de: string, es?: string) => tr(locale, en, de, es);
   const num = "tabular px-2 py-3 text-right sm:px-3";
   return (
     <div className="overflow-x-auto rounded-3xl bg-surface">
@@ -40,34 +40,37 @@ export function StandingsTable({
               #
             </th>
             <th scope="col" className="py-4 text-left font-medium">
-              {t("Team", "Verein")}
+              {t("Team", "Verein", "Equipo")}
             </th>
             <th scope="col" className="px-2 py-4 text-right font-medium sm:px-3">
-              <abbr title={t("Played", "Spiele")} className="no-underline">
-                {t("P", "Sp.")}
+              <abbr title={t("Played", "Spiele", "Jugados")} className="no-underline">
+                {t("P", "Sp.", "PJ")}
               </abbr>
             </th>
             <th scope="col" className="hidden px-3 py-4 text-right font-medium sm:table-cell">
-              <abbr title={t("Won", "Siege")} className="no-underline">
-                {t("W", "S")}
+              <abbr title={t("Won", "Siege", "Ganados")} className="no-underline">
+                {t("W", "S", "G")}
               </abbr>
             </th>
             <th scope="col" className="hidden px-3 py-4 text-right font-medium sm:table-cell">
-              <abbr title={t("Drawn", "Unentschieden")} className="no-underline">
-                {t("D", "U")}
+              <abbr title={t("Drawn", "Unentschieden", "Empatados")} className="no-underline">
+                {t("D", "U", "E")}
               </abbr>
             </th>
             <th scope="col" className="hidden px-3 py-4 text-right font-medium sm:table-cell">
-              <abbr title={t("Lost", "Niederlagen")} className="no-underline">
-                {t("L", "N")}
+              <abbr title={t("Lost", "Niederlagen", "Perdidos")} className="no-underline">
+                {t("L", "N", "P")}
               </abbr>
             </th>
             <th scope="col" className="hidden px-3 py-4 text-right font-medium md:table-cell">
-              {t("Goals", "Tore")}
+              {t("Goals", "Tore", "Goles")}
             </th>
             <th scope="col" className="px-2 py-4 text-right font-medium sm:px-3">
-              <abbr title={t("Goal difference", "Tordifferenz")} className="no-underline">
-                {t("GD", "Diff.")}
+              <abbr
+                title={t("Goal difference", "Tordifferenz", "Diferencia de goles")}
+                className="no-underline"
+              >
+                {t("GD", "Diff.", "DG")}
               </abbr>
             </th>
             <th scope="col" className="hidden py-4 pl-4 text-left font-medium lg:table-cell">
@@ -79,12 +82,13 @@ export function StandingsTable({
               title={t(
                 "Position in the Footiqra power ranking across all leagues",
                 "Platz im Footiqra Power-Ranking über alle Ligen",
+                "Posición en el power ranking de Footiqra entre todas las ligas",
               )}
             >
               Power #
             </th>
             <th scope="col" className="py-4 pr-5 pl-2 text-right font-medium sm:pr-7">
-              {t("Pts", "Pkt.")}
+              {t("Pts", "Pkt.", "Pts")}
             </th>
           </tr>
         </thead>

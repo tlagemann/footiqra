@@ -1,5 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { counterpart, fmtChance, fmtInt, ordinal, paths, signed } from "./index";
+import {
+  counterpart,
+  fmtChance,
+  fmtInt,
+  fromSpanishPath,
+  ordinal,
+  paths,
+  signed,
+  spanishPath,
+  tr,
+} from "./index";
 
 describe("paths", () => {
   it("builds English paths at the root and German paths under /de/", () => {
@@ -59,5 +69,49 @@ describe("formatting", () => {
     expect(signed(4.4)).toBe("+4");
     expect(signed(-2.6)).toBe("−3");
     expect(signed(16.94, 1, "de")).toBe("+16,9");
+  });
+});
+
+describe("Spanish test pages", () => {
+  it("maps the Spanish pages and nothing else", () => {
+    expect(spanishPath("/")).toBe("/es/");
+    expect(spanishPath("/leagues/la-liga/")).toBe("/es/ligas/la-liga/");
+    expect(spanishPath("/leagues/la-liga/predictions/")).toBe("/es/ligas/la-liga/pronosticos/");
+    expect(spanishPath("/leagues/la-liga/table-calculator/")).toBe(
+      "/es/ligas/la-liga/calculadora/",
+    );
+    expect(spanishPath("/champions-league/table-calculator/")).toBe(
+      "/es/champions-league/calculadora/",
+    );
+    expect(spanishPath("/leagues/serie-a/")).toBeNull();
+    expect(spanishPath("/teams/fc-barcelona/")).toBeNull();
+    expect(fromSpanishPath("/es/ligas/la-liga/calculadora/")).toBe(
+      "/leagues/la-liga/table-calculator/",
+    );
+  });
+
+  it("links Spanish pages to English ones where no Spanish page exists", () => {
+    const p = paths("es");
+    expect(p.home).toBe("/es/");
+    expect(p.league("la-liga")).toBe("/es/ligas/la-liga/");
+    expect(p.league("serie-a")).toBe("/leagues/serie-a/");
+    expect(p.team("fc-barcelona")).toBe("/teams/fc-barcelona/");
+  });
+
+  it("switches between all three languages", () => {
+    expect(counterpart("/es/ligas/la-liga/pronosticos/", "de")).toBe(
+      "/de/ligen/la-liga/prognosen/",
+    );
+    expect(counterpart("/es/ligas/la-liga/", "en")).toBe("/leagues/la-liga/");
+    expect(counterpart("/de/ligen/la-liga/tabellenrechner/", "es")).toBe(
+      "/es/ligas/la-liga/calculadora/",
+    );
+  });
+
+  it("uses the Spanish argument, else English", () => {
+    expect(tr("es", "Table", "Tabelle", "Clasificación")).toBe("Clasificación");
+    expect(tr("es", "Table", "Tabelle")).toBe("Table");
+    expect(ordinal("es", 3)).toBe("3.º");
+    expect(fmtChance("es", 0.356)).toBe("36 %");
   });
 });
