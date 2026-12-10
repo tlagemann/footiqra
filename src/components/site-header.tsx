@@ -1,4 +1,5 @@
 import { blogPostCounterparts, hasBlogPosts } from "@/blog/posts";
+import { LEAGUES } from "@/config/leagues";
 import { SOCIAL, OWNER } from "@/config/site";
 import { getUefaRanking } from "@/data";
 import Link from "next/link";
@@ -45,9 +46,14 @@ export function SiteFooter({ locale }: { locale: Locale }) {
     [p.legal, t("Legal notice", "Impressum")],
     [p.privacy, t("Privacy", "Datenschutz")],
   ];
+  // Every page links to every calculator, so search engines find them from anywhere on the site.
+  const calculators: [string, string][] = [
+    ...LEAGUES.map((l): [string, string] => [p.leagueCalculator(l.slug), l.name]),
+    [p.championsLeagueCalculator, "Champions League"],
+  ];
   return (
     <footer className="mt-24 bg-surface">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-[1fr_auto] sm:px-6">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-[1fr_auto_auto] sm:gap-12 sm:px-6">
         <div className="space-y-3">
           <Logo />
           <p className="max-w-md text-sm text-muted">
@@ -92,6 +98,22 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             {t("Follow on Instagram", "Auf Instagram folgen")}
           </a>
         </div>
+        <nav aria-labelledby="footer-calculators" className="text-sm">
+          <p id="footer-calculators" className="mb-3 font-semibold">
+            <Link href={p.tableCalculator} className="hover:underline">
+              {t("Table calculator", "Tabellenrechner")}
+            </Link>
+          </p>
+          <ul className="space-y-2">
+            {calculators.map(([href, label]) => (
+              <li key={href}>
+                <Link href={href} className="text-muted hover:text-foreground">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <ul className="space-y-2 text-sm">
           {links.map(([href, label]) => (
             <li key={href}>
