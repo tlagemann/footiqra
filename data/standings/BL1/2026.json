@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-11T05:53:57.425Z",
+  "fetchedUtc": "2026-12-11T23:30:07.209Z",
   "rows": [
     {
       "position": 1,
@@ -127,14 +127,14 @@
     {
       "position": 11,
       "teamId": 7,
-      "playedGames": 12,
+      "playedGames": 13,
       "won": 5,
       "draw": 1,
-      "lost": 6,
+      "lost": 7,
       "points": 16,
-      "goalsFor": 12,
-      "goalsAgainst": 25,
-      "goalDifference": -13
+      "goalsFor": 13,
+      "goalsAgainst": 28,
+      "goalDifference": -15
     },
     {
       "position": 12,
@@ -187,14 +187,14 @@
     {
       "position": 16,
       "teamId": 6,
-      "playedGames": 12,
-      "won": 1,
+      "playedGames": 13,
+      "won": 2,
       "draw": 4,
       "lost": 7,
-      "points": 7,
-      "goalsFor": 6,
-      "goalsAgainst": 20,
-      "goalDifference": -14
+      "points": 10,
+      "goalsFor": 9,
+      "goalsAgainst": 21,
+      "goalDifference": -12
     },
     {
       "position": 17,

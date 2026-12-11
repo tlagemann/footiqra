@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-11T05:54:46.933Z",
+  "fetchedUtc": "2026-12-11T23:31:10.032Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -146,7 +146,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2294,
@@ -164,7 +164,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 125010,
@@ -407,7 +407,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7848,
@@ -452,7 +452,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 180137,
@@ -470,7 +470,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 185105,
@@ -479,7 +479,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8412,
@@ -551,7 +551,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 98741,
@@ -632,7 +632,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3177,
@@ -722,7 +722,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 113175,
@@ -803,7 +803,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 32679,
@@ -839,7 +839,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 244751,
@@ -857,7 +857,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 220538,

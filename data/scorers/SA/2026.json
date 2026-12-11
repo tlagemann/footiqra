@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-11T05:54:57.196Z",
+  "fetchedUtc": "2026-12-11T23:31:21.923Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -56,7 +56,7 @@
       "goals": 8,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 43285,
@@ -171,9 +171,9 @@
       "name": "Giacomo Calò",
       "teamId": 470,
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 145,
@@ -236,7 +236,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 1754,
@@ -281,7 +281,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 156912,
@@ -326,7 +326,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 183018,
@@ -410,6 +410,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 16346,
+      "name": "Romano Schmid",
+      "teamId": 470,
+      "goals": 3,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 30629,
       "name": "Eljif Elmas",
       "teamId": 102,
@@ -446,6 +455,24 @@
       "playedMatches": 14
     },
     {
+      "playerId": 2013,
+      "name": "Nicolò Zaniolo",
+      "teamId": 115,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
+      "playerId": 245324,
+      "name": "Farés Ghedjemis",
+      "teamId": 470,
+      "goals": 3,
+      "assists": 5,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 133547,
       "name": "Nick Woltemade",
       "teamId": 109,
@@ -461,7 +488,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 2097,
@@ -617,6 +644,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 187208,
+      "name": "James Abankwah",
+      "teamId": 115,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 167689,
       "name": "Carlos Augusto Lobaton",
       "teamId": 108,
@@ -761,15 +797,6 @@
       "playedMatches": 12
     },
     {
-      "playerId": 16346,
-      "name": "Romano Schmid",
-      "teamId": 470,
-      "goals": 2,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 172413,
       "name": "Mikael Egill Ellertsson",
       "teamId": 107,
@@ -806,15 +833,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 2013,
-      "name": "Nicolò Zaniolo",
-      "teamId": 115,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 9
-    },
-    {
       "playerId": 124620,
       "name": "Lucas Da Cunha",
       "teamId": 7397,
@@ -822,15 +840,6 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 14
-    },
-    {
-      "playerId": 245324,
-      "name": "Farés Ghedjemis",
-      "teamId": 470,
-      "goals": 2,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 272213,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 176944,
-      "name": "Antonio Vergara",
-      "teamId": 113,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
     }
   ]
 }

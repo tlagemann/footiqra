@@ -1644,16 +1644,16 @@
     {
       "id": 559602,
       "utcDate": "2026-12-11T19:45:00.000Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 519,
       "awayTeamId": 511,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 1,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-10T00:20:31.000Z"
+      "winner": "DRAW",
+      "lastUpdated": "2026-12-11T23:25:11.000Z"
     },
     {
       "id": 559596,
