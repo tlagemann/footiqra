@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-11T23:31:21.923Z",
+  "fetchedUtc": "2026-12-12T14:49:55.689Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -164,7 +164,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 40786,
@@ -578,7 +578,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 188464,
@@ -587,7 +587,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8658,
@@ -821,7 +821,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 129635,
@@ -875,7 +875,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 144909,
@@ -893,7 +893,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 2
+      "playedMatches": 3
     },
     {
       "playerId": 193,

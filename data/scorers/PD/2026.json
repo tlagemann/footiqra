@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-11T23:31:10.032Z",
+  "fetchedUtc": "2026-12-12T14:49:50.002Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -92,7 +92,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 11113,
@@ -101,7 +101,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 221308,
@@ -128,7 +128,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 82516,
@@ -191,7 +191,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8924,
@@ -218,7 +218,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 32312,
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 274546,
@@ -263,7 +263,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 133276,
@@ -272,7 +272,16 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 11733,
+      "name": "Toni Martínez",
+      "teamId": 263,
+      "goals": 4,
+      "assists": null,
+      "penalties": 2,
+      "playedMatches": 15
     },
     {
       "playerId": 633,
@@ -281,7 +290,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 213217,
@@ -473,6 +482,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 212769,
+      "name": "Petar Ratkov",
+      "teamId": 88,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 185105,
       "name": "Peque",
       "teamId": 559,
@@ -488,7 +506,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 151439,
@@ -515,7 +533,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 33132,
@@ -558,9 +576,9 @@
       "name": "Adrián de la Fuente",
       "teamId": 88,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 101182,
@@ -623,7 +641,7 @@
       "goals": 2,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 137485,
@@ -650,7 +668,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 69837,
@@ -677,7 +695,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 23132,
@@ -695,7 +713,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 33270,
@@ -740,25 +758,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 226202,
       "name": "Ángel Pérez",
       "teamId": 263,
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 11733,
-      "name": "Toni Martínez",
-      "teamId": 263,
-      "goals": 2,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7884,
@@ -785,7 +794,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 290184,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 177245,
-      "name": "Enzo Bardeli",
-      "teamId": 88,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }
