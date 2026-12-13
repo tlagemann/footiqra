@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T06:00:49.618Z",
+  "fetchedUtc": "2026-12-13T21:36:09.840Z",
   "scorers": [
     {
       "playerId": 7457,
       "name": "Donyell Malen",
       "teamId": 100,
-      "goals": 13,
+      "goals": 14,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 252836,
@@ -38,7 +38,7 @@
       "goals": 9,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 215433,
@@ -47,7 +47,7 @@
       "goals": 8,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 169216,
@@ -68,13 +68,31 @@
       "playedMatches": 15
     },
     {
+      "playerId": 3220,
+      "name": "Lautaro Martínez",
+      "teamId": 108,
+      "goals": 7,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
+      "playerId": 171448,
+      "name": "Tijjani Noslin",
+      "teamId": 110,
+      "goals": 7,
+      "assists": 5,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 192142,
       "name": "Alphadjo Cisse",
       "teamId": 98,
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3368,
@@ -84,6 +102,15 @@
       "assists": 6,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 4119,
+      "name": "Che Adams",
+      "teamId": 586,
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 67743,
@@ -101,25 +128,16 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
-      "playerId": 171448,
-      "name": "Tijjani Noslin",
-      "teamId": 110,
+      "playerId": 145,
+      "name": "Christian Pulisic",
+      "teamId": 98,
       "goals": 6,
-      "assists": 5,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 4119,
-      "name": "Che Adams",
-      "teamId": 586,
-      "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 15
     },
     {
       "playerId": 2200,
@@ -128,7 +146,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 171121,
@@ -137,7 +155,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 261273,
@@ -146,16 +164,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 3220,
-      "name": "Lautaro Martínez",
-      "teamId": 108,
-      "goals": 5,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 15
     },
     {
       "playerId": 136113,
@@ -176,31 +185,22 @@
       "playedMatches": 15
     },
     {
-      "playerId": 145,
-      "name": "Christian Pulisic",
-      "teamId": 98,
-      "goals": 5,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 128007,
       "name": "Gustav Isaksen",
       "teamId": 110,
       "goals": 5,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3654,
       "name": "Kevin De Bruyne",
       "teamId": 113,
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 203511,
@@ -218,7 +218,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 182192,
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 247056,
@@ -237,6 +237,24 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 2158,
+      "name": "Mattia Zaccagni",
+      "teamId": 110,
+      "goals": 4,
+      "assists": 7,
+      "penalties": 2,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 7905,
+      "name": "Scott McTominay",
+      "teamId": 113,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 120722,
@@ -272,7 +290,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 101431,
@@ -281,7 +299,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7567,
@@ -308,7 +326,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 265567,
@@ -326,7 +344,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 211564,
@@ -356,15 +374,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 2158,
-      "name": "Mattia Zaccagni",
-      "teamId": 110,
-      "goals": 3,
-      "assists": 7,
-      "penalties": 1,
-      "playedMatches": 12
-    },
-    {
       "playerId": 97869,
       "name": "Junior Messias",
       "teamId": 107,
@@ -380,7 +389,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 1747,
@@ -410,13 +419,13 @@
       "playedMatches": 15
     },
     {
-      "playerId": 7905,
-      "name": "Scott McTominay",
-      "teamId": 113,
+      "playerId": 1789,
+      "name": "Giovanni Simeone",
+      "teamId": 586,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 15
     },
     {
       "playerId": 16346,
@@ -461,7 +470,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 2013,
@@ -554,13 +563,22 @@
       "playedMatches": 9
     },
     {
+      "playerId": 2230,
+      "name": "Rolando Mandragora",
+      "teamId": 586,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 2193,
       "name": "Matteo Politano",
       "teamId": 113,
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 81440,
@@ -578,7 +596,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 82132,
@@ -650,7 +668,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 187208,
@@ -671,13 +689,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 1911,
+      "name": "Nicolò Barella",
+      "teamId": 108,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 152738,
       "name": "Ange-Yoan Bonny",
       "teamId": 108,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 59075,
@@ -686,7 +713,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 102395,
@@ -695,7 +722,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 227048,
@@ -704,7 +731,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 1886,
@@ -722,7 +749,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8708,
@@ -740,7 +767,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 290391,
@@ -749,7 +776,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 167394,
@@ -767,16 +794,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 1789,
-      "name": "Giovanni Simeone",
-      "teamId": 586,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 82020,
@@ -785,7 +803,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 97537,
@@ -794,7 +812,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 172413,
@@ -812,7 +830,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 161370,
@@ -878,31 +896,13 @@
       "playedMatches": 15
     },
     {
-      "playerId": 144909,
-      "name": "Ardon Jasari",
-      "teamId": 98,
+      "playerId": 204288,
+      "name": "Nesta Elphege",
+      "teamId": 112,
       "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 111976,
-      "name": "Andrea Adorante",
-      "teamId": 454,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 3
-    },
-    {
-      "playerId": 193,
-      "name": "Yann Aurel Bisseck",
-      "teamId": 108,
-      "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 12
     }
   ]
 }

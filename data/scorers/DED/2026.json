@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T06:01:18.740Z",
+  "fetchedUtc": "2026-12-13T21:36:34.626Z",
   "scorers": [
     {
       "playerId": 41302,
       "name": "Brynjolfur Darri Willumsson",
       "teamId": 677,
-      "goals": 10,
+      "goals": 12,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 188914,
       "name": "Thom van Bergen",
       "teamId": 677,
-      "goals": 10,
-      "assists": 3,
+      "goals": 12,
+      "assists": 4,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 115116,
@@ -41,6 +41,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 148,
+      "name": "Julian Brandt",
+      "teamId": 678,
+      "goals": 9,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 243902,
       "name": "Milan Zonneveld",
       "teamId": 6806,
@@ -56,7 +65,7 @@
       "goals": 9,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7697,
@@ -66,15 +75,6 @@
       "assists": 3,
       "penalties": 3,
       "playedMatches": 15
-    },
-    {
-      "playerId": 148,
-      "name": "Julian Brandt",
-      "teamId": 678,
-      "goals": 8,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 14
     },
     {
       "playerId": 265560,
@@ -92,7 +92,25 @@
       "goals": 8,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
+    },
+    {
+      "playerId": 7688,
+      "name": "Guus Til",
+      "teamId": 674,
+      "goals": 8,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 244466,
+      "name": "Anis Moussa",
+      "teamId": 675,
+      "goals": 8,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 176746,
@@ -101,7 +119,7 @@
       "goals": 7,
       "assists": 3,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 181984,
@@ -110,7 +128,16 @@
       "goals": 7,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
+    },
+    {
+      "playerId": 119731,
+      "name": "Ricardo Pepi",
+      "teamId": 674,
+      "goals": 7,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 13
     },
     {
       "playerId": 210841,
@@ -120,24 +147,6 @@
       "assists": 5,
       "penalties": 1,
       "playedMatches": 16
-    },
-    {
-      "playerId": 7688,
-      "name": "Guus Til",
-      "teamId": 674,
-      "goals": 7,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 244466,
-      "name": "Anis Moussa",
-      "teamId": 675,
-      "goals": 7,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 177650,
@@ -155,7 +164,7 @@
       "goals": 6,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 169190,
@@ -164,6 +173,15 @@
       "goals": 6,
       "assists": 2,
       "penalties": 1,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 215554,
+      "name": "Gjivai Zechiël",
+      "teamId": 675,
+      "goals": 6,
+      "assists": 5,
+      "penalties": null,
       "playedMatches": 15
     },
     {
@@ -182,7 +200,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 189601,
@@ -191,7 +209,7 @@
       "goals": 6,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 148291,
@@ -218,7 +236,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 245825,
@@ -226,15 +244,6 @@
       "teamId": 680,
       "goals": 5,
       "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 215554,
-      "name": "Gjivai Zechiël",
-      "teamId": 675,
-      "goals": 5,
-      "assists": 4,
       "penalties": null,
       "playedMatches": 14
     },
@@ -254,7 +263,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 125914,
@@ -272,7 +281,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 191155,
@@ -300,15 +309,6 @@
       "assists": 2,
       "penalties": 3,
       "playedMatches": 15
-    },
-    {
-      "playerId": 119731,
-      "name": "Ricardo Pepi",
-      "teamId": 674,
-      "goals": 4,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 12
     },
     {
       "playerId": 117884,
@@ -371,7 +371,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3558,
@@ -392,6 +392,24 @@
       "playedMatches": 14
     },
     {
+      "playerId": 80161,
+      "name": "Sem Steijn",
+      "teamId": 675,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 135009,
+      "name": "Jacob Ondrejka",
+      "teamId": 677,
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 214463,
       "name": "David Garden",
       "teamId": 670,
@@ -407,7 +425,16 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
+    },
+    {
+      "playerId": 57281,
+      "name": "Rui Mendes",
+      "teamId": 1912,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 82116,
@@ -425,7 +452,16 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
+    },
+    {
+      "playerId": 7602,
+      "name": "Bryan Linssen",
+      "teamId": 1915,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 254626,
@@ -479,7 +515,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 2004,
@@ -497,7 +533,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7564,
@@ -518,15 +554,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 80161,
-      "name": "Sem Steijn",
-      "teamId": 675,
-      "goals": 3,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
-    },
-    {
       "playerId": 80336,
       "name": "Sydney van Hooijdonk",
       "teamId": 684,
@@ -542,7 +569,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 113906,
@@ -572,22 +599,13 @@
       "playedMatches": 7
     },
     {
-      "playerId": 57281,
-      "name": "Rui Mendes",
-      "teamId": 1912,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
       "playerId": 7574,
       "name": "Kaj Sierhuis",
       "teamId": 1915,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7690,
@@ -596,7 +614,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 182186,
@@ -623,7 +641,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 261522,
@@ -632,16 +650,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 7602,
-      "name": "Bryan Linssen",
-      "teamId": 1915,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 16
     },
     {
       "playerId": 144629,
@@ -695,7 +704,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7432,
@@ -722,7 +731,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 188075,
@@ -731,7 +740,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 53469,
@@ -803,7 +812,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 190468,
@@ -812,7 +821,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 280290,
@@ -830,7 +839,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 182241,
@@ -839,7 +848,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8886,
@@ -848,7 +857,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7350,
@@ -875,7 +884,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 217935,
@@ -884,7 +893,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 265472,
@@ -893,16 +902,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 289506,
-      "name": "Lushendry Martes",
-      "teamId": 6806,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     }
   ]
 }

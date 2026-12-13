@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T06:00:56.826Z",
+  "fetchedUtc": "2026-12-13T21:36:12.021Z",
   "scorers": [
     {
       "playerId": 1826,
@@ -11,7 +11,7 @@
       "goals": 13,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 304,
@@ -20,7 +20,7 @@
       "goals": 11,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 192207,
@@ -32,13 +32,22 @@
       "playedMatches": 13
     },
     {
+      "playerId": 156629,
+      "name": "Igor Matanovic",
+      "teamId": 17,
+      "goals": 8,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 45593,
       "name": "Phillip Tietz",
       "teamId": 15,
       "goals": 8,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 113765,
@@ -77,11 +86,11 @@
       "playedMatches": 12
     },
     {
-      "playerId": 156629,
-      "name": "Igor Matanovic",
+      "playerId": 145293,
+      "name": "Yuito Suzuki",
       "teamId": 17,
       "goals": 6,
-      "assists": 1,
+      "assists": null,
       "penalties": null,
       "playedMatches": 12
     },
@@ -131,15 +140,6 @@
       "playedMatches": 11
     },
     {
-      "playerId": 145293,
-      "name": "Yuito Suzuki",
-      "teamId": 17,
-      "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 33242,
       "name": "Ermedin Demirovic",
       "teamId": 10,
@@ -173,7 +173,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 150733,
@@ -182,7 +182,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 125151,
@@ -209,7 +209,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 152692,
@@ -217,6 +217,15 @@
       "teamId": 16,
       "goals": 4,
       "assists": 6,
+      "penalties": 1,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 99042,
+      "name": "Adam Hložek",
+      "teamId": 2,
+      "goals": 4,
+      "assists": 1,
       "penalties": 1,
       "playedMatches": 13
     },
@@ -236,7 +245,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 282450,
@@ -281,7 +290,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6634,
@@ -311,13 +320,22 @@
       "playedMatches": 13
     },
     {
+      "playerId": 274045,
+      "name": "Christian Kofane",
+      "teamId": 3,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 8
+    },
+    {
       "playerId": 182004,
       "name": "Adam Daghim",
       "teamId": 2,
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 175963,
@@ -344,16 +362,25 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 202532,
       "name": "Ibrahim Maza",
       "teamId": 3,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 137302,
+      "name": "Ransford Königsdörffer",
+      "teamId": 15,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 65692,
@@ -392,6 +419,15 @@
       "playedMatches": 6
     },
     {
+      "playerId": 184533,
+      "name": "Nathaniel Brown",
+      "teamId": 5,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 9489,
       "name": "Janik Haberer",
       "teamId": 28,
@@ -408,6 +444,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 204136,
+      "name": "Afonso Moreira",
+      "teamId": 3,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 65441,
@@ -434,7 +479,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7029,
@@ -462,15 +507,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 274045,
-      "name": "Christian Kofane",
-      "teamId": 3,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 7
     },
     {
       "playerId": 9848,
@@ -506,16 +542,16 @@
       "goals": 2,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 144433,
       "name": "Tim Lemperle",
       "teamId": 2,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 188201,
@@ -542,16 +578,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 137302,
-      "name": "Ransford Königsdörffer",
-      "teamId": 15,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 128453,
@@ -561,15 +588,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 99042,
-      "name": "Adam Hložek",
-      "teamId": 2,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 6549,
@@ -596,16 +614,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 277592,
       "name": "Lennart Karl",
       "teamId": 5,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 130173,
@@ -686,7 +704,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 150647,
@@ -695,7 +713,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 206,
@@ -713,7 +731,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 113427,
@@ -723,15 +741,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 184533,
-      "name": "Nathaniel Brown",
-      "teamId": 5,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 175951,
@@ -767,7 +776,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 179889,
@@ -776,16 +785,16 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
-      "playerId": 204136,
-      "name": "Afonso Moreira",
-      "teamId": 3,
+      "playerId": 145562,
+      "name": "Fisnik Asllani",
+      "teamId": 2,
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 11
     },
     {
       "playerId": 246041,
@@ -803,7 +812,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 4
+      "playedMatches": 5
     },
     {
       "playerId": 727,
@@ -866,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 206319,
@@ -875,7 +884,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 46125,
@@ -893,16 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 176899,
-      "name": "Arijon Ibrahimovic",
-      "teamId": 16,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 11
     }
   ]
 }

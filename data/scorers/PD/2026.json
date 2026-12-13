@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T06:00:42.709Z",
+  "fetchedUtc": "2026-12-13T21:35:49.766Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -17,10 +17,10 @@
       "playerId": 3374,
       "name": "Kylian Mbappé",
       "teamId": 86,
-      "goals": 14,
+      "goals": 15,
       "assists": 3,
-      "penalties": 3,
-      "playedMatches": 16
+      "penalties": 4,
+      "playedMatches": 17
     },
     {
       "playerId": 265516,
@@ -56,7 +56,7 @@
       "goals": 10,
       "assists": null,
       "penalties": 5,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 180218,
@@ -68,13 +68,22 @@
       "playedMatches": 15
     },
     {
+      "playerId": 16739,
+      "name": "Alejandro Grimaldo",
+      "teamId": 78,
+      "goals": 8,
+      "assists": 2,
+      "penalties": 5,
+      "playedMatches": 17
+    },
+    {
       "playerId": 7801,
       "name": "Pierre-Emerick Aubameyang",
       "teamId": 560,
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 213278,
@@ -113,15 +122,6 @@
       "playedMatches": 12
     },
     {
-      "playerId": 16739,
-      "name": "Alejandro Grimaldo",
-      "teamId": 78,
-      "goals": 7,
-      "assists": 2,
-      "penalties": 5,
-      "playedMatches": 16
-    },
-    {
       "playerId": 136646,
       "name": "Georges Mikautadze",
       "teamId": 94,
@@ -137,7 +137,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 214497,
@@ -155,7 +155,7 @@
       "goals": 6,
       "assists": 6,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 213043,
@@ -171,9 +171,9 @@
       "name": "Jude Bellingham",
       "teamId": 86,
       "goals": 5,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 171964,
@@ -182,7 +182,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 180282,
@@ -194,13 +194,22 @@
       "playedMatches": 15
     },
     {
+      "playerId": 169162,
+      "name": "Arda Guler",
+      "teamId": 86,
+      "goals": 5,
+      "assists": 7,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
       "playerId": 8924,
       "name": "Jonathan David",
       "teamId": 78,
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 3236,
@@ -270,18 +279,9 @@
       "name": "Orri Oskarsson",
       "teamId": 92,
       "goals": 4,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 169162,
-      "name": "Arda Guler",
-      "teamId": 86,
-      "goals": 4,
-      "assists": 6,
-      "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 15
     },
     {
       "playerId": 156746,
@@ -298,6 +298,15 @@
       "teamId": 90,
       "goals": 4,
       "assists": 2,
+      "penalties": 1,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 180137,
+      "name": "Mikel Oyarzabal",
+      "teamId": 92,
+      "goals": 4,
+      "assists": 5,
       "penalties": 1,
       "playedMatches": 16
     },
@@ -326,7 +335,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 128731,
@@ -344,7 +353,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 82515,
@@ -365,13 +374,22 @@
       "playedMatches": 16
     },
     {
+      "playerId": 7672,
+      "name": "Umar Sadiq",
+      "teamId": 95,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
+    },
+    {
       "playerId": 157135,
       "name": "Nico Williams",
       "teamId": 77,
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 126878,
@@ -380,7 +398,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 25,
@@ -398,7 +416,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 32629,
@@ -407,7 +425,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 83406,
@@ -461,7 +479,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 3259,
@@ -470,7 +488,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 127657,
@@ -482,13 +500,13 @@
       "playedMatches": 13
     },
     {
-      "playerId": 180137,
-      "name": "Mikel Oyarzabal",
-      "teamId": 92,
+      "playerId": 288836,
+      "name": "Nsongo Tonfack",
+      "teamId": 560,
       "goals": 3,
-      "assists": 5,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 31913,
@@ -498,6 +516,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 10
+    },
+    {
+      "playerId": 9870,
+      "name": "Arnaut Danjuma",
+      "teamId": 95,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 212769,
@@ -524,7 +551,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 176745,
@@ -533,7 +560,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 32719,
@@ -551,7 +578,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 1556,
@@ -560,7 +587,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 244544,
@@ -599,22 +626,13 @@
       "playedMatches": 8
     },
     {
-      "playerId": 7672,
-      "name": "Umar Sadiq",
-      "teamId": 95,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
       "playerId": 101870,
       "name": "Roberto Navarro",
       "teamId": 77,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 131041,
@@ -659,7 +677,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 7936,
@@ -671,22 +689,22 @@
       "playedMatches": 16
     },
     {
+      "playerId": 33148,
+      "name": "Carlos Soler",
+      "teamId": 92,
+      "goals": 2,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 17
+    },
+    {
       "playerId": 69837,
       "name": "Mario Soriano",
       "teamId": 560,
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 288836,
-      "name": "Nsongo Tonfack",
-      "teamId": 560,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 206721,
@@ -722,7 +740,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 98571,
@@ -776,16 +794,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 9870,
-      "name": "Arnaut Danjuma",
-      "teamId": 95,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 46123,
@@ -892,15 +901,6 @@
       "teamId": 558,
       "goals": 1,
       "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 32004,
-      "name": "Kike Barja",
-      "teamId": 79,
-      "goals": 1,
-      "assists": null,
       "penalties": null,
       "playedMatches": 14
     }

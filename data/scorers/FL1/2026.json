@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T06:01:01.535Z",
+  "fetchedUtc": "2026-12-13T21:36:19.005Z",
   "scorers": [
     {
       "playerId": 149850,
       "name": "Esteban Lepaul",
       "teamId": 529,
-      "goals": 11,
-      "assists": 1,
+      "goals": 12,
+      "assists": 2,
       "penalties": 5,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 8476,
       "name": "Amine Gouiri",
       "teamId": 516,
-      "goals": 9,
+      "goals": 11,
       "assists": 4,
-      "penalties": 1,
-      "playedMatches": 13
+      "penalties": 2,
+      "playedMatches": 14
     },
     {
       "playerId": 552,
@@ -47,6 +47,15 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
+      "playedMatches": 12
+    },
+    {
+      "playerId": 98299,
+      "name": "Boulaye Dia",
+      "teamId": 529,
+      "goals": 7,
+      "assists": null,
+      "penalties": 1,
       "playedMatches": 12
     },
     {
@@ -113,15 +122,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 98299,
-      "name": "Boulaye Dia",
-      "teamId": 529,
-      "goals": 6,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 11
-    },
-    {
       "playerId": 3370,
       "name": "Florian Thauvin",
       "teamId": 546,
@@ -146,7 +146,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 245336,
@@ -173,7 +173,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 184726,
@@ -182,7 +182,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 215679,
@@ -198,9 +198,9 @@
       "name": "Matthis Abline",
       "teamId": 548,
       "goals": 4,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 1023,
@@ -218,7 +218,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 246066,
@@ -228,6 +228,15 @@
       "assists": 2,
       "penalties": 1,
       "playedMatches": 9
+    },
+    {
+      "playerId": 131040,
+      "name": "Folarin Balogun",
+      "teamId": 548,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 4289,
@@ -245,7 +254,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 3225,
@@ -266,13 +275,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 256424,
+      "name": "Zachary Athekame",
+      "teamId": 523,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 290088,
       "name": "Mamadou Koné",
       "teamId": 525,
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 292172,
@@ -326,7 +344,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 3714,
@@ -335,7 +353,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 80754,
@@ -344,7 +362,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 8352,
@@ -380,16 +398,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8093,
       "name": "Pierre Emile Højbjerg",
       "teamId": 516,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 183643,
@@ -416,7 +434,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 178722,
@@ -452,7 +470,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 215579,
@@ -462,15 +480,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 256424,
-      "name": "Zachary Athekame",
-      "teamId": 523,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 276430,
@@ -497,7 +506,16 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 157596,
+      "name": "Noah Mbamba",
+      "teamId": 525,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 218468,
@@ -542,7 +560,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 218249,
@@ -570,6 +588,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 279671,
+      "name": "Gabin Bernardeau",
+      "teamId": 525,
+      "goals": 2,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "playerId": 274822,
@@ -662,15 +689,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 131040,
-      "name": "Folarin Balogun",
-      "teamId": 548,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
       "playerId": 138969,
       "name": "Erwan Colas",
       "teamId": 535,
@@ -678,6 +696,24 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 6
+    },
+    {
+      "playerId": 178644,
+      "name": "Eliezer Mayenda",
+      "teamId": 529,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 575,
+      "name": "Arnaud Nordin",
+      "teamId": 529,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 8
     },
     {
       "playerId": 129098,
@@ -731,7 +767,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 187065,
@@ -749,7 +785,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 213221,
@@ -758,7 +794,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 73215,
@@ -830,7 +866,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 75196,
@@ -839,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 165315,
@@ -848,7 +884,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 221295,
@@ -857,7 +893,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 295761,
@@ -865,42 +901,6 @@
       "teamId": 576,
       "goals": 1,
       "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 262361,
-      "name": "Diogo Lobão",
-      "teamId": 576,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 134582,
-      "name": "Jérémy Le Douaron",
-      "teamId": 531,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 3540,
-      "name": "Przemysław Frankowski",
-      "teamId": 529,
-      "goals": 1,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 532,
-      "name": "Carlens Arcus",
-      "teamId": 532,
-      "goals": 1,
-      "assists": null,
       "penalties": null,
       "playedMatches": 14
     }
