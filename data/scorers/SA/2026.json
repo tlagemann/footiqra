@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-12T14:49:55.689Z",
+  "fetchedUtc": "2026-12-13T06:00:49.618Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -63,9 +63,9 @@
       "name": "Anastasios Douvikas",
       "teamId": 7397,
       "goals": 7,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 192142,
@@ -207,9 +207,9 @@
       "name": "Nico Paz",
       "teamId": 7397,
       "goals": 4,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 250304,
@@ -228,6 +228,15 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 247056,
+      "name": "Jacobo Ramón",
+      "teamId": 7397,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 120722,
@@ -290,7 +299,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 152770,
@@ -338,22 +347,13 @@
       "playedMatches": 11
     },
     {
-      "playerId": 247056,
-      "name": "Jacobo Ramón",
-      "teamId": 7397,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 2040,
       "name": "Federico Bernardeschi",
       "teamId": 103,
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 2158,
@@ -392,13 +392,22 @@
       "playedMatches": 8
     },
     {
+      "playerId": 44033,
+      "name": "Kristian Thorstvedt",
+      "teamId": 471,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 99013,
       "name": "Tommaso Pobega",
       "teamId": 103,
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7905,
@@ -434,7 +443,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 129947,
@@ -506,7 +515,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 125523,
@@ -515,7 +524,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 2202,
@@ -524,7 +533,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 7693,
@@ -542,7 +551,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 2193,
@@ -596,7 +605,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 53190,
@@ -614,7 +623,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8990,
@@ -704,7 +713,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 2016,
@@ -722,15 +731,6 @@
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 44033,
-      "name": "Kristian Thorstvedt",
-      "teamId": 471,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
       "playedMatches": 13
     },
     {
@@ -758,7 +758,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 212456,
@@ -839,7 +839,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 272213,
@@ -866,7 +866,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 185019,

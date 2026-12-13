@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-12T14:49:39.273Z",
+  "fetchedUtc": "2026-12-13T06:00:38.645Z",
   "scorers": [
     {
       "playerId": 38101,
       "name": "Erling Haaland",
       "teamId": 65,
-      "goals": 12,
+      "goals": 13,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 171995,
@@ -50,6 +50,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 82140,
+      "name": "Morgan Rogers",
+      "teamId": 61,
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 8076,
       "name": "Harvey Barnes",
       "teamId": 67,
@@ -86,6 +95,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 101910,
+      "name": "Keane Lewis-Potter",
+      "teamId": 402,
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 103125,
       "name": "João Pedro",
       "teamId": 61,
@@ -95,22 +113,13 @@
       "playedMatches": 6
     },
     {
-      "playerId": 82140,
-      "name": "Morgan Rogers",
-      "teamId": 61,
-      "goals": 5,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 133242,
       "name": "Rayan Cherki",
       "teamId": 65,
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 3257,
@@ -140,12 +149,12 @@
       "playedMatches": 14
     },
     {
-      "playerId": 101910,
-      "name": "Keane Lewis-Potter",
-      "teamId": 402,
+      "playerId": 144892,
+      "name": "Cole Palmer",
+      "teamId": 61,
       "goals": 4,
-      "assists": 1,
-      "penalties": null,
+      "assists": 3,
+      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -227,7 +236,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 99813,
@@ -284,15 +293,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 144892,
-      "name": "Cole Palmer",
-      "teamId": 61,
-      "goals": 3,
-      "assists": 3,
-      "penalties": 1,
-      "playedMatches": 14
-    },
-    {
       "playerId": 4091,
       "name": "Morgan Gibbs-White",
       "teamId": 351,
@@ -315,9 +315,9 @@
       "name": "Pedro Neto",
       "teamId": 61,
       "goals": 3,
-      "assists": 3,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 99120,
@@ -398,7 +398,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 97535,
@@ -572,6 +572,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 150778,
+      "name": "Jaidon Anthony",
+      "teamId": 402,
+      "goals": 2,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 151119,
       "name": "Fabio Carvalho",
       "teamId": 402,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 3320,
@@ -614,7 +623,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 34646,
@@ -761,13 +770,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 170440,
+      "name": "Levi Colwill",
+      "teamId": 61,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 244778,
       "name": "Estevao",
       "teamId": 61,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 280446,
@@ -777,6 +795,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 8
+    },
+    {
+      "playerId": 213511,
+      "name": "Matias Fernandez-Pardo",
+      "teamId": 67,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
     },
     {
       "playerId": 6451,
@@ -830,7 +857,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 122266,
@@ -839,7 +866,7 @@
       "goals": 1,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7459,
@@ -876,33 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 110807,
-      "name": "Liam Millar",
-      "teamId": 322,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 2
-    },
-    {
-      "playerId": 612,
-      "name": "Yoane Wissa",
-      "teamId": 67,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 172738,
-      "name": "Romeo Lavia",
-      "teamId": 61,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-12T14:50:17.482Z",
+  "fetchedUtc": "2026-12-13T06:01:13.497Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -20,7 +20,7 @@
       "goals": 9,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 182123,
@@ -66,6 +66,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 121007,
+      "name": "Rodrigo Zalazar",
+      "teamId": 498,
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 182080,
@@ -128,7 +137,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 151113,
@@ -138,6 +147,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 12
+    },
+    {
+      "playerId": 247235,
+      "name": "Jalen Blesa",
+      "teamId": 496,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 14
     },
     {
       "playerId": 81357,
@@ -164,7 +182,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 553,
@@ -191,7 +209,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 146253,
@@ -221,13 +239,13 @@
       "playedMatches": 14
     },
     {
-      "playerId": 247235,
-      "name": "Jalen Blesa",
+      "playerId": 243745,
+      "name": "Tamble Monteiro",
       "teamId": 496,
       "goals": 3,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 13
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 169646,
@@ -263,7 +281,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 262708,
@@ -293,22 +311,13 @@
       "playedMatches": 13
     },
     {
-      "playerId": 121007,
-      "name": "Rodrigo Zalazar",
-      "teamId": 498,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 186459,
       "name": "Fotis Ioannidis",
       "teamId": 498,
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 147456,
@@ -347,22 +356,13 @@
       "playedMatches": 13
     },
     {
-      "playerId": 243745,
-      "name": "Tamble Monteiro",
-      "teamId": 496,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 28770,
       "name": "Maximiliano Araújo",
       "teamId": 498,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 243569,
@@ -380,7 +380,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 39102,
@@ -473,6 +473,15 @@
       "playedMatches": 13
     },
     {
+      "playerId": 145357,
+      "name": "Gonçalo Inácio",
+      "teamId": 498,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 214406,
       "name": "Silvi",
       "teamId": 6618,
@@ -527,6 +536,15 @@
       "playedMatches": 10
     },
     {
+      "playerId": 192607,
+      "name": "Samuel Bamba",
+      "teamId": 5575,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 192038,
       "name": "Paulinho",
       "teamId": 5527,
@@ -542,7 +560,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 32995,
@@ -605,7 +623,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 45514,
@@ -668,7 +686,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 211950,
@@ -677,7 +695,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 104493,
@@ -695,7 +713,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 159694,
@@ -704,7 +722,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 262713,
@@ -713,7 +731,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 214182,
@@ -722,7 +740,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 214415,
@@ -885,24 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 7
-    },
-    {
-      "playerId": 278474,
-      "name": "José Tavares",
-      "teamId": 5530,
-      "goals": 1,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 250593,
-      "name": "Francisco Petrasso",
-      "teamId": 496,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
     }
   ]
 }

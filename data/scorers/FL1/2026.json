@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "FL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-12T14:50:12.032Z",
+  "fetchedUtc": "2026-12-13T06:01:01.535Z",
   "scorers": [
     {
       "playerId": 149850,
@@ -29,7 +29,7 @@
       "goals": 9,
       "assists": 5,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 156808,
@@ -38,7 +38,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 128242,
@@ -56,16 +56,25 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 33154,
       "name": "Ferrán Torres",
       "teamId": 524,
       "goals": 6,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 137515,
+      "name": "Amine El Ouazzani",
+      "teamId": 532,
+      "goals": 6,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 12
     },
     {
       "playerId": 723,
@@ -74,7 +83,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 129381,
@@ -92,7 +101,16 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
+    },
+    {
+      "playerId": 4072,
+      "name": "Josh Maja",
+      "teamId": 533,
+      "goals": 6,
+      "assists": null,
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "playerId": 98299,
@@ -108,27 +126,9 @@
       "name": "Florian Thauvin",
       "teamId": 546,
       "goals": 5,
-      "assists": 9,
+      "assists": 10,
       "penalties": 3,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 137515,
-      "name": "Amine El Ouazzani",
-      "teamId": 532,
-      "goals": 5,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 11
-    },
-    {
-      "playerId": 4072,
-      "name": "Josh Maja",
-      "teamId": 533,
-      "goals": 5,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 175942,
@@ -137,7 +137,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 10201,
@@ -155,7 +155,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 244696,
@@ -203,6 +203,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 1023,
+      "name": "Jonathan Clauss",
+      "teamId": 522,
+      "goals": 4,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 119703,
       "name": "Igor Paixão",
       "teamId": 516,
@@ -245,7 +254,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 182406,
@@ -281,7 +290,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 136733,
@@ -290,7 +299,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 206744,
@@ -299,7 +308,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 180827,
@@ -308,7 +317,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 204238,
@@ -318,15 +327,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 1023,
-      "name": "Jonathan Clauss",
-      "teamId": 522,
-      "goals": 3,
-      "assists": 4,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 3714,
@@ -353,7 +353,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 53,
@@ -362,7 +362,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 212975,
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 250795,
@@ -398,7 +398,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 188087,
@@ -419,6 +419,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 178722,
+      "name": "Vitinha",
+      "teamId": 524,
+      "goals": 2,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 14
+    },
+    {
       "playerId": 851,
       "name": "Renaud Ripart",
       "teamId": 531,
@@ -434,7 +443,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 8437,
@@ -479,7 +488,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 8706,
@@ -506,7 +515,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 177248,
@@ -524,7 +533,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 366,
@@ -542,7 +551,16 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 64837,
+      "name": "Florian Sotoca",
+      "teamId": 546,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 43707,
@@ -551,7 +569,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 274822,
@@ -578,7 +596,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 3373,
@@ -587,7 +605,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 177522,
@@ -623,7 +641,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 189574,
@@ -632,7 +650,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 187038,
@@ -641,7 +659,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 131040,
@@ -659,7 +677,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "playerId": 129098,
@@ -668,7 +686,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 188468,
@@ -677,7 +695,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 177412,
@@ -704,7 +722,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 215864,
@@ -743,15 +761,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 178722,
-      "name": "Vitinha",
-      "teamId": 524,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 73215,
       "name": "Loïs Openda",
       "teamId": 523,
@@ -767,7 +776,7 @@
       "goals": 1,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 204240,
@@ -785,7 +794,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 299684,
@@ -812,7 +821,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 8695,
@@ -857,7 +866,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 262361,
@@ -866,7 +875,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 134582,
@@ -893,16 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 170398,
-      "name": "Ibrahima Baldé",
-      "teamId": 525,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 14
     }
   ]
 }

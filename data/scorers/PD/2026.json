@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-12T14:49:50.002Z",
+  "fetchedUtc": "2026-12-13T06:00:42.709Z",
   "scorers": [
     {
       "playerId": 37428,
       "name": "Raphinha",
       "teamId": 81,
-      "goals": 21,
-      "assists": 2,
-      "penalties": 4,
-      "playedMatches": 15
+      "goals": 22,
+      "assists": 3,
+      "penalties": 5,
+      "playedMatches": 16
     },
     {
       "playerId": 3374,
@@ -26,10 +26,10 @@
       "playerId": 265516,
       "name": "Yassir Zabiri",
       "teamId": 5335,
-      "goals": 12,
+      "goals": 13,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 202283,
@@ -38,6 +38,15 @@
       "goals": 12,
       "assists": 11,
       "penalties": 1,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 214533,
+      "name": "Fermín López",
+      "teamId": 81,
+      "goals": 10,
+      "assists": 6,
+      "penalties": null,
       "playedMatches": 15
     },
     {
@@ -57,15 +66,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 214533,
-      "name": "Fermín López",
-      "teamId": 81,
-      "goals": 8,
-      "assists": 6,
-      "penalties": null,
-      "playedMatches": 14
     },
     {
       "playerId": 7801,
@@ -110,7 +110,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 16739,
@@ -203,13 +203,31 @@
       "playedMatches": 13
     },
     {
+      "playerId": 3236,
+      "name": "Gabriel Jesus",
+      "teamId": 81,
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 175941,
       "name": "Abdessamad Ezzalzouli",
       "teamId": 90,
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 11733,
+      "name": "Toni Martínez",
+      "teamId": 263,
+      "goals": 5,
+      "assists": null,
+      "penalties": 3,
+      "playedMatches": 15
     },
     {
       "playerId": 8474,
@@ -227,6 +245,15 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 633,
+      "name": "Pape Gueye",
+      "teamId": 94,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -266,6 +293,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 66,
+      "name": "Isco",
+      "teamId": 90,
+      "goals": 4,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 16
+    },
+    {
       "playerId": 133276,
       "name": "Jorge de Frutos",
       "teamId": 87,
@@ -275,22 +311,13 @@
       "playedMatches": 14
     },
     {
-      "playerId": 11733,
-      "name": "Toni Martínez",
-      "teamId": 263,
-      "goals": 4,
-      "assists": null,
-      "penalties": 2,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 633,
-      "name": "Pape Gueye",
+      "playerId": 8412,
+      "name": "Nicolas Pépé",
       "teamId": 94,
       "goals": 3,
       "assists": 1,
-      "penalties": 1,
-      "playedMatches": 15
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 213217,
@@ -308,7 +335,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 247061,
@@ -320,13 +347,22 @@
       "playedMatches": 16
     },
     {
+      "playerId": 82515,
+      "name": "Karim Adeyemi",
+      "teamId": 81,
+      "goals": 3,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
       "playerId": 33038,
       "name": "Bartra",
       "teamId": 90,
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 157135,
@@ -353,7 +389,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 152458,
@@ -389,15 +425,6 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 3236,
-      "name": "Gabriel Jesus",
-      "teamId": 81,
-      "goals": 3,
-      "assists": 1,
-      "penalties": null,
       "playedMatches": 13
     },
     {
@@ -425,7 +452,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 277484,
@@ -443,15 +470,6 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 66,
-      "name": "Isco",
-      "teamId": 90,
-      "goals": 3,
-      "assists": 2,
-      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -500,15 +518,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 8412,
-      "name": "Nicolas Pépé",
-      "teamId": 94,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 151439,
       "name": "Aitor Paredes Casamichana",
       "teamId": 77,
@@ -543,15 +552,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 82515,
-      "name": "Karim Adeyemi",
-      "teamId": 81,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 16
     },
     {
       "playerId": 1556,
@@ -623,7 +623,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 189380,
@@ -639,7 +639,7 @@
       "name": "Alberto Moleiro",
       "teamId": 94,
       "goals": 2,
-      "assists": 6,
+      "assists": 7,
       "penalties": null,
       "playedMatches": 16
     },
@@ -704,7 +704,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 203439,
@@ -884,7 +884,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3201,
