@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T21:36:26.746Z",
+  "fetchedUtc": "2026-12-14T14:05:27.548Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -63,7 +63,7 @@
       "name": "Borja Sainz",
       "teamId": 503,
       "goals": 7,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 14
     },
@@ -122,6 +122,24 @@
       "playedMatches": 12
     },
     {
+      "playerId": 81357,
+      "name": "Ianis Stoica",
+      "teamId": 9136,
+      "goals": 5,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 221262,
+      "name": "Victor Froholdt",
+      "teamId": 503,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 1760,
       "name": "André Silva",
       "teamId": 503,
@@ -158,15 +176,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 81357,
-      "name": "Ianis Stoica",
-      "teamId": 9136,
-      "goals": 4,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 14
-    },
-    {
       "playerId": 286507,
       "name": "João Guilherme",
       "teamId": 5527,
@@ -174,15 +183,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 221262,
-      "name": "Victor Froholdt",
-      "teamId": 503,
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 249135,
@@ -590,6 +590,15 @@
       "playedMatches": 5
     },
     {
+      "playerId": 215434,
+      "name": "Samu Aghehowa",
+      "teamId": 503,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 8
+    },
+    {
       "playerId": 192653,
       "name": "Luis Guilherme",
       "teamId": 498,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 39635,
-      "name": "Santiago Giménez",
-      "teamId": 503,
-      "goals": 1,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 9
     }
   ]
 }

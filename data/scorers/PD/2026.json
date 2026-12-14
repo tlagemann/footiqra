@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-13T21:35:49.766Z",
+  "fetchedUtc": "2026-12-14T14:05:00.093Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -171,7 +171,7 @@
       "name": "Jude Bellingham",
       "teamId": 86,
       "goals": 5,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
       "playedMatches": 16
     },
@@ -266,6 +266,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 247061,
+      "name": "Carlos Espí",
+      "teamId": 86,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
       "playerId": 274546,
       "name": "Pablo García",
       "teamId": 5335,
@@ -347,15 +356,6 @@
       "playedMatches": 16
     },
     {
-      "playerId": 247061,
-      "name": "Carlos Espí",
-      "teamId": 86,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 17
-    },
-    {
       "playerId": 82515,
       "name": "Karim Adeyemi",
       "teamId": 81,
@@ -363,6 +363,15 @@
       "assists": 4,
       "penalties": null,
       "playedMatches": 17
+    },
+    {
+      "playerId": 1556,
+      "name": "Vinicius Junior",
+      "teamId": 86,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 33038,
@@ -579,15 +588,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 1556,
-      "name": "Vinicius Junior",
-      "teamId": 86,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 244544,
