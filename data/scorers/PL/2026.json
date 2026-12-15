@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-14T14:04:51.308Z",
+  "fetchedUtc": "2026-12-15T12:02:31.340Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -50,6 +50,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 4359,
+      "name": "Oliver McBurnie",
+      "teamId": 322,
+      "goals": 7,
+      "assists": 3,
+      "penalties": 3,
+      "playedMatches": 14
+    },
+    {
       "playerId": 6396,
       "name": "Marcus Tavernier",
       "teamId": 1044,
@@ -93,15 +102,6 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 4359,
-      "name": "Oliver McBurnie",
-      "teamId": 322,
-      "goals": 6,
-      "assists": 3,
-      "penalties": 2,
-      "playedMatches": 13
     },
     {
       "playerId": 171,
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 264300,
@@ -479,7 +479,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 19334,
@@ -650,7 +650,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 178951,
@@ -812,7 +812,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 190558,
@@ -821,7 +821,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 187375,

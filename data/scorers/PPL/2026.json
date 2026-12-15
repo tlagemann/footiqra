@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-14T14:05:27.548Z",
+  "fetchedUtc": "2026-12-15T12:03:08.562Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -11,7 +11,7 @@
       "goals": 16,
       "assists": 4,
       "penalties": 4,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 32386,
@@ -38,7 +38,7 @@
       "goals": 8,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 81391,
@@ -63,6 +63,15 @@
       "name": "Borja Sainz",
       "teamId": 503,
       "goals": 7,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 144579,
+      "name": "Pau Victor Delgado",
+      "teamId": 5613,
+      "goals": 6,
       "assists": 2,
       "penalties": null,
       "playedMatches": 14
@@ -93,15 +102,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 144579,
-      "name": "Pau Victor Delgado",
-      "teamId": 5613,
-      "goals": 5,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
     },
     {
       "playerId": 45366,
@@ -320,6 +320,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 45401,
+      "name": "Ricardo Horta",
+      "teamId": 5613,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 11
+    },
+    {
       "playerId": 186459,
       "name": "Fotis Ioannidis",
       "teamId": 498,
@@ -371,7 +380,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 28770,
@@ -453,6 +462,15 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 12
+    },
+    {
+      "playerId": 157796,
+      "name": "Andreas Schjelderup",
+      "teamId": 1903,
+      "goals": 2,
+      "assists": 5,
+      "penalties": null,
+      "playedMatches": 14
     },
     {
       "playerId": 125031,
@@ -554,15 +572,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 45401,
-      "name": "Ricardo Horta",
-      "teamId": 5613,
-      "goals": 2,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 10
-    },
-    {
       "playerId": 213842,
       "name": "Markus Jensen",
       "teamId": 5529,
@@ -599,6 +608,15 @@
       "playedMatches": 8
     },
     {
+      "playerId": 206908,
+      "name": "Claudio Echeverri",
+      "teamId": 1903,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 192653,
       "name": "Luis Guilherme",
       "teamId": 498,
@@ -632,7 +650,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 262645,
@@ -819,9 +837,9 @@
       "name": "Clément Lenglet",
       "teamId": 1903,
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 273888,
@@ -830,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 188084,
@@ -860,22 +878,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 157796,
-      "name": "Andreas Schjelderup",
-      "teamId": 1903,
-      "goals": 1,
-      "assists": 5,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 38088,
       "name": "Fredrik Aursnes",
       "teamId": 1903,
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 246741,
@@ -893,15 +902,6 @@
       "goals": 1,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 147286,
-      "name": "Jakub Kiwior",
-      "teamId": 503,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
       "playedMatches": 14
     }
   ]

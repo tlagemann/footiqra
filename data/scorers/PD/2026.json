@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-14T14:05:00.093Z",
+  "fetchedUtc": "2026-12-15T12:02:37.192Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -63,9 +63,9 @@
       "name": "Roberto Fernández",
       "teamId": 80,
       "goals": 8,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 16739,
@@ -443,7 +443,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 32415,
@@ -461,7 +461,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 81299,
@@ -671,6 +671,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 157368,
+      "name": "Ilaix Moriba",
+      "teamId": 558,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
       "playerId": 3177,
       "name": "Antonio Rüdiger",
       "teamId": 86,
@@ -848,7 +857,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 159647,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 16
-    },
-    {
-      "playerId": 3201,
-      "name": "Iago Aspas",
-      "teamId": 558,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-14T14:03:48.851Z",
+  "fetchedUtc": "2026-12-15T12:01:29.705Z",
   "rows": [
     {
       "position": 1,
@@ -66,6 +66,18 @@
     },
     {
       "position": 6,
+      "teamId": 322,
+      "playedGames": 15,
+      "won": 6,
+      "draw": 6,
+      "lost": 3,
+      "points": 24,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "goalDifference": 7
+    },
+    {
+      "position": 7,
       "teamId": 341,
       "playedGames": 15,
       "won": 6,
@@ -77,7 +89,7 @@
       "goalDifference": 7
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": 61,
       "playedGames": 15,
       "won": 7,
@@ -89,7 +101,7 @@
       "goalDifference": 3
     },
     {
-      "position": 8,
+      "position": 9,
       "teamId": 58,
       "playedGames": 15,
       "won": 5,
@@ -101,7 +113,7 @@
       "goalDifference": 4
     },
     {
-      "position": 9,
+      "position": 10,
       "teamId": 67,
       "playedGames": 15,
       "won": 6,
@@ -113,7 +125,7 @@
       "goalDifference": 1
     },
     {
-      "position": 10,
+      "position": 11,
       "teamId": 1044,
       "playedGames": 15,
       "won": 6,
@@ -125,28 +137,16 @@
       "goalDifference": 0
     },
     {
-      "position": 11,
-      "teamId": 322,
-      "playedGames": 14,
-      "won": 5,
-      "draw": 6,
-      "lost": 3,
-      "points": 21,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
-      "goalDifference": 5
-    },
-    {
       "position": 12,
       "teamId": 73,
-      "playedGames": 14,
+      "playedGames": 15,
       "won": 5,
       "draw": 5,
-      "lost": 4,
+      "lost": 5,
       "points": 20,
       "goalsFor": 16,
-      "goalsAgainst": 13,
-      "goalDifference": 3
+      "goalsAgainst": 15,
+      "goalDifference": 1
     },
     {
       "position": 13,

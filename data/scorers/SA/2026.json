@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-14T14:05:07.261Z",
+  "fetchedUtc": "2026-12-15T12:02:48.302Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -20,16 +20,16 @@
       "goals": 12,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 120679,
       "name": "Nikola Krstović",
       "teamId": 102,
-      "goals": 9,
+      "goals": 10,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8685,
@@ -119,7 +119,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 157538,
@@ -257,6 +257,24 @@
       "playedMatches": 12
     },
     {
+      "playerId": 30629,
+      "name": "Eljif Elmas",
+      "teamId": 102,
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
+      "playerId": 133547,
+      "name": "Nick Woltemade",
+      "teamId": 109,
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 120722,
       "name": "Tomáš Bobček",
       "teamId": 470,
@@ -281,7 +299,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 192382,
@@ -335,7 +353,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 299423,
@@ -380,7 +398,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 154013,
@@ -398,7 +416,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 8
+      "playedMatches": 9
     },
     {
       "playerId": 44033,
@@ -437,15 +455,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 30629,
-      "name": "Eljif Elmas",
-      "teamId": 102,
-      "goals": 3,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 217678,
       "name": "Samuel Mbangula",
       "teamId": 103,
@@ -461,7 +470,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 246508,
@@ -489,15 +498,6 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 133547,
-      "name": "Nick Woltemade",
-      "teamId": 109,
-      "goals": 3,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 822,
@@ -551,7 +551,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 218474,
@@ -587,7 +587,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 32703,
@@ -617,6 +617,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 2681,
+      "name": "Gianluca Scamacca",
+      "teamId": 102,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 8658,
       "name": "Lassana Coulibaly",
       "teamId": 5890,
@@ -632,7 +641,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 114054,
@@ -650,7 +659,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 105081,
@@ -821,7 +830,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 175839,
@@ -866,7 +875,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 4121,
@@ -875,7 +884,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 8822,
@@ -894,15 +903,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 204288,
-      "name": "Nesta Elphege",
-      "teamId": 112,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }
