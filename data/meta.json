@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
   "provider": "football-data",
-  "lastSuccessfulRunUtc": "2026-12-15T12:01:22.206Z",
+  "lastSuccessfulRunUtc": "2026-12-16T05:58:08.557Z",
   "competitions": {
     "PL": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:00:29.838Z",
+      "lastSuccessUtc": "2026-12-16T05:57:16.330Z",
       "matchCount": 380
     },
     "PD": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:00:37.303Z",
+      "lastSuccessUtc": "2026-12-16T05:57:24.013Z",
       "matchCount": 380
     },
     "SA": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:00:44.805Z",
+      "lastSuccessUtc": "2026-12-16T05:57:31.211Z",
       "matchCount": 380
     },
     "BL1": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:00:52.300Z",
+      "lastSuccessUtc": "2026-12-16T05:57:38.831Z",
       "matchCount": 306
     },
     "FL1": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:00:59.803Z",
+      "lastSuccessUtc": "2026-12-16T05:57:46.205Z",
       "matchCount": 306
     },
     "CL": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:01:22.205Z",
+      "lastSuccessUtc": "2026-12-16T05:58:08.556Z",
       "matchCount": 144
     },
     "PPL": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:01:07.301Z",
+      "lastSuccessUtc": "2026-12-16T05:57:53.761Z",
       "matchCount": 306
     },
     "DED": {
       "season": 2026,
-      "lastSuccessUtc": "2026-12-15T12:01:14.802Z",
+      "lastSuccessUtc": "2026-12-16T05:58:01.272Z",
       "matchCount": 306
     }
   }
