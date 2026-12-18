@@ -1838,20 +1838,6 @@
       "lastUpdated": "2026-12-18T00:20:28.000Z"
     },
     {
-      "id": 558810,
-      "utcDate": "2026-12-06T00:00:00.000Z",
-      "status": "POSTPONED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "homeTeamId": 680,
-      "awayTeamId": 670,
-      "homeGoals": null,
-      "awayGoals": null,
-      "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-18T00:20:28.000Z"
-    },
-    {
       "id": 558815,
       "utcDate": "2026-12-06T11:15:00.000Z",
       "status": "FINISHED",
@@ -2258,20 +2244,6 @@
       "lastUpdated": "2026-12-18T00:20:28.000Z"
     },
     {
-      "id": 558778,
-      "utcDate": "2027-01-15T19:00:00.000Z",
-      "status": "TIMED",
-      "matchday": 19,
-      "stage": "REGULAR_SEASON",
-      "homeTeamId": 673,
-      "awayTeamId": 6806,
-      "homeGoals": null,
-      "awayGoals": null,
-      "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-18T00:20:28.000Z"
-    },
-    {
       "id": 558776,
       "utcDate": "2027-01-16T15:30:00.000Z",
       "status": "TIMED",
@@ -2298,6 +2270,20 @@
       "duration": "REGULAR",
       "winner": null,
       "lastUpdated": "2026-12-18T00:20:28.000Z"
+    },
+    {
+      "id": 558778,
+      "utcDate": "2027-01-16T19:00:00.000Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "homeTeamId": 673,
+      "awayTeamId": 6806,
+      "homeGoals": null,
+      "awayGoals": null,
+      "duration": "REGULAR",
+      "winner": null,
+      "lastUpdated": "2026-12-18T14:25:04.000Z"
     },
     {
       "id": 558780,
@@ -2634,6 +2620,20 @@
       "duration": "REGULAR",
       "winner": null,
       "lastUpdated": "2026-12-18T00:20:28.000Z"
+    },
+    {
+      "id": 558810,
+      "utcDate": "2027-02-05T20:00:00.000Z",
+      "status": "TIMED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "homeTeamId": 680,
+      "awayTeamId": 670,
+      "homeGoals": null,
+      "awayGoals": null,
+      "duration": "REGULAR",
+      "winner": null,
+      "lastUpdated": "2026-12-18T14:25:04.000Z"
     },
     {
       "id": 558808,
