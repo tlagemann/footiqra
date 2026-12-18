@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-18T17:46:13.790Z",
+  "fetchedUtc": "2026-12-18T22:01:33.743Z",
   "scorers": [
     {
       "playerId": 1826,
@@ -20,7 +20,7 @@
       "goals": 11,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 192207,
@@ -56,7 +56,7 @@
       "goals": 7,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 6661,
@@ -122,6 +122,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 22396,
+      "name": "Luis Díaz",
+      "teamId": 5,
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
+    },
+    {
       "playerId": 169295,
       "name": "Antonio Nusa",
       "teamId": 721,
@@ -167,13 +176,13 @@
       "playedMatches": 13
     },
     {
-      "playerId": 22396,
-      "name": "Luis Díaz",
+      "playerId": 9541,
+      "name": "Dayot Upamecano",
       "teamId": 5,
       "goals": 4,
-      "assists": 1,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 13
     },
     {
       "playerId": 150733,
@@ -182,7 +191,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 125151,
@@ -282,15 +291,6 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 9541,
-      "name": "Dayot Upamecano",
-      "teamId": 5,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 6634,
@@ -425,7 +425,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 9489,
@@ -542,7 +542,7 @@
       "goals": 2,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 144433,
@@ -623,7 +623,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 130173,
@@ -704,7 +704,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 150647,
@@ -812,7 +812,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 5
+      "playedMatches": 6
     },
     {
       "playerId": 727,
@@ -875,7 +875,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 206319,

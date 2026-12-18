@@ -2106,30 +2106,30 @@
     {
       "id": 558482,
       "utcDate": "2026-12-18T17:30:00.000Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 470,
       "awayTeamId": 110,
-      "homeGoals": 0,
-      "awayGoals": 0,
+      "homeGoals": 2,
+      "awayGoals": 6,
       "duration": "REGULAR",
-      "winner": "DRAW",
-      "lastUpdated": "2026-12-18T17:43:16.000Z"
+      "winner": "AWAY_TEAM",
+      "lastUpdated": "2026-12-18T19:27:48.000Z"
     },
     {
       "id": 558486,
       "utcDate": "2026-12-18T19:45:00.000Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 5890,
       "awayTeamId": 108,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 5,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-18T00:20:29.000Z"
+      "winner": "AWAY_TEAM",
+      "lastUpdated": "2026-12-18T21:43:48.000Z"
     },
     {
       "id": 558480,
