@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T17:06:19.728Z",
+  "fetchedUtc": "2026-12-19T21:20:13.423Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -32,21 +32,21 @@
       "playedMatches": 14
     },
     {
+      "playerId": 81391,
+      "name": "Barbero",
+      "teamId": 712,
+      "goals": 8,
+      "assists": null,
+      "penalties": 3,
+      "playedMatches": 15
+    },
+    {
       "playerId": 182123,
       "name": "Gianluca Prestianni",
       "teamId": 1903,
       "goals": 8,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 81391,
-      "name": "Barbero",
-      "teamId": 712,
-      "goals": 7,
-      "assists": null,
-      "penalties": 2,
       "playedMatches": 14
     },
     {
@@ -297,7 +297,7 @@
       "name": "Murilo",
       "teamId": 5533,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
       "playedMatches": 14
     },
@@ -362,7 +362,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 161005,
@@ -371,7 +371,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 16748,
@@ -524,7 +524,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 284599,
@@ -803,7 +803,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 133524,
@@ -902,7 +902,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     }
   ]
 }

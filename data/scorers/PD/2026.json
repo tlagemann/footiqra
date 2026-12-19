@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T17:05:52.571Z",
+  "fetchedUtc": "2026-12-19T21:19:46.244Z",
   "scorers": [
     {
       "playerId": 37428,
       "name": "Raphinha",
       "teamId": 81,
-      "goals": 22,
-      "assists": 3,
+      "goals": 24,
+      "assists": 4,
       "penalties": 5,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 3374,
@@ -47,7 +47,7 @@
       "goals": 10,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2237,
@@ -65,6 +65,15 @@
       "goals": 9,
       "assists": 1,
       "penalties": null,
+      "playedMatches": 17
+    },
+    {
+      "playerId": 136646,
+      "name": "Georges Mikautadze",
+      "teamId": 94,
+      "goals": 8,
+      "assists": 1,
+      "penalties": 2,
       "playedMatches": 17
     },
     {
@@ -122,22 +131,13 @@
       "playedMatches": 12
     },
     {
-      "playerId": 136646,
-      "name": "Georges Mikautadze",
-      "teamId": 94,
-      "goals": 6,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 17
-    },
-    {
       "playerId": 82516,
       "name": "Luka Sučić",
       "teamId": 92,
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 214497,
@@ -218,7 +218,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 175941,
@@ -290,7 +290,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 156746,
@@ -317,7 +317,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 133276,
@@ -342,7 +342,7 @@
       "name": "Nicolas Pépé",
       "teamId": 94,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 14
     },
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 1556,
@@ -488,7 +488,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 277484,
@@ -506,7 +506,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 127657,
@@ -525,6 +525,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 16
+    },
+    {
+      "playerId": 186564,
+      "name": "Carlos Romero",
+      "teamId": 94,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 9870,
@@ -644,6 +653,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 2000,
+      "name": "João Cancelo",
+      "teamId": 81,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 18
+    },
+    {
       "playerId": 189380,
       "name": "Carlos Dotor",
       "teamId": 84,
@@ -704,7 +722,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 69837,
@@ -740,7 +758,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 203439,
@@ -788,15 +806,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 186564,
-      "name": "Carlos Romero",
-      "teamId": 94,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
       "playerId": 226202,
       "name": "Ángel Pérez",
       "teamId": 263,
@@ -804,6 +813,15 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 119093,
+      "name": "Aimar Oroz",
+      "teamId": 79,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 8
     },
     {
       "playerId": 7884,
@@ -885,24 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 2
-    },
-    {
-      "playerId": 38625,
-      "name": "Chidera Ejuke",
-      "teamId": 559,
-      "goals": 1,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 17
-    },
-    {
-      "playerId": 220538,
-      "name": "Álex Calatrava",
-      "teamId": 80,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     }
   ]
 }

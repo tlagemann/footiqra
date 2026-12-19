@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T17:05:42.567Z",
+  "fetchedUtc": "2026-12-19T21:19:36.245Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -257,6 +257,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 3992,
+      "name": "James Maddison",
+      "teamId": 73,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 138036,
       "name": "Rodrigo Muniz",
       "teamId": 63,
@@ -309,6 +318,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 10
+    },
+    {
+      "playerId": 7459,
+      "name": "Cody Gakpo",
+      "teamId": 64,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 11
     },
     {
       "playerId": 16347,
@@ -473,15 +491,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 3992,
-      "name": "James Maddison",
-      "teamId": 73,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 177305,
       "name": "Dango Ouattara",
       "teamId": 402,
@@ -504,7 +513,7 @@
       "name": "Florian Wirtz",
       "teamId": 64,
       "goals": 3,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
       "playedMatches": 16
     },
@@ -867,15 +876,6 @@
       "assists": 5,
       "penalties": null,
       "playedMatches": 16
-    },
-    {
-      "playerId": 7459,
-      "name": "Cody Gakpo",
-      "teamId": 64,
-      "goals": 1,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 217658,

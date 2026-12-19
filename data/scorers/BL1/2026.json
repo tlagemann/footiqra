@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T17:06:07.742Z",
+  "fetchedUtc": "2026-12-19T21:19:56.393Z",
   "scorers": [
     {
       "playerId": 1826,
@@ -59,6 +59,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 8484,
+      "name": "Christopher Nkunku",
+      "teamId": 721,
+      "goals": 8,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 13
+    },
+    {
       "playerId": 113765,
       "name": "Michael Olise",
       "teamId": 5,
@@ -104,15 +113,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 8484,
-      "name": "Christopher Nkunku",
-      "teamId": 721,
-      "goals": 6,
-      "assists": 3,
-      "penalties": 1,
-      "playedMatches": 13
-    },
-    {
       "playerId": 178783,
       "name": "Romulo Cruz",
       "teamId": 721,
@@ -135,7 +135,7 @@
       "name": "Antonio Nusa",
       "teamId": 721,
       "goals": 5,
-      "assists": 7,
+      "assists": 8,
       "penalties": 2,
       "playedMatches": 14
     },
@@ -297,7 +297,7 @@
       "name": "Christoph Baumgartner",
       "teamId": 721,
       "goals": 4,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 8
     },
