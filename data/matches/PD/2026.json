@@ -2283,7 +2283,7 @@
       "awayGoals": 0,
       "duration": "REGULAR",
       "winner": "HOME_TEAM",
-      "lastUpdated": "2026-12-19T15:00:36.000Z"
+      "lastUpdated": "2026-12-19T23:25:08.000Z"
     },
     {
       "id": 564791,
@@ -2297,7 +2297,7 @@
       "awayGoals": 2,
       "duration": "REGULAR",
       "winner": "AWAY_TEAM",
-      "lastUpdated": "2026-12-19T17:17:08.000Z"
+      "lastUpdated": "2026-12-19T23:25:08.000Z"
     },
     {
       "id": 564792,
@@ -2311,21 +2311,21 @@
       "awayGoals": 3,
       "duration": "REGULAR",
       "winner": "AWAY_TEAM",
-      "lastUpdated": "2026-12-19T19:34:12.000Z"
+      "lastUpdated": "2026-12-19T23:25:08.000Z"
     },
     {
       "id": 564793,
       "utcDate": "2026-12-19T20:00:00.000Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 81,
       "awayTeamId": 92,
-      "homeGoals": 2,
+      "homeGoals": 3,
       "awayGoals": 0,
       "duration": "REGULAR",
       "winner": "HOME_TEAM",
-      "lastUpdated": "2026-12-19T21:01:08.000Z"
+      "lastUpdated": "2026-12-19T23:25:08.000Z"
     },
     {
       "id": 564795,

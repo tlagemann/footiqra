@@ -2017,7 +2017,7 @@
       "awayGoals": 3,
       "duration": "REGULAR",
       "winner": "AWAY_TEAM",
-      "lastUpdated": "2026-12-19T17:28:20.000Z"
+      "lastUpdated": "2026-12-19T23:25:03.000Z"
     },
     {
       "id": 558793,
@@ -2031,12 +2031,12 @@
       "awayGoals": 2,
       "duration": "REGULAR",
       "winner": "AWAY_TEAM",
-      "lastUpdated": "2026-12-19T19:44:52.000Z"
+      "lastUpdated": "2026-12-19T23:25:03.000Z"
     },
     {
       "id": 558799,
       "utcDate": "2026-12-19T20:00:00.000Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 676,
@@ -2045,7 +2045,7 @@
       "awayGoals": 0,
       "duration": "REGULAR",
       "winner": "DRAW",
-      "lastUpdated": "2026-12-19T21:17:08.000Z"
+      "lastUpdated": "2026-12-19T23:25:03.000Z"
     },
     {
       "id": 558798,

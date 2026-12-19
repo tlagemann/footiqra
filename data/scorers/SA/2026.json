@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T21:19:49.634Z",
+  "fetchedUtc": "2026-12-19T23:57:53.661Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -752,6 +752,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 150791,
+      "name": "Francisco Conceição",
+      "teamId": 109,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 1886,
       "name": "Riccardo Orsolini",
       "teamId": 103,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 13
-    },
-    {
-      "playerId": 8822,
-      "name": "Armand Lauriente",
-      "teamId": 471,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 16
     }
   ]
 }

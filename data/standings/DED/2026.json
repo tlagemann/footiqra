@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T21:19:17.248Z",
+  "fetchedUtc": "2026-12-19T23:57:17.338Z",
   "rows": [
     {
       "position": 1,
@@ -31,11 +31,11 @@
     {
       "position": 3,
       "teamId": 673,
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 10,
-      "draw": 3,
+      "draw": 4,
       "lost": 3,
-      "points": 33,
+      "points": 34,
       "goalsFor": 34,
       "goalsAgainst": 19,
       "goalDifference": 15
@@ -151,11 +151,11 @@
     {
       "position": 13,
       "teamId": 676,
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 5,
-      "draw": 3,
+      "draw": 4,
       "lost": 8,
-      "points": 18,
+      "points": 19,
       "goalsFor": 28,
       "goalsAgainst": 44,
       "goalDifference": -16
