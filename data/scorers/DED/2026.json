@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T12:07:02.345Z",
+  "fetchedUtc": "2026-12-19T17:06:36.701Z",
   "scorers": [
     {
       "playerId": 41302,
@@ -56,7 +56,7 @@
       "goals": 9,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 120981,
@@ -119,7 +119,7 @@
       "goals": 7,
       "assists": 3,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 181984,
@@ -164,7 +164,7 @@
       "goals": 6,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 169190,
@@ -191,7 +191,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 150305,
@@ -230,6 +230,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 191155,
+      "name": "Irakli Yegoian",
+      "teamId": 670,
+      "goals": 5,
+      "assists": 7,
+      "penalties": 2,
+      "playedMatches": 16
+    },
+    {
       "playerId": 165131,
       "name": "Devin Haen",
       "teamId": 672,
@@ -252,9 +261,9 @@
       "name": "Aymen Sliti",
       "teamId": 670,
       "goals": 5,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7841,
@@ -282,15 +291,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 191155,
-      "name": "Irakli Yegoian",
-      "teamId": 670,
-      "goals": 4,
-      "assists": 7,
-      "penalties": 2,
-      "playedMatches": 15
     },
     {
       "playerId": 57281,
@@ -362,7 +362,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 151613,
@@ -425,7 +425,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 184643,
@@ -533,7 +533,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 7564,
@@ -612,9 +612,9 @@
       "name": "Calvin Stengs",
       "teamId": 682,
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 182186,
@@ -632,7 +632,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 117796,
@@ -659,7 +659,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 171440,
@@ -740,7 +740,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 53469,
@@ -803,7 +803,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7468,
@@ -857,7 +857,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7350,

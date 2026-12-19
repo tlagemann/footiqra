@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T12:06:28.183Z",
+  "fetchedUtc": "2026-12-19T17:05:58.193Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -65,7 +65,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3220,
@@ -92,7 +92,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3368,
@@ -146,7 +146,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 128007,
@@ -218,7 +218,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 250304,
@@ -236,7 +236,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 247056,
@@ -245,7 +245,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 1911,
@@ -255,6 +255,15 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 16
+    },
+    {
+      "playerId": 44033,
+      "name": "Kristian Thorstvedt",
+      "teamId": 471,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 7905,
@@ -335,7 +344,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7567,
@@ -353,7 +362,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 152770,
@@ -380,7 +389,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 211564,
@@ -399,6 +408,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 11
+    },
+    {
+      "playerId": 114054,
+      "name": "Sebastiano Esposito",
+      "teamId": 471,
+      "goals": 3,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "playerId": 152738,
@@ -444,15 +462,6 @@
       "assists": null,
       "penalties": 2,
       "playedMatches": 9
-    },
-    {
-      "playerId": 44033,
-      "name": "Kristian Thorstvedt",
-      "teamId": 471,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
     },
     {
       "playerId": 99013,
@@ -551,7 +560,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2202,
@@ -560,7 +569,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 7693,
@@ -578,7 +587,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 2230,
@@ -662,15 +671,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 114054,
-      "name": "Sebastiano Esposito",
-      "teamId": 471,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 8990,
       "name": "Edon Zhegrova",
       "teamId": 109,
@@ -684,9 +684,9 @@
       "name": "Kieron Bowie",
       "teamId": 471,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 165857,
@@ -695,7 +695,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 187208,
@@ -875,7 +875,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 272213,
@@ -902,7 +902,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     }
   ]
 }

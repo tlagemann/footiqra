@@ -2,16 +2,25 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T12:06:10.487Z",
+  "fetchedUtc": "2026-12-19T17:05:42.567Z",
   "scorers": [
     {
       "playerId": 38101,
       "name": "Erling Haaland",
       "teamId": 65,
-      "goals": 13,
+      "goals": 15,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
+    },
+    {
+      "playerId": 7839,
+      "name": "Dominic Calvert-Lewin",
+      "teamId": 341,
+      "goals": 9,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 16
     },
     {
       "playerId": 152515,
@@ -21,6 +30,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
+    },
+    {
+      "playerId": 8076,
+      "name": "Harvey Barnes",
+      "teamId": 67,
+      "goals": 8,
+      "assists": 3,
+      "penalties": 1,
+      "playedMatches": 16
     },
     {
       "playerId": 171995,
@@ -38,15 +56,6 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 7839,
-      "name": "Dominic Calvert-Lewin",
-      "teamId": 341,
-      "goals": 7,
-      "assists": 2,
-      "penalties": 1,
       "playedMatches": 15
     },
     {
@@ -65,7 +74,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 82140,
@@ -75,15 +84,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 8076,
-      "name": "Harvey Barnes",
-      "teamId": 67,
-      "goals": 6,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 16
     },
     {
       "playerId": 260718,
@@ -101,7 +101,7 @@
       "goals": 6,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 171,
@@ -146,7 +146,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8273,
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 264300,
@@ -254,7 +254,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 138036,
@@ -263,7 +263,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 150599,
@@ -317,7 +317,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 77641,
@@ -344,7 +344,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 83599,
@@ -398,7 +398,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 1684,
@@ -423,7 +423,7 @@
       "name": "Thiago",
       "teamId": 402,
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 13
     },
@@ -441,9 +441,9 @@
       "name": "Enzo Fernández",
       "teamId": 65,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 97535,
@@ -479,7 +479,25 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 177305,
+      "name": "Dango Ouattara",
+      "teamId": 402,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 113632,
+      "name": "Tatsuhiro Sakamoto",
+      "teamId": 1076,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 19334,
@@ -488,7 +506,16 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
+    },
+    {
+      "playerId": 213511,
+      "name": "Matias Fernandez-Pardo",
+      "teamId": 67,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 4158,
@@ -551,7 +578,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 137068,
@@ -605,7 +632,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 4417,
@@ -614,7 +641,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 3320,
@@ -650,7 +677,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 178951,
@@ -683,24 +710,6 @@
       "playerId": 23128,
       "name": "Gabriel Magalhães",
       "teamId": 57,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 177305,
-      "name": "Dango Ouattara",
-      "teamId": 402,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 113632,
-      "name": "Tatsuhiro Sakamoto",
-      "teamId": 1076,
       "goals": 2,
       "assists": null,
       "penalties": null,
@@ -740,7 +749,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8251,
@@ -767,7 +776,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 170440,
@@ -797,22 +806,13 @@
       "playedMatches": 9
     },
     {
-      "playerId": 213511,
-      "name": "Matias Fernandez-Pardo",
-      "teamId": 67,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
-    },
-    {
       "playerId": 6451,
       "name": "Semi Ajayi",
       "teamId": 322,
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 190558,
@@ -821,7 +821,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 187375,
@@ -839,7 +839,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 204348,
@@ -857,16 +857,16 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 122266,
       "name": "Joško Gvardiol",
       "teamId": 65,
       "goals": 1,
-      "assists": 4,
+      "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7459,
@@ -875,7 +875,7 @@
       "goals": 1,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 217658,
@@ -884,7 +884,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 161088,
@@ -893,7 +893,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 3316,

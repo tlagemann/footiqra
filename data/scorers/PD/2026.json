@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-19T12:06:19.013Z",
+  "fetchedUtc": "2026-12-19T17:05:52.571Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -56,16 +56,16 @@
       "goals": 10,
       "assists": null,
       "penalties": 5,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 180218,
       "name": "Roberto Fernández",
       "teamId": 80,
-      "goals": 8,
+      "goals": 9,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 16739,
@@ -128,7 +128,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 82516,
@@ -263,7 +263,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 247061,
@@ -329,13 +329,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 31913,
+      "name": "Ruben Vargas",
+      "teamId": 559,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 11
+    },
+    {
       "playerId": 8412,
       "name": "Nicolas Pépé",
       "teamId": 94,
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 213217,
@@ -389,7 +398,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 157135,
@@ -468,7 +477,7 @@
       "name": "Youssouf Fofana",
       "teamId": 559,
       "goals": 3,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
       "playedMatches": 14
     },
@@ -518,22 +527,13 @@
       "playedMatches": 16
     },
     {
-      "playerId": 31913,
-      "name": "Ruben Vargas",
-      "teamId": 559,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
-    },
-    {
       "playerId": 9870,
       "name": "Arnaut Danjuma",
       "teamId": 95,
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 212769,
@@ -578,7 +578,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 33132,
@@ -659,7 +659,7 @@
       "goals": 2,
       "assists": 7,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 137485,
@@ -695,7 +695,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 33148,
@@ -714,6 +714,15 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 16
+    },
+    {
+      "playerId": 187311,
+      "name": "Robbie Ure",
+      "teamId": 559,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 17
     },
     {
       "playerId": 206721,
@@ -749,7 +758,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 98571,
@@ -785,7 +794,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 226202,
@@ -828,7 +837,7 @@
       "name": "Jon Guridi",
       "teamId": 559,
       "goals": 1,
-      "assists": null,
+      "assists": 1,
       "penalties": 1,
       "playedMatches": 15
     },
@@ -857,7 +866,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 159647,
@@ -882,7 +891,7 @@
       "name": "Chidera Ejuke",
       "teamId": 559,
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 17
     },
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 264254,
-      "name": "Chupete",
-      "teamId": 84,
-      "goals": 1,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 16
     }
   ]
 }

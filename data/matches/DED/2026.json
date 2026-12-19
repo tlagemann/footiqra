@@ -2008,16 +2008,16 @@
     {
       "id": 558800,
       "utcDate": "2026-12-19T15:30:00.000Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 670,
       "awayTeamId": 682,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 2,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-19T00:20:31.000Z"
+      "winner": "AWAY_TEAM",
+      "lastUpdated": "2026-12-19T17:03:16.000Z"
     },
     {
       "id": 558793,
