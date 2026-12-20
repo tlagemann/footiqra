@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T12:16:31.370Z",
+  "fetchedUtc": "2026-12-20T17:23:50.259Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -68,6 +68,15 @@
       "playedMatches": 17
     },
     {
+      "playerId": 221308,
+      "name": "Adrián",
+      "teamId": 84,
+      "goals": 9,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 136646,
       "name": "Georges Mikautadze",
       "teamId": 94,
@@ -83,7 +92,7 @@
       "goals": 8,
       "assists": 2,
       "penalties": 5,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 7801,
@@ -119,16 +128,7 @@
       "goals": 7,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 221308,
-      "name": "Adrián",
-      "teamId": 84,
-      "goals": 7,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 16
     },
     {
       "playerId": 82516,
@@ -146,7 +146,7 @@
       "goals": 6,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 2294,
@@ -182,7 +182,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 180282,
@@ -191,7 +191,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 169162,
@@ -207,9 +207,9 @@
       "name": "Jonathan David",
       "teamId": 78,
       "goals": 5,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 3236,
@@ -230,13 +230,22 @@
       "playedMatches": 13
     },
     {
+      "playerId": 133276,
+      "name": "Jorge de Frutos",
+      "teamId": 87,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 11733,
       "name": "Toni Martínez",
       "teamId": 263,
       "goals": 5,
       "assists": null,
       "penalties": 3,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8474,
@@ -245,7 +254,7 @@
       "goals": 4,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 32312,
@@ -299,7 +308,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 66,
@@ -318,15 +327,6 @@
       "assists": 5,
       "penalties": 1,
       "playedMatches": 17
-    },
-    {
-      "playerId": 133276,
-      "name": "Jorge de Frutos",
-      "teamId": 87,
-      "goals": 4,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 15
     },
     {
       "playerId": 31913,
@@ -353,7 +353,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 128731,
@@ -434,7 +434,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 32629,
@@ -452,7 +452,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 32415,
@@ -470,7 +470,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 81299,
@@ -551,7 +551,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 185105,
@@ -578,7 +578,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 32719,
@@ -596,7 +596,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 244544,
@@ -605,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 98741,
@@ -614,7 +614,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 101182,
@@ -647,6 +647,15 @@
       "playerId": 131041,
       "name": "Troy Parrott",
       "teamId": 90,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
+      "playerId": 213280,
+      "name": "Adrià Pedrosa",
+      "teamId": 87,
       "goals": 2,
       "assists": 1,
       "penalties": null,
@@ -686,7 +695,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 157368,
@@ -695,7 +704,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 3177,
@@ -767,7 +776,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 33270,
@@ -812,7 +821,7 @@
       "goals": 2,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 119093,
@@ -839,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 290184,
@@ -893,16 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
-    },
-    {
-      "playerId": 244751,
-      "name": "Oso",
-      "teamId": 559,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 2
+      "playedMatches": 13
     }
   ]
 }

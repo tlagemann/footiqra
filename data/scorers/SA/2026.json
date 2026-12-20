@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T12:16:39.137Z",
+  "fetchedUtc": "2026-12-20T17:23:55.378Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -17,10 +17,10 @@
       "playerId": 252836,
       "name": "Gustavo Varela",
       "teamId": 5911,
-      "goals": 12,
+      "goals": 13,
       "assists": 1,
       "penalties": 3,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 120679,
@@ -128,7 +128,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 2200,
@@ -146,7 +146,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 128007,
@@ -191,7 +191,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2158,
@@ -353,7 +353,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 156912,
@@ -374,13 +374,22 @@
       "playedMatches": 14
     },
     {
+      "playerId": 2230,
+      "name": "Rolando Mandragora",
+      "teamId": 586,
+      "goals": 3,
+      "assists": 2,
+      "penalties": 1,
+      "playedMatches": 14
+    },
+    {
       "playerId": 265567,
       "name": "Jay Robinson",
       "teamId": 5911,
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 299423,
@@ -408,6 +417,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 11
+    },
+    {
+      "playerId": 82132,
+      "name": "Akor Adams",
+      "teamId": 454,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 114054,
@@ -443,7 +461,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 154013,
@@ -488,14 +506,14 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 217678,
       "name": "Samuel Mbangula",
       "teamId": 103,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 13
     },
@@ -524,7 +542,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 245324,
@@ -542,7 +560,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2097,
@@ -599,15 +617,6 @@
       "playedMatches": 10
     },
     {
-      "playerId": 2230,
-      "name": "Rolando Mandragora",
-      "teamId": 586,
-      "goals": 2,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 2193,
       "name": "Matteo Politano",
       "teamId": 113,
@@ -635,13 +644,13 @@
       "playedMatches": 16
     },
     {
-      "playerId": 82132,
-      "name": "Akor Adams",
-      "teamId": 454,
+      "playerId": 102591,
+      "name": "Roberto Piccoli",
+      "teamId": 103,
       "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 13
     },
     {
       "playerId": 188464,
@@ -650,7 +659,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2681,
@@ -677,7 +686,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8990,
@@ -713,7 +722,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 167689,
@@ -731,7 +740,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 102395,
@@ -848,7 +857,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 175839,
@@ -866,7 +875,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 129635,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 16
-    },
-    {
-      "playerId": 4121,
-      "name": "Jérémie Boga",
-      "teamId": 109,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
     }
   ]
 }
