@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T17:24:17.346Z",
+  "fetchedUtc": "2026-12-20T21:39:19.673Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -68,6 +68,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 182080,
+      "name": "Leandro Antonetti",
+      "teamId": 9136,
+      "goals": 6,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 144579,
       "name": "Pau Victor Delgado",
       "teamId": 5613,
@@ -95,15 +104,6 @@
       "playedMatches": 12
     },
     {
-      "playerId": 182080,
-      "name": "Leandro Antonetti",
-      "teamId": 9136,
-      "goals": 5,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
       "playerId": 45366,
       "name": "André Clovis",
       "teamId": 5527,
@@ -119,7 +119,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 81357,
@@ -281,7 +281,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 180185,
@@ -353,7 +353,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 140169,
@@ -372,6 +372,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 261190,
+      "name": "Simo",
+      "teamId": 5575,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 16748,
@@ -398,7 +407,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 128825,
@@ -443,7 +452,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 118015,
@@ -452,7 +461,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 227024,
@@ -461,7 +470,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 157796,
@@ -488,7 +497,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 275465,
@@ -560,7 +569,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 154741,
@@ -695,7 +704,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 45671,
@@ -732,15 +741,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 12
-    },
-    {
-      "playerId": 261190,
-      "name": "Simo",
-      "teamId": 5575,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 10
     },
     {
       "playerId": 211950,

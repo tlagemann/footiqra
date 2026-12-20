@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T17:23:50.259Z",
+  "fetchedUtc": "2026-12-20T21:38:52.136Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -17,10 +17,10 @@
       "playerId": 3374,
       "name": "Kylian Mbappé",
       "teamId": 86,
-      "goals": 15,
-      "assists": 3,
-      "penalties": 4,
-      "playedMatches": 17
+      "goals": 17,
+      "assists": 4,
+      "penalties": 5,
+      "playedMatches": 18
     },
     {
       "playerId": 265516,
@@ -86,6 +86,15 @@
       "playedMatches": 17
     },
     {
+      "playerId": 11113,
+      "name": "Lucas Boyé",
+      "teamId": 263,
+      "goals": 8,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 16
+    },
+    {
       "playerId": 16739,
       "name": "Alejandro Grimaldo",
       "teamId": 78,
@@ -101,7 +110,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 213278,
@@ -122,13 +131,13 @@
       "playedMatches": 16
     },
     {
-      "playerId": 11113,
-      "name": "Lucas Boyé",
-      "teamId": 263,
-      "goals": 7,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 16
+      "playerId": 125010,
+      "name": "Jude Bellingham",
+      "teamId": 86,
+      "goals": 6,
+      "assists": 6,
+      "penalties": null,
+      "playedMatches": 17
     },
     {
       "playerId": 82516,
@@ -158,20 +167,20 @@
       "playedMatches": 16
     },
     {
+      "playerId": 11733,
+      "name": "Toni Martínez",
+      "teamId": 263,
+      "goals": 6,
+      "assists": null,
+      "penalties": 3,
+      "playedMatches": 16
+    },
+    {
       "playerId": 213043,
       "name": "Isaac",
       "teamId": 559,
       "goals": 5,
       "assists": 2,
-      "penalties": null,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 125010,
-      "name": "Jude Bellingham",
-      "teamId": 86,
-      "goals": 5,
-      "assists": 6,
       "penalties": null,
       "playedMatches": 16
     },
@@ -198,9 +207,9 @@
       "name": "Arda Guler",
       "teamId": 86,
       "goals": 5,
-      "assists": 7,
+      "assists": 8,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 8924,
@@ -239,15 +248,6 @@
       "playedMatches": 15
     },
     {
-      "playerId": 11733,
-      "name": "Toni Martínez",
-      "teamId": 263,
-      "goals": 5,
-      "assists": null,
-      "penalties": 3,
-      "playedMatches": 16
-    },
-    {
       "playerId": 8474,
       "name": "Mariano Díaz",
       "teamId": 263,
@@ -281,7 +281,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 274546,
@@ -365,6 +365,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 33132,
+      "name": "Enes Ünal",
+      "teamId": 82,
+      "goals": 3,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 16
+    },
+    {
       "playerId": 82515,
       "name": "Karim Adeyemi",
       "teamId": 81,
@@ -380,7 +389,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 33038,
@@ -497,7 +506,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 3259,
@@ -524,7 +533,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 186564,
@@ -588,15 +597,6 @@
       "assists": null,
       "penalties": 1,
       "playedMatches": 15
-    },
-    {
-      "playerId": 33132,
-      "name": "Enes Ünal",
-      "teamId": 82,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 16
     },
     {
       "playerId": 244544,
@@ -713,7 +713,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 7936,
@@ -740,7 +740,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 187311,
@@ -819,7 +819,7 @@
       "name": "Ángel Pérez",
       "teamId": 263,
       "goals": 2,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
       "playedMatches": 16
     },

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T17:24:25.087Z",
+  "fetchedUtc": "2026-12-20T21:39:27.427Z",
   "scorers": [
     {
       "playerId": 188914,
@@ -95,6 +95,15 @@
       "playedMatches": 14
     },
     {
+      "playerId": 119731,
+      "name": "Ricardo Pepi",
+      "teamId": 674,
+      "goals": 8,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 14
+    },
+    {
       "playerId": 178013,
       "name": "Rafik el Arguioui",
       "teamId": 1909,
@@ -110,7 +119,7 @@
       "goals": 8,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 244466,
@@ -128,16 +137,7 @@
       "goals": 7,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 119731,
-      "name": "Ricardo Pepi",
-      "teamId": 674,
-      "goals": 7,
-      "assists": 1,
-      "penalties": 2,
-      "playedMatches": 13
+      "playedMatches": 16
     },
     {
       "playerId": 215554,
@@ -362,7 +362,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 144445,
@@ -569,7 +569,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 221343,
@@ -587,7 +587,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 124715,
@@ -713,7 +713,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 282165,
@@ -749,7 +749,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 188075,
@@ -803,7 +803,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 214386,
@@ -821,7 +821,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 190468,
@@ -902,7 +902,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     }
   ]
 }

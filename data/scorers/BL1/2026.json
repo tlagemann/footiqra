@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "BL1",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T17:24:04.175Z",
+  "fetchedUtc": "2026-12-20T21:39:10.259Z",
   "scorers": [
     {
       "playerId": 1826,
@@ -245,7 +245,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 9452,
@@ -299,7 +299,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 56829,
@@ -491,6 +491,15 @@
       "playedMatches": 12
     },
     {
+      "playerId": 152811,
+      "name": "Leopold Querfeld",
+      "teamId": 28,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 7029,
       "name": "Tim Skarke",
       "teamId": 28,
@@ -569,7 +578,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 182225,
@@ -603,9 +612,9 @@
       "name": "Adil Aouchiche",
       "teamId": 6,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 193605,
@@ -677,7 +686,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 48988,
@@ -686,7 +695,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 175704,
@@ -857,7 +866,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 230352,
@@ -869,6 +878,15 @@
       "playedMatches": 11
     },
     {
+      "playerId": 3354,
+      "name": "Hwang Heechan",
+      "teamId": 6,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 12
+    },
+    {
       "playerId": 1858,
       "name": "Emmanuel Latte Lath",
       "teamId": 28,
@@ -878,15 +896,6 @@
       "playedMatches": 12
     },
     {
-      "playerId": 152811,
-      "name": "Leopold Querfeld",
-      "teamId": 28,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
       "playerId": 30548,
       "name": "Ozan Kabak",
       "teamId": 2,
@@ -894,15 +903,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 172452,
-      "name": "Ioannis Konstantelias",
-      "teamId": 4,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 1
     }
   ]
 }

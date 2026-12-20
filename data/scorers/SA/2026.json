@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T17:23:55.378Z",
+  "fetchedUtc": "2026-12-20T21:38:54.559Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -26,10 +26,10 @@
       "playerId": 120679,
       "name": "Nikola Krstović",
       "teamId": 102,
-      "goals": 10,
+      "goals": 11,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8685,
@@ -212,6 +212,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 7905,
+      "name": "Scott McTominay",
+      "teamId": 113,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 133547,
       "name": "Nick Woltemade",
       "teamId": 109,
@@ -228,6 +237,15 @@
       "assists": 2,
       "penalties": 1,
       "playedMatches": 13
+    },
+    {
+      "playerId": 152770,
+      "name": "Rasmus Højlund",
+      "teamId": 113,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 250304,
@@ -266,6 +284,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 1747,
+      "name": "Franck Kessié",
+      "teamId": 102,
+      "goals": 4,
+      "assists": null,
+      "penalties": 3,
+      "playedMatches": 10
+    },
+    {
       "playerId": 44033,
       "name": "Kristian Thorstvedt",
       "teamId": 471,
@@ -273,15 +300,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 7905,
-      "name": "Scott McTominay",
-      "teamId": 113,
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 16346,
@@ -299,7 +317,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 120722,
@@ -351,7 +369,7 @@
       "name": "Jurgen Ekkelenkamp",
       "teamId": 115,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
       "playedMatches": 16
     },
@@ -363,15 +381,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 16
-    },
-    {
-      "playerId": 152770,
-      "name": "Rasmus Højlund",
-      "teamId": 113,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
     },
     {
       "playerId": 2230,
@@ -482,15 +491,6 @@
       "playedMatches": 14
     },
     {
-      "playerId": 1747,
-      "name": "Franck Kessié",
-      "teamId": 102,
-      "goals": 3,
-      "assists": null,
-      "penalties": 2,
-      "playedMatches": 9
-    },
-    {
       "playerId": 99013,
       "name": "Tommaso Pobega",
       "teamId": 103,
@@ -524,7 +524,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 246508,
@@ -558,7 +558,7 @@
       "name": "Hassane Kamara",
       "teamId": 115,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 16
     },
@@ -621,9 +621,9 @@
       "name": "Matteo Politano",
       "teamId": 113,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 81440,
@@ -632,7 +632,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 32703,
@@ -668,7 +668,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 8658,
@@ -732,6 +732,15 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 14
+    },
+    {
+      "playerId": 274050,
+      "name": "Idrissa Guèye",
+      "teamId": 115,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 6
     },
     {
       "playerId": 59075,
@@ -893,15 +902,6 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 272213,
-      "name": "Kerim Alajbegović",
-      "teamId": 109,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
       "playedMatches": 16
     }
   ]

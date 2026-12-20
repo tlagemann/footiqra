@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T17:23:40.838Z",
+  "fetchedUtc": "2026-12-20T21:38:46.964Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -59,6 +59,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 3257,
+      "name": "Bruno Fernandes",
+      "teamId": 66,
+      "goals": 7,
+      "assists": 4,
+      "penalties": 3,
+      "playedMatches": 16
+    },
+    {
       "playerId": 4359,
       "name": "Oliver McBurnie",
       "teamId": 322,
@@ -66,6 +75,15 @@
       "assists": 3,
       "penalties": 3,
       "playedMatches": 14
+    },
+    {
+      "playerId": 171,
+      "name": "Kai Havertz",
+      "teamId": 57,
+      "goals": 6,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 16
     },
     {
       "playerId": 6396,
@@ -95,15 +113,6 @@
       "playedMatches": 16
     },
     {
-      "playerId": 3257,
-      "name": "Bruno Fernandes",
-      "teamId": 66,
-      "goals": 6,
-      "assists": 4,
-      "penalties": 3,
-      "playedMatches": 16
-    },
-    {
       "playerId": 260718,
       "name": "Alysson",
       "teamId": 58,
@@ -119,15 +128,6 @@
       "goals": 6,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 171,
-      "name": "Kai Havertz",
-      "teamId": 57,
-      "goals": 5,
-      "assists": 1,
-      "penalties": 1,
       "playedMatches": 16
     },
     {

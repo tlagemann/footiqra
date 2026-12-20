@@ -1784,7 +1784,7 @@
     {
       "id": 567390,
       "utcDate": "2026-12-20T15:30:00.000Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 5529,
@@ -1793,35 +1793,35 @@
       "awayGoals": 1,
       "duration": "REGULAR",
       "winner": "DRAW",
-      "lastUpdated": "2026-12-20T17:20:20.000Z"
+      "lastUpdated": "2026-12-20T17:34:12.000Z"
     },
     {
       "id": 567386,
       "utcDate": "2026-12-20T18:00:00.000Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 9136,
       "awayTeamId": 5575,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 1,
+      "awayGoals": 1,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-20T00:20:30.000Z"
+      "winner": "DRAW",
+      "lastUpdated": "2026-12-20T20:04:04.000Z"
     },
     {
       "id": 567389,
       "utcDate": "2026-12-20T20:30:00.000Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 5530,
       "awayTeamId": 5543,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 0,
+      "awayGoals": 0,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-20T00:20:30.000Z"
+      "winner": "DRAW",
+      "lastUpdated": "2026-12-20T21:21:56.000Z"
     },
     {
       "id": 567383,
