@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T05:01:12.396Z",
+  "fetchedUtc": "2026-12-20T12:16:39.137Z",
   "scorers": [
     {
       "playerId": 7457,
@@ -64,6 +64,15 @@
       "teamId": 7397,
       "goals": 7,
       "assists": 1,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 157538,
+      "name": "Mateo Pellegrino",
+      "teamId": 99,
+      "goals": 7,
+      "assists": null,
       "penalties": null,
       "playedMatches": 16
     },
@@ -138,15 +147,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 14
-    },
-    {
-      "playerId": 157538,
-      "name": "Mateo Pellegrino",
-      "teamId": 99,
-      "goals": 6,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
     },
     {
       "playerId": 128007,
@@ -236,7 +236,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 182192,
@@ -434,7 +434,7 @@
       "goals": 3,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 97869,
@@ -497,7 +497,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 129947,
@@ -515,7 +515,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2013,
@@ -747,9 +747,9 @@
       "name": "Álex Jiménez",
       "teamId": 99,
       "goals": 2,
-      "assists": 3,
+      "assists": 4,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 150791,

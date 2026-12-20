@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "DED",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T05:01:41.254Z",
+  "fetchedUtc": "2026-12-20T12:17:08.904Z",
   "scorers": [
     {
       "playerId": 41302,
@@ -254,7 +254,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 272162,
@@ -380,7 +380,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3558,
@@ -461,7 +461,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 254626,
@@ -515,7 +515,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2004,
@@ -569,7 +569,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 113906,
@@ -590,6 +590,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 3444,
+      "name": "Dušan Tadić",
+      "teamId": 1915,
+      "goals": 3,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 179498,
       "name": "Noah Naujoks",
       "teamId": 670,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7690,
@@ -650,7 +659,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 144629,
@@ -846,9 +855,9 @@
       "name": "Noe Lebreton",
       "teamId": 1915,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 8886,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 265472,
-      "name": "Gaoussou Diarra",
-      "teamId": 675,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 16
     }
   ]
 }
