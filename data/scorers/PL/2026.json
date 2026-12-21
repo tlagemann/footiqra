@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-21T15:19:22.524Z",
+  "fetchedUtc": "2026-12-21T22:42:25.198Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -29,7 +29,7 @@
       "goals": 9,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 8076,
@@ -39,6 +39,15 @@
       "assists": 3,
       "penalties": 1,
       "playedMatches": 16
+    },
+    {
+      "playerId": 260718,
+      "name": "Alysson",
+      "teamId": 58,
+      "goals": 8,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 171995,
@@ -101,7 +110,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8273,
@@ -111,15 +120,6 @@
       "assists": 4,
       "penalties": 2,
       "playedMatches": 16
-    },
-    {
-      "playerId": 260718,
-      "name": "Alysson",
-      "teamId": 58,
-      "goals": 6,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
     },
     {
       "playerId": 131260,
@@ -155,7 +155,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 6
+      "playedMatches": 7
     },
     {
       "playerId": 133242,
@@ -209,7 +209,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 77641,
@@ -389,7 +389,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 99120,
@@ -459,9 +459,9 @@
       "name": "Johan Manzambi",
       "teamId": 58,
       "goals": 3,
-      "assists": 5,
+      "assists": 7,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 102603,
@@ -668,7 +668,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 34646,
@@ -677,7 +677,7 @@
       "goals": 2,
       "assists": 5,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 16068,
@@ -776,7 +776,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 6389,
@@ -794,7 +794,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 244778,
@@ -803,7 +803,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 280446,
@@ -812,7 +812,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 179319,

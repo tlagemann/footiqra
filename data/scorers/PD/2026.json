@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2026-12-21T15:19:28.598Z",
+  "fetchedUtc": "2026-12-21T22:42:31.798Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -164,7 +164,7 @@
       "goals": 6,
       "assists": 6,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 11733,
@@ -236,7 +236,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 133276,
@@ -302,6 +302,15 @@
       "playedMatches": 16
     },
     {
+      "playerId": 157135,
+      "name": "Nico Williams",
+      "teamId": 77,
+      "goals": 4,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
       "playerId": 156746,
       "name": "Iván Romero",
       "teamId": 88,
@@ -317,7 +326,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 180137,
@@ -362,7 +371,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 33132,
@@ -398,7 +407,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 7672,
@@ -410,22 +419,22 @@
       "playedMatches": 10
     },
     {
-      "playerId": 157135,
-      "name": "Nico Williams",
+      "playerId": 101870,
+      "name": "Roberto Navarro",
       "teamId": 77,
       "goals": 3,
-      "assists": 2,
+      "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 17
     },
     {
       "playerId": 126878,
       "name": "Oihan Sancet",
       "teamId": 77,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 25,
@@ -452,7 +461,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 83406,
@@ -470,7 +479,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 188859,
@@ -578,7 +587,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 176745,
@@ -635,22 +644,13 @@
       "playedMatches": 8
     },
     {
-      "playerId": 101870,
-      "name": "Roberto Navarro",
-      "teamId": 77,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 16
-    },
-    {
       "playerId": 131041,
       "name": "Troy Parrott",
       "teamId": 90,
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 213280,
@@ -839,7 +839,16 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
+    },
+    {
+      "playerId": 179141,
+      "name": "Nelson Deossa",
+      "teamId": 90,
+      "goals": 2,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 17
     },
     {
       "playerId": 46123,
@@ -894,15 +903,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 17
-    },
-    {
-      "playerId": 159647,
-      "name": "Marc Aguado",
-      "teamId": 285,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
     }
   ]
 }

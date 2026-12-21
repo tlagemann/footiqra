@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-21T15:19:57.114Z",
+  "fetchedUtc": "2026-12-21T22:43:00.790Z",
   "scorers": [
     {
       "playerId": 67299,
       "name": "Vangelis Pavlidis",
       "teamId": 1903,
-      "goals": 16,
-      "assists": 4,
-      "penalties": 4,
-      "playedMatches": 14
+      "goals": 18,
+      "assists": 5,
+      "penalties": 6,
+      "playedMatches": 15
     },
     {
       "playerId": 32386,
@@ -29,7 +29,7 @@
       "goals": 8,
       "assists": null,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 81391,
@@ -47,25 +47,25 @@
       "goals": 8,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
+    },
+    {
+      "playerId": 127034,
+      "name": "Borja Sainz",
+      "teamId": 503,
+      "goals": 8,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 150519,
       "name": "Gabriel Veiga",
       "teamId": 503,
       "goals": 7,
-      "assists": 4,
+      "assists": 5,
       "penalties": 1,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 127034,
-      "name": "Borja Sainz",
-      "teamId": 503,
-      "goals": 7,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 182080,
@@ -137,7 +137,16 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
+    },
+    {
+      "playerId": 154741,
+      "name": "Óscar Aranda",
+      "teamId": 5531,
+      "goals": 5,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 14
     },
     {
       "playerId": 1760,
@@ -146,7 +155,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 32309,
@@ -173,7 +182,16 @@
       "goals": 4,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 14
+      "playedMatches": 15
+    },
+    {
+      "playerId": 243745,
+      "name": "Tamble Monteiro",
+      "teamId": 496,
+      "goals": 4,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 286507,
@@ -200,6 +218,15 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
+      "playedMatches": 9
+    },
+    {
+      "playerId": 215434,
+      "name": "Samu Aghehowa",
+      "teamId": 503,
+      "goals": 4,
+      "assists": 1,
+      "penalties": null,
       "playedMatches": 9
     },
     {
@@ -253,15 +280,6 @@
       "teamId": 5527,
       "goals": 3,
       "assists": 1,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 243745,
-      "name": "Tamble Monteiro",
-      "teamId": 496,
-      "goals": 3,
-      "assists": null,
       "penalties": null,
       "playedMatches": 14
     },
@@ -344,6 +362,15 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
+      "playedMatches": 11
+    },
+    {
+      "playerId": 206908,
+      "name": "Claudio Echeverri",
+      "teamId": 1903,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
       "playedMatches": 11
     },
     {
@@ -434,7 +461,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 137985,
@@ -479,7 +506,7 @@
       "goals": 2,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 125031,
@@ -515,7 +542,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 145357,
@@ -536,6 +563,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 70583,
+      "name": "Alexander Bah",
+      "teamId": 1903,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 284599,
       "name": "Abdel Kader Njoya",
       "teamId": 5529,
@@ -545,13 +581,22 @@
       "playedMatches": 8
     },
     {
+      "playerId": 151558,
+      "name": "Heorhii Sudakov",
+      "teamId": 1903,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
+    },
+    {
       "playerId": 207122,
       "name": "Víctor Rofino",
       "teamId": 5531,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 53493,
@@ -570,15 +615,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 11
-    },
-    {
-      "playerId": 154741,
-      "name": "Óscar Aranda",
-      "teamId": 5531,
-      "goals": 2,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 13
     },
     {
       "playerId": 213842,
@@ -606,24 +642,6 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 5
-    },
-    {
-      "playerId": 215434,
-      "name": "Samu Aghehowa",
-      "teamId": 503,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
-      "playerId": 206908,
-      "name": "Claudio Echeverri",
-      "teamId": 1903,
-      "goals": 2,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 10
     },
     {
       "playerId": 192653,
@@ -713,7 +731,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 169570,
@@ -839,7 +857,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 273888,
@@ -866,7 +884,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 202693,
@@ -884,25 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 10
-    },
-    {
-      "playerId": 246741,
-      "name": "Francisco Chissumba",
-      "teamId": 7822,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 177322,
-      "name": "Henrique Araujo",
-      "teamId": 6618,
-      "goals": 1,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 11
     }
   ]
 }
