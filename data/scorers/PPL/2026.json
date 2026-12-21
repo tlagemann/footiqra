@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-20T21:39:19.673Z",
+  "fetchedUtc": "2026-12-21T05:41:55.216Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -275,12 +275,30 @@
       "playedMatches": 15
     },
     {
+      "playerId": 243569,
+      "name": "Gustavo Silva",
+      "teamId": 5543,
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 181456,
       "name": "Brenner",
       "teamId": 5530,
       "goals": 3,
       "assists": null,
       "penalties": null,
+      "playedMatches": 13
+    },
+    {
+      "playerId": 227024,
+      "name": "Luis Fernando",
+      "teamId": 5530,
+      "goals": 3,
+      "assists": null,
+      "penalties": 2,
       "playedMatches": 13
     },
     {
@@ -401,15 +419,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 243569,
-      "name": "Gustavo Silva",
-      "teamId": 5543,
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 128825,
       "name": "Geny Catamo",
       "teamId": 498,
@@ -462,15 +471,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 227024,
-      "name": "Luis Fernando",
-      "teamId": 5530,
-      "goals": 2,
-      "assists": null,
-      "penalties": 1,
-      "playedMatches": 13
     },
     {
       "playerId": 157796,
@@ -567,7 +567,7 @@
       "name": "Arnel Jakupovic",
       "teamId": 5543,
       "goals": 2,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 11
     },
