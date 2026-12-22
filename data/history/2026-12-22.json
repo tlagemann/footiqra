@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-22",
-  "dataUtc": "2026-12-22T16:46:09.597Z",
+  "dataUtc": "2026-12-22T23:06:32.016Z",
   "model": "elo-v2",
   "teams": [
     {
@@ -621,9 +621,9 @@
       "leagueSlug": "primeira-liga",
       "powerRank": 69,
       "rating": 1489.6,
-      "tablePosition": 7,
+      "tablePosition": 5,
       "strengthPosition": 4,
-      "gap": -3
+      "gap": -1
     },
     {
       "slug": "rc-celta-de-vigo",
@@ -819,9 +819,9 @@
       "leagueSlug": "primeira-liga",
       "powerRank": 91,
       "rating": 1456,
-      "tablePosition": 5,
+      "tablePosition": 6,
       "strengthPosition": 7,
-      "gap": 2
+      "gap": 1
     },
     {
       "slug": "ipswich-town-fc",
@@ -837,9 +837,9 @@
       "leagueSlug": "primeira-liga",
       "powerRank": 93,
       "rating": 1450.7,
-      "tablePosition": 6,
+      "tablePosition": 7,
       "strengthPosition": 8,
-      "gap": 2
+      "gap": 1
     },
     {
       "slug": "nec",
@@ -1370,81 +1370,81 @@
       "goals": 9
     },
     {
-      "leagueSlug": "primeira-liga",
-      "playerId": 32386,
-      "indexRank": 25,
-      "points": 10.1,
-      "goals": 9
-    },
-    {
       "leagueSlug": "la-liga",
       "playerId": 221308,
-      "indexRank": 27,
+      "indexRank": 26,
       "points": 10.03,
       "goals": 9
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 180218,
-      "indexRank": 27,
+      "indexRank": 26,
       "points": 10.03,
       "goals": 9
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 8484,
-      "indexRank": 27,
+      "indexRank": 26,
       "points": 10,
       "goals": 8
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 6661,
-      "indexRank": 27,
+      "indexRank": 26,
       "points": 10,
       "goals": 8
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 260718,
-      "indexRank": 31,
+      "indexRank": 30,
       "points": 9.92,
       "goals": 8
     },
     {
       "leagueSlug": "serie-a",
       "playerId": 169216,
-      "indexRank": 32,
+      "indexRank": 31,
       "points": 9.85,
       "goals": 9
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 2237,
-      "indexRank": 32,
+      "indexRank": 31,
       "points": 9.75,
       "goals": 10
     },
     {
       "leagueSlug": "eredivisie",
       "playerId": 243902,
-      "indexRank": 34,
+      "indexRank": 33,
       "points": 9.65,
       "goals": 10
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 8076,
-      "indexRank": 35,
+      "indexRank": 34,
       "points": 9.61,
       "goals": 8
     },
     {
       "leagueSlug": "ligue-1",
       "playerId": 128242,
-      "indexRank": 36,
+      "indexRank": 35,
       "points": 9.5,
       "goals": 7
+    },
+    {
+      "leagueSlug": "primeira-liga",
+      "playerId": 32386,
+      "indexRank": 36,
+      "points": 9.43,
+      "goals": 9
     },
     {
       "leagueSlug": "eredivisie",
@@ -1699,6 +1699,13 @@
       "goals": 7
     },
     {
+      "leagueSlug": "primeira-liga",
+      "playerId": 144579,
+      "indexRank": 72,
+      "points": 7.49,
+      "goals": 7
+    },
+    {
       "leagueSlug": "eredivisie",
       "playerId": 244466,
       "indexRank": 72,
@@ -1722,63 +1729,56 @@
     {
       "leagueSlug": "premier-league",
       "playerId": 131260,
-      "indexRank": 76,
+      "indexRank": 77,
       "points": 7.44,
       "goals": 6
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 6396,
-      "indexRank": 76,
+      "indexRank": 77,
       "points": 7.44,
       "goals": 6
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 82140,
-      "indexRank": 76,
+      "indexRank": 77,
       "points": 7.44,
       "goals": 6
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 213278,
-      "indexRank": 76,
+      "indexRank": 77,
       "points": 7.37,
       "goals": 7
     },
     {
       "leagueSlug": "eredivisie",
       "playerId": 265560,
-      "indexRank": 80,
+      "indexRank": 81,
       "points": 7.22,
       "goals": 8
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 171,
-      "indexRank": 81,
-      "points": 7.13,
-      "goals": 6
-    },
-    {
-      "leagueSlug": "primeira-liga",
-      "playerId": 144579,
-      "indexRank": 81,
+      "indexRank": 82,
       "points": 7.13,
       "goals": 6
     },
     {
       "leagueSlug": "ligue-1",
       "playerId": 129381,
-      "indexRank": 81,
+      "indexRank": 82,
       "points": 7.12,
       "goals": 6
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 16739,
-      "indexRank": 81,
+      "indexRank": 82,
       "points": 7.11,
       "goals": 8
     },
@@ -1847,6 +1847,13 @@
     },
     {
       "leagueSlug": "primeira-liga",
+      "playerId": 45366,
+      "indexRank": 94,
+      "points": 6.65,
+      "goals": 6
+    },
+    {
+      "leagueSlug": "primeira-liga",
       "playerId": 175723,
       "indexRank": 94,
       "points": 6.65,
@@ -1860,191 +1867,184 @@
       "goals": 6
     },
     {
+      "leagueSlug": "primeira-liga",
+      "playerId": 121007,
+      "indexRank": 94,
+      "points": 6.65,
+      "goals": 6
+    },
+    {
       "leagueSlug": "eredivisie",
       "playerId": 215554,
-      "indexRank": 96,
+      "indexRank": 98,
       "points": 6.52,
       "goals": 7
     },
     {
       "leagueSlug": "eredivisie",
       "playerId": 177650,
-      "indexRank": 96,
+      "indexRank": 98,
       "points": 6.52,
       "goals": 7
     },
     {
       "leagueSlug": "eredivisie",
       "playerId": 181984,
-      "indexRank": 96,
+      "indexRank": 98,
       "points": 6.52,
       "goals": 7
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 182004,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 204136,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 33242,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 245832,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 22396,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 183780,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 211,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 176617,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.45,
       "goals": 5
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 214497,
-      "indexRank": 99,
+      "indexRank": 101,
       "points": 6.41,
       "goals": 6
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 125010,
-      "indexRank": 108,
+      "indexRank": 110,
       "points": 6.32,
       "goals": 6
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 82516,
-      "indexRank": 108,
+      "indexRank": 110,
       "points": 6.32,
       "goals": 6
     },
     {
       "leagueSlug": "eredivisie",
       "playerId": 210841,
-      "indexRank": 108,
+      "indexRank": 110,
       "points": 6.29,
       "goals": 7
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 8626,
-      "indexRank": 111,
+      "indexRank": 113,
       "points": 6.2,
       "goals": 5
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 641,
-      "indexRank": 111,
+      "indexRank": 113,
       "points": 6.2,
       "goals": 5
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 103125,
-      "indexRank": 111,
+      "indexRank": 113,
       "points": 6.2,
       "goals": 5
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 101910,
-      "indexRank": 111,
+      "indexRank": 113,
       "points": 6.2,
       "goals": 5
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 151095,
-      "indexRank": 111,
+      "indexRank": 113,
       "points": 6.2,
       "goals": 5
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 133242,
-      "indexRank": 111,
+      "indexRank": 113,
       "points": 6.2,
       "goals": 5
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 2294,
-      "indexRank": 117,
+      "indexRank": 119,
       "points": 6.13,
       "goals": 6
     },
     {
       "leagueSlug": "bundesliga",
       "playerId": 99042,
-      "indexRank": 117,
+      "indexRank": 119,
       "points": 6.13,
-      "goals": 5
-    },
-    {
-      "leagueSlug": "primeira-liga",
-      "playerId": 45366,
-      "indexRank": 119,
-      "points": 5.94,
-      "goals": 5
-    },
-    {
-      "leagueSlug": "primeira-liga",
-      "playerId": 121007,
-      "indexRank": 119,
-      "points": 5.94,
       "goals": 5
     },
     {
       "leagueSlug": "premier-league",
       "playerId": 7427,
-      "indexRank": 119,
+      "indexRank": 121,
       "points": 5.89,
       "goals": 5
     },
     {
       "leagueSlug": "la-liga",
       "playerId": 11733,
-      "indexRank": 119,
+      "indexRank": 121,
       "points": 5.85,
       "goals": 6
     },
@@ -2505,7 +2505,7 @@
     },
     {
       "leagueSlug": "primeira-liga",
-      "playerId": 286507,
+      "playerId": 553,
       "indexRank": 185,
       "points": 4.75,
       "goals": 4
