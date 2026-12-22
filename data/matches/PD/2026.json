@@ -2594,20 +2594,6 @@
       "lastUpdated": "2026-12-22T00:20:29.000Z"
     },
     {
-      "id": 564817,
-      "utcDate": "2027-01-09T17:30:00.000Z",
-      "status": "TIMED",
-      "matchday": 19,
-      "stage": "REGULAR_SEASON",
-      "homeTeamId": 95,
-      "awayTeamId": 84,
-      "homeGoals": null,
-      "awayGoals": null,
-      "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2026-12-22T00:20:29.000Z"
-    },
-    {
       "id": 564810,
       "utcDate": "2027-01-09T20:00:00.000Z",
       "status": "TIMED",
@@ -2648,6 +2634,20 @@
       "duration": "REGULAR",
       "winner": null,
       "lastUpdated": "2026-12-22T00:20:29.000Z"
+    },
+    {
+      "id": 564817,
+      "utcDate": "2027-01-10T15:15:00.000Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "homeTeamId": 95,
+      "awayTeamId": 84,
+      "homeGoals": null,
+      "awayGoals": null,
+      "duration": "REGULAR",
+      "winner": null,
+      "lastUpdated": "2026-12-22T14:25:12.000Z"
     },
     {
       "id": 564808,
