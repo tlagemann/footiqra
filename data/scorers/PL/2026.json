@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-26T17:42:55.346Z",
+  "fetchedUtc": "2026-12-26T21:51:44.870Z",
   "scorers": [
     {
       "playerId": 38101,
       "name": "Erling Haaland",
       "teamId": 65,
-      "goals": 15,
-      "assists": null,
+      "goals": 16,
+      "assists": 1,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 152515,
@@ -38,7 +38,7 @@
       "goals": 8,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 260718,
@@ -173,7 +173,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8626,
@@ -360,7 +360,7 @@
       "name": "Dominik Szoboszlai",
       "teamId": 64,
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
       "playedMatches": 15
     },
@@ -470,7 +470,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 97535,
@@ -533,7 +533,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 187375,
@@ -569,7 +569,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 7798,
@@ -578,7 +578,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 246418,
@@ -668,7 +668,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 3320,
@@ -705,6 +705,15 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 17
+    },
+    {
+      "playerId": 99775,
+      "name": "Jeremy Doku",
+      "teamId": 65,
+      "goals": 2,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 13
     },
     {
       "playerId": 167720,
@@ -750,6 +759,24 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 7934,
+      "name": "Jacob Murphy",
+      "teamId": 67,
+      "goals": 2,
+      "assists": 4,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
+      "playerId": 45681,
+      "name": "Alexis Mac Allister",
+      "teamId": 64,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 4032,
@@ -875,34 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 122266,
-      "name": "Joško Gvardiol",
-      "teamId": 65,
-      "goals": 1,
-      "assists": 5,
-      "penalties": null,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 217658,
-      "name": "Gonzalo García",
-      "teamId": 63,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
       "playedMatches": 17
-    },
-    {
-      "playerId": 161088,
-      "name": "Alex Scott",
-      "teamId": 1044,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 13
     }
   ]
 }
