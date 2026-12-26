@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-26T09:59:29.375Z",
+  "fetchedUtc": "2026-12-26T17:42:55.346Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -14,22 +14,22 @@
       "playedMatches": 16
     },
     {
+      "playerId": 152515,
+      "name": "Nicolas Jackson",
+      "teamId": 58,
+      "goals": 10,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
       "playerId": 7839,
       "name": "Dominic Calvert-Lewin",
       "teamId": 341,
       "goals": 9,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 152515,
-      "name": "Nicolas Jackson",
-      "teamId": 58,
-      "goals": 9,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 17
     },
     {
       "playerId": 8076,
@@ -56,7 +56,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 6486,
@@ -65,7 +65,7 @@
       "goals": 7,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3257,
@@ -101,7 +101,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 82140,
@@ -119,7 +119,7 @@
       "goals": 6,
       "assists": 4,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 131260,
@@ -128,7 +128,7 @@
       "goals": 6,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 7427,
@@ -146,7 +146,16 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
+    },
+    {
+      "playerId": 190851,
+      "name": "Jack Hinshelwood",
+      "teamId": 397,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 103125,
@@ -185,6 +194,24 @@
       "playedMatches": 14
     },
     {
+      "playerId": 264300,
+      "name": "Charalampos Kostoulas",
+      "teamId": 397,
+      "goals": 5,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
+      "playerId": 3992,
+      "name": "James Maddison",
+      "teamId": 73,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 641,
       "name": "Jean-Philippe Mateta",
       "teamId": 354,
@@ -200,7 +227,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 144892,
@@ -227,7 +254,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 213072,
@@ -236,14 +263,14 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
-      "playerId": 264300,
-      "name": "Charalampos Kostoulas",
+      "playerId": 145613,
+      "name": "Yasin Ayari",
       "teamId": 397,
       "goals": 4,
-      "assists": 2,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 16
     },
@@ -254,7 +281,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 114123,
@@ -272,16 +299,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 16
-    },
-    {
-      "playerId": 3992,
-      "name": "James Maddison",
-      "teamId": 73,
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 17
     },
     {
       "playerId": 138036,
@@ -290,7 +308,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 150599,
@@ -326,16 +344,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 190851,
-      "name": "Jack Hinshelwood",
-      "teamId": 397,
-      "goals": 3,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 16
     },
     {
       "playerId": 7459,
@@ -353,7 +362,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 4091,
@@ -371,7 +380,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 83599,
@@ -380,7 +389,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 2074,
@@ -398,7 +407,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 99664,
@@ -425,7 +434,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 1684,
@@ -437,31 +446,22 @@
       "playedMatches": 15
     },
     {
-      "playerId": 145613,
-      "name": "Yasin Ayari",
-      "teamId": 397,
-      "goals": 3,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
       "playerId": 138230,
       "name": "Thiago",
       "teamId": 402,
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 212309,
       "name": "Johan Manzambi",
       "teamId": 58,
       "goals": 3,
-      "assists": 7,
+      "assists": 8,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 102603,
@@ -506,7 +506,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 113632,
@@ -524,7 +524,7 @@
       "goals": 3,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 213511,
@@ -536,22 +536,31 @@
       "playedMatches": 10
     },
     {
+      "playerId": 187375,
+      "name": "Nilson Angulo",
+      "teamId": 71,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
       "playerId": 4158,
       "name": "Jack Clarke",
       "teamId": 349,
       "goals": 2,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 142075,
       "name": "Maxim De Cuyper",
       "teamId": 397,
       "goals": 2,
-      "assists": 5,
+      "assists": 6,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 166376,
@@ -596,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 137068,
@@ -614,7 +623,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 256339,
@@ -632,7 +641,7 @@
       "goals": 2,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 151119,
@@ -641,7 +650,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 98566,
@@ -650,7 +659,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 4417,
@@ -677,7 +686,7 @@
       "goals": 2,
       "assists": 5,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 16068,
@@ -686,7 +695,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 7878,
@@ -695,7 +704,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 167720,
@@ -713,7 +722,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 23128,
@@ -740,7 +749,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 4032,
@@ -758,7 +767,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 8251,
@@ -812,7 +821,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 179319,
@@ -830,7 +839,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 190558,
@@ -839,16 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 187375,
-      "name": "Nilson Angulo",
-      "teamId": 71,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 14
     },
     {
       "playerId": 65843,
@@ -866,7 +866,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 118489,
@@ -893,7 +893,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 161088,
@@ -902,7 +902,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     }
   ]
 }
