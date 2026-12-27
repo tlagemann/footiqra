@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-26T21:50:42.667Z",
+  "fetchedUtc": "2026-12-27T05:45:25.975Z",
   "rows": [
     {
       "position": 1,
@@ -18,6 +18,18 @@
     },
     {
       "position": 2,
+      "teamId": 65,
+      "playedGames": 17,
+      "won": 10,
+      "draw": 4,
+      "lost": 3,
+      "points": 34,
+      "goalsFor": 34,
+      "goalsAgainst": 22,
+      "goalDifference": 12
+    },
+    {
+      "position": 3,
       "teamId": 397,
       "playedGames": 17,
       "won": 10,
@@ -27,18 +39,6 @@
       "goalsFor": 36,
       "goalsAgainst": 11,
       "goalDifference": 25
-    },
-    {
-      "position": 3,
-      "teamId": 65,
-      "playedGames": 16,
-      "won": 9,
-      "draw": 4,
-      "lost": 3,
-      "points": 31,
-      "goalsFor": 32,
-      "goalsAgainst": 21,
-      "goalDifference": 11
     },
     {
       "position": 4,
@@ -103,14 +103,14 @@
     {
       "position": 9,
       "teamId": 67,
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 7,
       "draw": 4,
-      "lost": 5,
+      "lost": 6,
       "points": 25,
-      "goalsFor": 25,
-      "goalsAgainst": 21,
-      "goalDifference": 4
+      "goalsFor": 26,
+      "goalsAgainst": 23,
+      "goalDifference": 3
     },
     {
       "position": 10,
