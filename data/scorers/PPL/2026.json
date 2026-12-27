@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-27T13:18:08.070Z",
+  "fetchedUtc": "2026-12-27T19:48:43.765Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -92,7 +92,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 45366,
@@ -119,7 +119,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 81357,
@@ -128,7 +128,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 221262,
@@ -201,6 +201,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 15
+    },
+    {
+      "playerId": 227024,
+      "name": "Luis Fernando",
+      "teamId": 5530,
+      "goals": 4,
+      "assists": 1,
+      "penalties": 2,
+      "playedMatches": 14
     },
     {
       "playerId": 286507,
@@ -324,18 +333,9 @@
       "name": "Brenner",
       "teamId": 5530,
       "goals": 3,
-      "assists": null,
+      "assists": 1,
       "penalties": null,
-      "playedMatches": 13
-    },
-    {
-      "playerId": 227024,
-      "name": "Luis Fernando",
-      "teamId": 5530,
-      "goals": 3,
-      "assists": null,
-      "penalties": 2,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 180185,
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 206908,
@@ -497,7 +497,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 118015,
@@ -677,7 +677,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 102579,

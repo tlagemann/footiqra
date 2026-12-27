@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-27T13:17:30.417Z",
+  "fetchedUtc": "2026-12-27T19:48:08.481Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -30,6 +30,15 @@
       "assists": 2,
       "penalties": 1,
       "playedMatches": 17
+    },
+    {
+      "playerId": 103125,
+      "name": "João Pedro",
+      "teamId": 61,
+      "goals": 8,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 8
     },
     {
       "playerId": 8076,
@@ -72,9 +81,9 @@
       "name": "Bruno Fernandes",
       "teamId": 66,
       "goals": 7,
-      "assists": 4,
+      "assists": 5,
       "penalties": 3,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 4359,
@@ -92,7 +101,7 @@
       "goals": 6,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 6396,
@@ -108,7 +117,7 @@
       "name": "Morgan Rogers",
       "teamId": 61,
       "goals": 6,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 17
     },
@@ -137,7 +146,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 101910,
@@ -158,15 +167,6 @@
       "playedMatches": 12
     },
     {
-      "playerId": 103125,
-      "name": "João Pedro",
-      "teamId": 61,
-      "goals": 5,
-      "assists": 3,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
       "playerId": 133242,
       "name": "Rayan Cherki",
       "teamId": 65,
@@ -182,7 +182,7 @@
       "goals": 5,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 151095,
@@ -191,7 +191,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 264300,
@@ -234,7 +234,7 @@
       "name": "Cole Palmer",
       "teamId": 61,
       "goals": 4,
-      "assists": 3,
+      "assists": 4,
       "penalties": 1,
       "playedMatches": 17
     },
@@ -245,7 +245,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 123286,
@@ -371,7 +371,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": 2,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 273423,
@@ -425,7 +425,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 7561,
@@ -443,7 +443,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 138230,
@@ -497,7 +497,7 @@
       "goals": 3,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 177305,
@@ -614,7 +614,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 67893,
@@ -632,7 +632,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 150778,
@@ -722,7 +722,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 168949,
@@ -740,7 +740,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 9218,
@@ -779,13 +779,22 @@
       "playedMatches": 16
     },
     {
+      "playerId": 3658,
+      "name": "Youri Tielemans",
+      "teamId": 66,
+      "goals": 2,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
       "playerId": 4032,
       "name": "Eberechi Eze",
       "teamId": 57,
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 4955,
@@ -819,7 +828,7 @@
       "name": "Brandon Thomas-Asante",
       "teamId": 1076,
       "goals": 2,
-      "assists": 2,
+      "assists": 3,
       "penalties": null,
       "playedMatches": 17
     },
@@ -857,7 +866,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 6451,
@@ -890,15 +899,6 @@
       "playerId": 204348,
       "name": "Michael Kayode",
       "teamId": 402,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 17
-    },
-    {
-      "playerId": 118489,
-      "name": "Marc Guéhi",
-      "teamId": 65,
       "goals": 1,
       "assists": 1,
       "penalties": null,
