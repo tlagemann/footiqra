@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-27T05:46:25.941Z",
+  "fetchedUtc": "2026-12-27T13:17:30.417Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -110,7 +110,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 8273,
@@ -164,7 +164,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 133242,
@@ -236,7 +236,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": 1,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 77641,
@@ -290,7 +290,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": 2,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 178951,
@@ -398,7 +398,7 @@
       "goals": 3,
       "assists": 5,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 99120,
@@ -515,7 +515,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 19334,
@@ -677,7 +677,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 34646,
@@ -821,7 +821,7 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 170440,
@@ -839,7 +839,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 280446,
