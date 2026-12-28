@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-27T19:48:08.481Z",
+  "fetchedUtc": "2026-12-28T01:07:25.945Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -59,6 +59,15 @@
       "playedMatches": 15
     },
     {
+      "playerId": 171,
+      "name": "Kai Havertz",
+      "teamId": 57,
+      "goals": 7,
+      "assists": 1,
+      "penalties": 1,
+      "playedMatches": 17
+    },
+    {
       "playerId": 171995,
       "name": "Thierno Barry",
       "teamId": 62,
@@ -93,15 +102,6 @@
       "assists": 3,
       "penalties": 3,
       "playedMatches": 14
-    },
-    {
-      "playerId": 171,
-      "name": "Kai Havertz",
-      "teamId": 57,
-      "goals": 6,
-      "assists": 1,
-      "penalties": 1,
-      "playedMatches": 17
     },
     {
       "playerId": 6396,
@@ -144,7 +144,7 @@
       "name": "Martin Ødegaard",
       "teamId": 57,
       "goals": 5,
-      "assists": 1,
+      "assists": 2,
       "penalties": 1,
       "playedMatches": 17
     },
