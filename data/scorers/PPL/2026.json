@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-28T11:31:08.973Z",
+  "fetchedUtc": "2026-12-28T22:30:13.021Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -12,6 +12,15 @@
       "assists": 5,
       "penalties": 6,
       "playedMatches": 15
+    },
+    {
+      "playerId": 127034,
+      "name": "Borja Sainz",
+      "teamId": 503,
+      "goals": 9,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 32386,
@@ -36,9 +45,9 @@
       "name": "Barbero",
       "teamId": 712,
       "goals": 8,
-      "assists": null,
+      "assists": 1,
       "penalties": 3,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 182123,
@@ -50,22 +59,13 @@
       "playedMatches": 15
     },
     {
-      "playerId": 127034,
-      "name": "Borja Sainz",
-      "teamId": 503,
-      "goals": 8,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
       "playerId": 150519,
       "name": "Gabriel Veiga",
       "teamId": 503,
       "goals": 7,
-      "assists": 5,
+      "assists": 7,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 144579,
@@ -74,7 +74,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 121007,
@@ -137,7 +137,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 154741,
@@ -147,6 +147,15 @@
       "assists": 1,
       "penalties": 1,
       "playedMatches": 14
+    },
+    {
+      "playerId": 215434,
+      "name": "Samu Aghehowa",
+      "teamId": 503,
+      "goals": 5,
+      "assists": 1,
+      "penalties": null,
+      "playedMatches": 10
     },
     {
       "playerId": 553,
@@ -164,7 +173,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 32309,
@@ -173,7 +182,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 151113,
@@ -236,7 +245,7 @@
       "goals": 4,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 9
+      "playedMatches": 10
     },
     {
       "playerId": 45401,
@@ -245,16 +254,16 @@
       "goals": 4,
       "assists": 1,
       "penalties": 2,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
-      "playerId": 215434,
-      "name": "Samu Aghehowa",
-      "teamId": 503,
+      "playerId": 168766,
+      "name": "Gabriel Silva",
+      "teamId": 5613,
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 9
+      "playedMatches": 13
     },
     {
       "playerId": 186459,
@@ -344,7 +353,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 37160,
@@ -353,7 +362,7 @@
       "goals": 3,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 262708,
@@ -363,6 +372,15 @@
       "assists": 3,
       "penalties": null,
       "playedMatches": 13
+    },
+    {
+      "playerId": 284599,
+      "name": "Abdel Kader Njoya",
+      "teamId": 5529,
+      "goals": 3,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 9
     },
     {
       "playerId": 183635,
@@ -398,7 +416,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 45514,
@@ -416,7 +434,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 161005,
@@ -425,7 +443,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 261190,
@@ -434,7 +452,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 10
+      "playedMatches": 11
     },
     {
       "playerId": 16748,
@@ -470,7 +488,16 @@
       "goals": 2,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 8086,
+      "name": "Jan Bednarek",
+      "teamId": 503,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
     },
     {
       "playerId": 137985,
@@ -524,7 +551,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 191013,
@@ -581,15 +608,6 @@
       "playedMatches": 13
     },
     {
-      "playerId": 284599,
-      "name": "Abdel Kader Njoya",
-      "teamId": 5529,
-      "goals": 2,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 8
-    },
-    {
       "playerId": 151558,
       "name": "Heorhii Sudakov",
       "teamId": 1903,
@@ -632,7 +650,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 192607,
@@ -641,7 +659,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 192038,
@@ -653,13 +671,22 @@
       "playedMatches": 6
     },
     {
-      "playerId": 168766,
-      "name": "Gabriel Silva",
-      "teamId": 5613,
+      "playerId": 143641,
+      "name": "Alfonso Trezza",
+      "teamId": 712,
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 16
+    },
+    {
+      "playerId": 256251,
+      "name": "Andreas Lausen",
+      "teamId": 5533,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 15
     },
     {
       "playerId": 32995,
@@ -668,7 +695,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 262858,
@@ -686,7 +713,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 262645,
@@ -713,7 +740,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 7
+      "playedMatches": 8
     },
     {
       "playerId": 212861,
@@ -740,7 +767,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 169570,
@@ -749,7 +776,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 1437,
@@ -776,7 +803,7 @@
       "goals": 1,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 104493,
@@ -794,7 +821,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 159694,
@@ -803,7 +830,7 @@
       "goals": 1,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 262713,
@@ -812,7 +839,7 @@
       "goals": 1,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 214182,
@@ -821,7 +848,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 214415,
@@ -830,7 +857,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 133524,
@@ -839,7 +866,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 218644,
@@ -875,34 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 188084,
-      "name": "Dinis Pinto",
-      "teamId": 583,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 8086,
-      "name": "Jan Bednarek",
-      "teamId": 503,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
       "playedMatches": 15
-    },
-    {
-      "playerId": 202693,
-      "name": "Max Scholze",
-      "teamId": 9136,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 12
     }
   ]
 }
