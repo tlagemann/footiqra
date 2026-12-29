@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2026-12-29T17:17:58.885Z",
+  "fetchedUtc": "2026-12-29T23:39:35.061Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -11,7 +11,16 @@
       "goals": 16,
       "assists": 1,
       "penalties": 1,
-      "playedMatches": 17
+      "playedMatches": 18
+    },
+    {
+      "playerId": 7839,
+      "name": "Dominic Calvert-Lewin",
+      "teamId": 341,
+      "goals": 10,
+      "assists": 2,
+      "penalties": 2,
+      "playedMatches": 18
     },
     {
       "playerId": 152515,
@@ -21,15 +30,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 16
-    },
-    {
-      "playerId": 7839,
-      "name": "Dominic Calvert-Lewin",
-      "teamId": 341,
-      "goals": 9,
-      "assists": 2,
-      "penalties": 1,
-      "playedMatches": 17
     },
     {
       "playerId": 103125,
@@ -74,7 +74,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 6486,
@@ -126,9 +126,18 @@
       "name": "Pascal Groß",
       "teamId": 397,
       "goals": 6,
-      "assists": 4,
+      "assists": 5,
       "penalties": 2,
-      "playedMatches": 17
+      "playedMatches": 18
+    },
+    {
+      "playerId": 264300,
+      "name": "Charalampos Kostoulas",
+      "teamId": 397,
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 18
     },
     {
       "playerId": 131260,
@@ -164,7 +173,7 @@
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 133242,
@@ -173,7 +182,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 8626,
@@ -194,22 +203,13 @@
       "playedMatches": 15
     },
     {
-      "playerId": 264300,
-      "name": "Charalampos Kostoulas",
-      "teamId": 397,
-      "goals": 5,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 17
-    },
-    {
       "playerId": 3992,
       "name": "James Maddison",
       "teamId": 73,
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 641,
@@ -227,7 +227,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 144892,
@@ -263,7 +263,7 @@
       "goals": 4,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 145613,
@@ -272,7 +272,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 16058,
@@ -281,7 +281,7 @@
       "goals": 4,
       "assists": null,
       "penalties": null,
-      "playedMatches": 14
+      "playedMatches": 15
     },
     {
       "playerId": 114123,
@@ -299,7 +299,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 138036,
@@ -334,6 +334,15 @@
       "teamId": 349,
       "goals": 3,
       "assists": 1,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
+      "playerId": 65843,
+      "name": "Anton Stach",
+      "teamId": 341,
+      "goals": 3,
+      "assists": null,
       "penalties": null,
       "playedMatches": 16
     },
@@ -470,7 +479,7 @@
       "goals": 3,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 97535,
@@ -560,7 +569,7 @@
       "goals": 2,
       "assists": 6,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 166376,
@@ -605,7 +614,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 137068,
@@ -659,7 +668,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 4417,
@@ -668,7 +677,16 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 12
+      "playedMatches": 13
+    },
+    {
+      "playerId": 5613,
+      "name": "James Justin",
+      "teamId": 341,
+      "goals": 2,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 18
     },
     {
       "playerId": 3320,
@@ -704,7 +722,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 99775,
@@ -713,7 +731,7 @@
       "goals": 2,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 167720,
@@ -721,6 +739,15 @@
       "teamId": 57,
       "goals": 2,
       "assists": null,
+      "penalties": null,
+      "playedMatches": 17
+    },
+    {
+      "playerId": 66896,
+      "name": "Omar Marmoush",
+      "teamId": 73,
+      "goals": 2,
+      "assists": 1,
       "penalties": null,
       "playedMatches": 17
     },
@@ -801,9 +828,9 @@
       "name": "Sean Longstaff",
       "teamId": 341,
       "goals": 2,
-      "assists": 1,
+      "assists": 3,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 8251,
@@ -875,34 +902,7 @@
       "goals": 1,
       "assists": null,
       "penalties": null,
-      "playedMatches": 17
-    },
-    {
-      "playerId": 190558,
-      "name": "Nobel Mendy",
-      "teamId": 322,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 14
-    },
-    {
-      "playerId": 65843,
-      "name": "Anton Stach",
-      "teamId": 341,
-      "goals": 1,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
-    },
-    {
-      "playerId": 204348,
-      "name": "Michael Kayode",
-      "teamId": 402,
-      "goals": 1,
-      "assists": 1,
-      "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     }
   ]
 }
