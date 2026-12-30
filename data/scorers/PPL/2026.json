@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PPL",
   "season": 2026,
-  "fetchedUtc": "2026-12-30T17:03:01.571Z",
+  "fetchedUtc": "2026-12-30T23:41:07.653Z",
   "scorers": [
     {
       "playerId": 67299,
@@ -110,7 +110,7 @@
       "goals": 6,
       "assists": null,
       "penalties": null,
-      "playedMatches": 11
+      "playedMatches": 12
     },
     {
       "playerId": 154741,
@@ -120,6 +120,15 @@
       "assists": 1,
       "penalties": 1,
       "playedMatches": 15
+    },
+    {
+      "playerId": 553,
+      "name": "Yanis Begraoui",
+      "teamId": 582,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 12
     },
     {
       "playerId": 15919,
@@ -156,15 +165,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 10
-    },
-    {
-      "playerId": 553,
-      "name": "Yanis Begraoui",
-      "teamId": 582,
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 11
     },
     {
       "playerId": 1760,
@@ -299,7 +299,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 13
+      "playedMatches": 14
     },
     {
       "playerId": 204345,
@@ -308,7 +308,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 142160,
@@ -326,7 +326,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 243569,
@@ -504,9 +504,9 @@
       "name": "Chiquinho",
       "teamId": 7822,
       "goals": 2,
-      "assists": 6,
+      "assists": 7,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 82403,
@@ -641,7 +641,7 @@
       "goals": 2,
       "assists": null,
       "penalties": 1,
-      "playedMatches": 12
+      "playedMatches": 13
     },
     {
       "playerId": 2503,
