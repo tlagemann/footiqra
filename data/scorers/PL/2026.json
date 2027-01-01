@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2027-01-01T17:26:13.740Z",
+  "fetchedUtc": "2027-01-01T23:38:44.448Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -17,10 +17,10 @@
       "playerId": 7839,
       "name": "Dominic Calvert-Lewin",
       "teamId": 341,
-      "goals": 10,
-      "assists": 2,
+      "goals": 11,
+      "assists": 3,
       "penalties": 2,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 8076,
@@ -83,7 +83,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 82140,
@@ -203,6 +203,15 @@
       "playedMatches": 18
     },
     {
+      "playerId": 16058,
+      "name": "Noah Okafor",
+      "teamId": 341,
+      "goals": 5,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 16
+    },
+    {
       "playerId": 114123,
       "name": "Jack Rudoni",
       "teamId": 1076,
@@ -236,7 +245,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 144892,
@@ -300,15 +309,6 @@
       "assists": 1,
       "penalties": null,
       "playedMatches": 17
-    },
-    {
-      "playerId": 16058,
-      "name": "Noah Okafor",
-      "teamId": 341,
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 15
     },
     {
       "playerId": 138230,
@@ -380,7 +380,7 @@
       "goals": 3,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 10000,
@@ -572,6 +572,15 @@
       "playedMatches": 17
     },
     {
+      "playerId": 4955,
+      "name": "Sean Longstaff",
+      "teamId": 341,
+      "goals": 3,
+      "assists": 3,
+      "penalties": null,
+      "playedMatches": 19
+    },
+    {
       "playerId": 121103,
       "name": "Moisés Caicedo",
       "teamId": 61,
@@ -659,7 +668,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 137068,
@@ -713,7 +722,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 3320,
@@ -829,15 +838,6 @@
       "teamId": 57,
       "goals": 2,
       "assists": null,
-      "penalties": null,
-      "playedMatches": 18
-    },
-    {
-      "playerId": 4955,
-      "name": "Sean Longstaff",
-      "teamId": 341,
-      "goals": 2,
-      "assists": 3,
       "penalties": null,
       "playedMatches": 18
     },
