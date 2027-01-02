@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PL",
   "season": 2026,
-  "fetchedUtc": "2027-01-02T06:12:33.163Z",
+  "fetchedUtc": "2027-01-02T13:44:48.757Z",
   "scorers": [
     {
       "playerId": 38101,
@@ -56,7 +56,7 @@
       "goals": 8,
       "assists": 5,
       "penalties": 3,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 260718,
@@ -122,13 +122,31 @@
       "playedMatches": 18
     },
     {
+      "playerId": 190851,
+      "name": "Jack Hinshelwood",
+      "teamId": 397,
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "playedMatches": 14
+    },
+    {
       "playerId": 8273,
       "name": "Pascal Groß",
       "teamId": 397,
       "goals": 6,
       "assists": 5,
       "penalties": 2,
-      "playedMatches": 18
+      "playedMatches": 19
+    },
+    {
+      "playerId": 8626,
+      "name": "Bryan Mbeumo",
+      "teamId": 66,
+      "goals": 6,
+      "assists": 2,
+      "penalties": null,
+      "playedMatches": 19
     },
     {
       "playerId": 151095,
@@ -146,7 +164,7 @@
       "goals": 6,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 131260,
@@ -176,15 +194,6 @@
       "playedMatches": 18
     },
     {
-      "playerId": 190851,
-      "name": "Jack Hinshelwood",
-      "teamId": 397,
-      "goals": 5,
-      "assists": null,
-      "penalties": null,
-      "playedMatches": 13
-    },
-    {
       "playerId": 133242,
       "name": "Rayan Cherki",
       "teamId": 65,
@@ -192,15 +201,6 @@
       "assists": 2,
       "penalties": null,
       "playedMatches": 17
-    },
-    {
-      "playerId": 8626,
-      "name": "Bryan Mbeumo",
-      "teamId": 66,
-      "goals": 5,
-      "assists": 2,
-      "penalties": null,
-      "playedMatches": 18
     },
     {
       "playerId": 16058,
@@ -308,7 +308,7 @@
       "goals": 4,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 17
+      "playedMatches": 18
     },
     {
       "playerId": 138230,
@@ -326,7 +326,7 @@
       "goals": 4,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 138036,
@@ -390,6 +390,15 @@
       "assists": null,
       "penalties": null,
       "playedMatches": 17
+    },
+    {
+      "playerId": 142075,
+      "name": "Maxim De Cuyper",
+      "teamId": 397,
+      "goals": 3,
+      "assists": 6,
+      "penalties": null,
+      "playedMatches": 19
     },
     {
       "playerId": 7459,
@@ -617,15 +626,6 @@
       "playedMatches": 18
     },
     {
-      "playerId": 142075,
-      "name": "Maxim De Cuyper",
-      "teamId": 397,
-      "goals": 2,
-      "assists": 6,
-      "penalties": null,
-      "playedMatches": 18
-    },
-    {
       "playerId": 166376,
       "name": "Anthony Elanga",
       "teamId": 67,
@@ -830,7 +830,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 4032,

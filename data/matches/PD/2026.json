@@ -2414,16 +2414,16 @@
     {
       "id": 564807,
       "utcDate": "2027-01-02T13:00:00.000Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 87,
       "awayTeamId": 78,
-      "homeGoals": null,
-      "awayGoals": null,
+      "homeGoals": 0,
+      "awayGoals": 1,
       "duration": "REGULAR",
-      "winner": null,
-      "lastUpdated": "2027-01-02T00:20:29.000Z"
+      "winner": "AWAY_TEAM",
+      "lastUpdated": "2027-01-02T13:42:08.000Z"
     },
     {
       "id": 564800,

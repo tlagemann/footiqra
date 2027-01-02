@@ -1896,7 +1896,7 @@
     {
       "id": 567399,
       "utcDate": "2026-12-28T18:00:00.000Z",
-      "status": "FINISHED",
+      "status": "POSTPONED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 5575,
@@ -1905,12 +1905,12 @@
       "awayGoals": 2,
       "duration": "REGULAR",
       "winner": "AWAY_TEAM",
-      "lastUpdated": "2027-01-02T00:20:29.000Z"
+      "lastUpdated": "2027-01-02T12:50:52.000Z"
     },
     {
       "id": 567398,
       "utcDate": "2026-12-28T18:45:00.000Z",
-      "status": "FINISHED",
+      "status": "POSTPONED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 5533,
@@ -1919,12 +1919,12 @@
       "awayGoals": 1,
       "duration": "REGULAR",
       "winner": "DRAW",
-      "lastUpdated": "2027-01-02T00:20:29.000Z"
+      "lastUpdated": "2027-01-02T12:50:52.000Z"
     },
     {
       "id": 567394,
       "utcDate": "2026-12-28T20:45:00.000Z",
-      "status": "FINISHED",
+      "status": "POSTPONED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 503,
@@ -1933,7 +1933,7 @@
       "awayGoals": 1,
       "duration": "REGULAR",
       "winner": "HOME_TEAM",
-      "lastUpdated": "2027-01-02T00:20:29.000Z"
+      "lastUpdated": "2027-01-02T12:50:52.000Z"
     },
     {
       "id": 567393,
@@ -1966,7 +1966,7 @@
     {
       "id": 567400,
       "utcDate": "2026-12-30T20:15:00.000Z",
-      "status": "FINISHED",
+      "status": "POSTPONED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "homeTeamId": 582,
@@ -1975,7 +1975,7 @@
       "awayGoals": 1,
       "duration": "REGULAR",
       "winner": "DRAW",
-      "lastUpdated": "2027-01-02T00:20:29.000Z"
+      "lastUpdated": "2027-01-02T12:50:51.000Z"
     },
     {
       "id": 567409,

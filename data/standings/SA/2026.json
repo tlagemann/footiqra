@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "SA",
   "season": 2026,
-  "fetchedUtc": "2027-01-02T06:11:45.028Z",
+  "fetchedUtc": "2027-01-02T13:43:55.741Z",
   "rows": [
     {
       "position": 1,
@@ -126,6 +126,18 @@
     },
     {
       "position": 11,
+      "teamId": 104,
+      "playedGames": 17,
+      "won": 6,
+      "draw": 2,
+      "lost": 9,
+      "points": 20,
+      "goalsFor": 13,
+      "goalsAgainst": 23,
+      "goalDifference": -10
+    },
+    {
+      "position": 12,
       "teamId": 586,
       "playedGames": 16,
       "won": 5,
@@ -137,7 +149,7 @@
       "goalDifference": -3
     },
     {
-      "position": 12,
+      "position": 13,
       "teamId": 5911,
       "playedGames": 16,
       "won": 6,
@@ -149,28 +161,16 @@
       "goalDifference": -5
     },
     {
-      "position": 13,
-      "teamId": 104,
-      "playedGames": 16,
-      "won": 5,
-      "draw": 2,
-      "lost": 9,
-      "points": 17,
-      "goalsFor": 11,
-      "goalsAgainst": 22,
-      "goalDifference": -11
-    },
-    {
       "position": 14,
       "teamId": 107,
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 5,
       "draw": 2,
-      "lost": 9,
+      "lost": 10,
       "points": 17,
-      "goalsFor": 15,
-      "goalsAgainst": 27,
-      "goalDifference": -12
+      "goalsFor": 16,
+      "goalsAgainst": 29,
+      "goalDifference": -13
     },
     {
       "position": 15,

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "competition": "PD",
   "season": 2026,
-  "fetchedUtc": "2027-01-02T06:13:02.539Z",
+  "fetchedUtc": "2027-01-02T13:45:15.371Z",
   "scorers": [
     {
       "playerId": 37428,
@@ -101,7 +101,7 @@
       "goals": 8,
       "assists": 2,
       "penalties": 5,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 7801,
@@ -128,7 +128,7 @@
       "goals": 7,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 125010,
@@ -191,7 +191,7 @@
       "goals": 5,
       "assists": 3,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 180282,
@@ -218,7 +218,7 @@
       "goals": 5,
       "assists": 4,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 3236,
@@ -245,7 +245,7 @@
       "goals": 5,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 8474,
@@ -263,7 +263,7 @@
       "goals": 4,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 633,
@@ -362,7 +362,7 @@
       "goals": 3,
       "assists": 2,
       "penalties": null,
-      "playedMatches": 18
+      "playedMatches": 19
     },
     {
       "playerId": 128731,
@@ -545,6 +545,15 @@
       "playedMatches": 17
     },
     {
+      "playerId": 98571,
+      "name": "Julián Álvarez",
+      "teamId": 78,
+      "goals": 3,
+      "assists": 6,
+      "penalties": null,
+      "playedMatches": 13
+    },
+    {
       "playerId": 186564,
       "name": "Carlos Romero",
       "teamId": 94,
@@ -596,7 +605,7 @@
       "goals": 2,
       "assists": null,
       "penalties": null,
-      "playedMatches": 16
+      "playedMatches": 17
     },
     {
       "playerId": 32719,
@@ -659,7 +668,7 @@
       "goals": 2,
       "assists": 1,
       "penalties": null,
-      "playedMatches": 15
+      "playedMatches": 16
     },
     {
       "playerId": 2000,
@@ -786,15 +795,6 @@
       "assists": null,
       "penalties": 2,
       "playedMatches": 17
-    },
-    {
-      "playerId": 98571,
-      "name": "Julián Álvarez",
-      "teamId": 78,
-      "goals": 2,
-      "assists": 6,
-      "penalties": null,
-      "playedMatches": 12
     },
     {
       "playerId": 178107,
